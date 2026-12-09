@@ -46,12 +46,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-
-
-
-        <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png">
-
-
+    <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png">
     
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -721,6 +716,327 @@
             border: 1px solid rgba(242, 122, 35, 0.35);
         }
 
+        /* ================= HORIZONTAL GALLERY & LIGHTBOX STYLES ================= */
+        .gallery-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+
+        .gallery-title-group {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .gallery-subtitle {
+            display: block;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .gallery-filters {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-glass);
+            color: var(--text-muted);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .filter-btn:hover {
+            color: #fff;
+            border-color: rgba(242, 122, 35, 0.4);
+            background: rgba(242, 122, 35, 0.1);
+        }
+
+        .filter-btn.active {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+            color: #fff;
+            box-shadow: 0 4px 14px var(--accent-orange-glow);
+        }
+
+        .horizontal-gallery-wrapper {
+            position: relative;
+            margin-top: 6px;
+        }
+
+        .horizontal-gallery {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            scroll-snap-type: x mandatory;
+            padding: 4px 2px 14px;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(242, 122, 35, 0.45) rgba(255, 255, 255, 0.04);
+            cursor: grab;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .horizontal-gallery.dragging {
+            cursor: grabbing;
+            scroll-behavior: auto;
+            scroll-snap-type: none;
+            user-select: none;
+        }
+
+        .horizontal-gallery::-webkit-scrollbar {
+            height: 7px;
+        }
+
+        .horizontal-gallery::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 999px;
+        }
+
+        .horizontal-gallery::-webkit-scrollbar-thumb {
+            background: rgba(242, 122, 35, 0.45);
+            border-radius: 999px;
+        }
+
+        .horizontal-gallery::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-orange);
+        }
+
+        .gallery-item.h-item {
+            position: relative;
+            flex: 0 0 300px;
+            height: 230px;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: #0d1526;
+            cursor: pointer;
+            scroll-snap-align: start;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item.hide {
+            display: none;
+        }
+
+        .gallery-item.h-item:hover {
+            transform: translateY(-4px);
+            border-color: rgba(242, 122, 35, 0.45);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            pointer-events: none;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item.h-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(6, 9, 19, 0.94) 10%, rgba(6, 9, 19, 0.35) 55%, transparent 100%);
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            pointer-events: none;
+        }
+
+        .gallery-tag {
+            align-self: flex-start;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 3px 9px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+            background: rgba(242, 122, 35, 0.22);
+            color: #ffb074;
+            border: 1px solid rgba(242, 122, 35, 0.4);
+        }
+
+        .gallery-tag.teal {
+            background: rgba(16, 185, 129, 0.22);
+            color: #6ee7b7;
+            border-color: rgba(16, 185, 129, 0.4);
+        }
+
+        .gallery-tag.blue {
+            background: rgba(0, 149, 246, 0.22);
+            color: #7dd3fc;
+            border-color: rgba(0, 149, 246, 0.4);
+        }
+
+        .gallery-overlay h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 2px;
+        }
+
+        .gallery-overlay p {
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .gallery-zoom {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(10, 15, 28, 0.72);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.78rem;
+            opacity: 0;
+            transform: scale(0.85);
+            transition: all 0.25s ease;
+            pointer-events: none;
+        }
+
+        .gallery-item.h-item:hover .gallery-zoom {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .h-scroll-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-56%);
+            z-index: 4;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(10, 15, 28, 0.88);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+            transition: all 0.25s ease;
+        }
+
+        .h-scroll-btn:hover {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+            transform: translateY(-56%) scale(1.06);
+        }
+
+        .h-scroll-btn.prev { left: 10px; }
+        .h-scroll-btn.next { right: 10px; }
+
+        /* Fullscreen Lightbox Modal */
+        .lightbox-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(4, 7, 15, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox-modal.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .lightbox-content {
+            max-width: 820px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .lightbox-content img {
+            max-height: 70vh;
+            max-width: 100%;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+        }
+
+        .lightbox-caption {
+            margin-top: 14px;
+        }
+
+        .lightbox-caption h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.15rem;
+            color: #fff;
+        }
+
+        .lightbox-caption p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .lightbox-close,
+        .lightbox-nav {
+            position: fixed;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #fff;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.05rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+            z-index: 2005;
+        }
+
+        .lightbox-close:hover,
+        .lightbox-nav:hover {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+        }
+
+        .lightbox-close { top: 20px; right: 20px; }
+        .lightbox-nav.prev { left: 20px; top: 50%; transform: translateY(-50%); }
+        .lightbox-nav.next { right: 20px; top: 50%; transform: translateY(-50%); }
+
         /* Footer */
         .footer-note {
             margin-top: 32px;
@@ -775,99 +1091,22 @@
             }
         }
 
-
-
-
-    /* ================= HORIZONTAL GALLERY STYLES ================= */
-.horizontal-gallery-wrapper {
-    position: relative;
-    margin-top: 10px;
-}
-
-.horizontal-gallery {
-    display: flex;
-    gap: 16px;
-    overflow-x: auto;
-    scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
-    padding: 4px 2px 14px;
-    scrollbar-width: thin;
-    scrollbar-color: rgba(242, 122, 35, 0.45) rgba(255, 255, 255, 0.04);
-    cursor: grab;
-}
-
-.horizontal-gallery.dragging {
-    cursor: grabbing;
-    scroll-behavior: auto;
-    scroll-snap-type: none;
-    user-select: none;
-}
-
-.horizontal-gallery::-webkit-scrollbar {
-    height: 7px;
-}
-
-.horizontal-gallery::-webkit-scrollbar-track {
-    background: rgba(255, 255, 255, 0.04);
-    border-radius: 999px;
-}
-
-.horizontal-gallery::-webkit-scrollbar-thumb {
-    background: rgba(242, 122, 35, 0.45);
-    border-radius: 999px;
-}
-
-.horizontal-gallery::-webkit-scrollbar-thumb:hover {
-    background: var(--accent-orange);
-}
-
-.gallery-item.h-item {
-    flex: 0 0 310px;
-    height: 230px;
-    scroll-snap-align: start;
-}
-
-.h-scroll-btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-56%);
-    z-index: 4;
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: rgba(10, 15, 28, 0.85);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
-    transition: all 0.25s ease;
-}
-
-.h-scroll-btn:hover {
-    background: var(--accent-orange);
-    border-color: var(--accent-orange);
-    transform: translateY(-56%) scale(1.06);
-}
-
-.h-scroll-btn.prev { left: 10px; }
-.h-scroll-btn.next { right: 10px; }
-
-@media (max-width: 600px) {
-    .gallery-item.h-item {
-        flex: 0 0 255px;
-        height: 195px;
-    }
-    .h-scroll-btn {
-        width: 34px;
-        height: 34px;
-    }
-}
-        
+        @media (max-width: 600px) {
+            .gallery-item.h-item {
+                flex: 0 0 250px;
+                height: 195px;
+            }
+            .h-scroll-btn {
+                width: 34px;
+                height: 34px;
+            }
+            .lightbox-nav {
+                width: 38px;
+                height: 38px;
+            }
+            .lightbox-nav.prev { left: 10px; }
+            .lightbox-nav.next { right: 10px; }
+        }
     </style>
 </head>
 <body>
@@ -885,6 +1124,7 @@
             <a href="#about">About</a>
             <a href="#journey">Journey</a>
             <a href="#ventures">Ventures</a>
+            <a href="#gallery">Gallery</a>
             <a href="#vision">Vision</a>
         </div>
         <div class="nav-age-pill" title="Auto-calculated from 15 Oct 2006">
@@ -1026,84 +1266,6 @@
             </div>
         </section>
 
-
-
-<!-- Horizontal Gallery Track -->
-    <div class="horizontal-gallery-wrapper">
-        <button class="h-scroll-btn prev" id="hScrollPrev" aria-label="Scroll left">
-            <i class="fas fa-chevron-left"></i>
-        </button>
-
-        <div class="horizontal-gallery" id="horizontalGallery">
-            <div class="gallery-item h-item" data-category="ventures">
-                <img src="image/CEO.jpg" alt="Rakibur Islam - Founder & CEO" loading="lazy">
-                <div class="gallery-overlay">
-                    <span class="gallery-tag">Leadership</span>
-                    <h4>Founder &amp; CEO</h4>
-                    <p>Leading Future Top India from Guwahati, Assam</p>
-                </div>
-                <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-            </div>
-
-            <div class="gallery-item h-item" data-category="tech">
-                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Software & Automation Development" loading="lazy">
-                <div class="gallery-overlay">
-                    <span class="gallery-tag teal">Software</span>
-                    <h4>Future Top India Tech</h4>
-                    <p>Building scalable web, app &amp; automation systems</p>
-                </div>
-                <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-            </div>
-
-            <div class="gallery-item h-item" data-category="ventures">
-                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Rozgarfly Employment Platform" loading="lazy">
-                <div class="gallery-overlay">
-                    <span class="gallery-tag blue">Product</span>
-                    <h4>Rozgarfly App</h4>
-                    <p>Connecting Indian youth with genuine career opportunities</p>
-                </div>
-                <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-            </div>
-
-            <div class="gallery-item h-item" data-category="tech">
-                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="B.Pharmacy & Medical AI Vision" loading="lazy">
-                <div class="gallery-overlay">
-                    <span class="gallery-tag teal">Healthcare + AI</span>
-                    <h4>Medical AI Innovation</h4>
-                    <p>Bridging B.Pharmacy insights with Artificial Intelligence</p>
-                </div>
-                <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-            </div>
-
-            <div class="gallery-item h-item" data-category="events">
-                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Startup & Youth Empowerment" loading="lazy">
-                <div class="gallery-overlay">
-                    <span class="gallery-tag">Community</span>
-                    <h4>Youth &amp; Startup Connect</h4>
-                    <p>Collaborating with colleges, businesses &amp; innovators</p>
-                </div>
-                <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-            </div>
-
-            <div class="gallery-item h-item" data-category="events">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Strategy & Growth" loading="lazy">
-                <div class="gallery-overlay">
-                    <span class="gallery-tag blue">Teamwork</span>
-                    <h4>Strategy &amp; Execution</h4>
-                    <p>Designing affordable digital growth tools for India</p>
-                </div>
-                <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-            </div>
-        </div>
-
-        <button class="h-scroll-btn next" id="hScrollNext" aria-label="Scroll right">
-            <i class="fas fa-chevron-right"></i>
-        </button>
-    </div>
-
-
-        
-
         <!-- 6. Challenges, Growth & Mindset -->
         <section class="section-card col-6 reveal">
             <div class="section-header">
@@ -1119,6 +1281,100 @@
                     <li><i class="fas fa-graduation-cap"></i> <span>Academic responsibilities alongside business</span></li>
                 </ul>
                 <p>Yet, these challenges became his greatest training ground. Today, at <span class="dynamic-age-tag"><span class="js-exact-age">20</span>+</span>, he operates with maturity, clarity, and strategic vision far beyond his years.</p>
+            </div>
+        </section>
+
+        <!-- Horizontal Gallery Section -->
+        <section id="gallery" class="section-card col-12 reveal">
+            <div class="gallery-header-row">
+                <div class="gallery-title-group">
+                    <div class="icon-box"><i class="fas fa-images"></i></div>
+                    <div>
+                        <h2 class="section-title">Moments &amp; Milestones Gallery</h2>
+                        <span class="gallery-subtitle">Glimpses of Future Top India, Rozgarfly &amp; Medical AI journey</span>
+                    </div>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="gallery-filters" role="tablist">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="ventures">Ventures</button>
+                    <button class="filter-btn" data-filter="tech">Tech &amp; AI</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                </div>
+            </div>
+
+            <!-- Horizontal Gallery Track -->
+            <div class="horizontal-gallery-wrapper">
+                <button class="h-scroll-btn prev" id="hScrollPrev" aria-label="Scroll left">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="horizontal-gallery" id="horizontalGallery">
+                    <div class="gallery-item h-item" data-category="ventures">
+                        <img src="image/CEO.jpg" alt="Rakibur Islam - Founder & CEO" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Leadership</span>
+                            <h4>Founder &amp; CEO</h4>
+                            <p>Leading Future Top India from Guwahati, Assam</p>
+                        </div>
+                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    </div>
+
+                    <div class="gallery-item h-item" data-category="tech">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Software & Automation Development" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag teal">Software</span>
+                            <h4>Future Top India Tech</h4>
+                            <p>Building scalable web, app &amp; automation systems</p>
+                        </div>
+                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    </div>
+
+                    <div class="gallery-item h-item" data-category="ventures">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Rozgarfly Employment Platform" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag blue">Product</span>
+                            <h4>Rozgarfly App</h4>
+                            <p>Connecting Indian youth with genuine career opportunities</p>
+                        </div>
+                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    </div>
+
+                    <div class="gallery-item h-item" data-category="tech">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="B.Pharmacy & Medical AI Vision" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag teal">Healthcare + AI</span>
+                            <h4>Medical AI Innovation</h4>
+                            <p>Bridging B.Pharmacy insights with Artificial Intelligence</p>
+                        </div>
+                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    </div>
+
+                    <div class="gallery-item h-item" data-category="events">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Startup & Youth Empowerment" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Community</span>
+                            <h4>Youth &amp; Startup Connect</h4>
+                            <p>Collaborating with colleges, businesses &amp; innovators</p>
+                        </div>
+                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    </div>
+
+                    <div class="gallery-item h-item" data-category="events">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Strategy & Growth" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag blue">Teamwork</span>
+                            <h4>Strategy &amp; Execution</h4>
+                            <p>Designing affordable digital growth tools for India</p>
+                        </div>
+                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    </div>
+                </div>
+
+                <button class="h-scroll-btn next" id="hScrollNext" aria-label="Scroll right">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
             </div>
         </section>
 
@@ -1193,6 +1449,20 @@
 
 </div>
 
+<!-- Fullscreen Lightbox Modal -->
+<div class="lightbox-modal" id="lightboxModal" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="">
+        <div class="lightbox-caption">
+            <h4 id="lightboxTitle"></h4>
+            <p id="lightboxDesc"></p>
+        </div>
+    </div>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+</div>
+
 <script>
     (function () {
         // Exact Age Calculation from DOB: 15 October 2006
@@ -1248,64 +1518,131 @@
         }, { threshold: 0.08 });
 
         document.querySelectorAll('.reveal').forEach(card => observer.observe(card));
+
+        // ================= GALLERY FILTER, HORIZONTAL SCROLL & LIGHTBOX =================
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+        const hGallery = document.getElementById('horizontalGallery');
+        const hPrev = document.getElementById('hScrollPrev');
+        const hNext = document.getElementById('hScrollNext');
+
+        const lightboxModal = document.getElementById('lightboxModal');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxTitle = document.getElementById('lightboxTitle');
+        const lightboxDesc = document.getElementById('lightboxDesc');
+        let currentIndex = 0;
+
+        // Category Filtering
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                galleryItems.forEach(item => {
+                    const match = filter === 'all' || item.dataset.category === filter;
+                    item.classList.toggle('hide', !match);
+                });
+
+                if (hGallery) {
+                    hGallery.scrollTo({ left: 0, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Horizontal Scroll Arrows & Mouse Drag
+        let hasDragged = false;
+        if (hGallery && hPrev && hNext) {
+            const scrollStep = 316;
+            let isDown = false;
+            let startX = 0;
+            let scrollLeftStart = 0;
+
+            hPrev.addEventListener('click', () => {
+                hGallery.scrollBy({ left: -scrollStep, behavior: 'smooth' });
+            });
+
+            hNext.addEventListener('click', () => {
+                hGallery.scrollBy({ left: scrollStep, behavior: 'smooth' });
+            });
+
+            hGallery.addEventListener('mousedown', (e) => {
+                if (e.button !== 0) return;
+                isDown = true;
+                hasDragged = false;
+                hGallery.classList.add('dragging');
+                startX = e.pageX - hGallery.offsetLeft;
+                scrollLeftStart = hGallery.scrollLeft;
+            });
+
+            window.addEventListener('mouseup', () => {
+                if (!isDown) return;
+                isDown = false;
+                hGallery.classList.remove('dragging');
+                setTimeout(() => { hasDragged = false; }, 50);
+            });
+
+            hGallery.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - hGallery.offsetLeft;
+                const walk = (x - startX) * 1.3;
+                if (Math.abs(walk) > 5) hasDragged = true;
+                hGallery.scrollLeft = scrollLeftStart - walk;
+            });
+        }
+
+        // Lightbox Controls
+        function getVisibleItems() {
+            return galleryItems.filter(item => !item.classList.contains('hide'));
+        }
+
+        function openLightbox(index) {
+            const visible = getVisibleItems();
+            if (!visible.length) return;
+            currentIndex = (index + visible.length) % visible.length;
+
+            const target = visible[currentIndex];
+            const img = target.querySelector('img');
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxTitle.textContent = target.querySelector('h4').textContent;
+            lightboxDesc.textContent = target.querySelector('p').textContent;
+
+            lightboxModal.classList.add('open');
+            lightboxModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightboxModal.classList.remove('open');
+            lightboxModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                if (hasDragged) return;
+                const visible = getVisibleItems();
+                openLightbox(visible.indexOf(item));
+            });
+        });
+
+        document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+        document.getElementById('lightboxPrev').addEventListener('click', () => openLightbox(currentIndex - 1));
+        document.getElementById('lightboxNext').addEventListener('click', () => openLightbox(currentIndex + 1));
+
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightboxModal.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
+            if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
+        });
     })();
-
-
-
-   // ================= HORIZONTAL SCROLL & DRAG =================
-const hGallery = document.getElementById('horizontalGallery');
-const hPrev = document.getElementById('hScrollPrev');
-const hNext = document.getElementById('hScrollNext');
-
-if (hGallery && hPrev && hNext) {
-    const scrollStep = 330;
-    let isDown = false;
-    let hasDragged = false;
-    let startX = 0;
-    let scrollLeftStart = 0;
-
-    hPrev.addEventListener('click', () => {
-        hGallery.scrollBy({ left: -scrollStep, behavior: 'smooth' });
-    });
-
-    hNext.addEventListener('click', () => {
-        hGallery.scrollBy({ left: scrollStep, behavior: 'smooth' });
-    });
-
-    hGallery.addEventListener('mousedown', (e) => {
-        if (e.button !== 0) return;
-        isDown = true;
-        hasDragged = false;
-        hGallery.classList.add('dragging');
-        startX = e.pageX - hGallery.offsetLeft;
-        scrollLeftStart = hGallery.scrollLeft;
-    });
-
-    window.addEventListener('mouseup', () => {
-        if (!isDown) return;
-        isDown = false;
-        hGallery.classList.remove('dragging');
-        setTimeout(() => { hasDragged = false; }, 50);
-    });
-
-    hGallery.addEventListener('mousemove', (e) => {
-        if (!isDown) return;
-        e.preventDefault();
-        const x = e.pageX - hGallery.offsetLeft;
-        const walk = (x - startX) * 1.3;
-        if (Math.abs(walk) > 5) hasDragged = true;
-        hGallery.scrollLeft = scrollLeftStart - walk;
-    });
-
-    // Prevent accidental lightbox open right after dragging
-    galleryItems.forEach(item => {
-        item.addEventListener('click', (e) => {
-            if (hasDragged) {
-                e.stopImmediatePropagation();
-            }
-        }, true);
-    });
-}
 </script>
 </body>
 </html>
