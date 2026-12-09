@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <meta name="theme-color" content="#070b14">
+    <meta name="theme-color" content="#040914">
     
     <!-- Primary SEO Meta Tags -->
-    <title>Rakibur Islam — CEO of Future Top India</title>
+    <title>Rakibur Islam — Founder & CEO of Future Top India</title>
     <meta name="title" content="Rakibur Islam – Young Entrepreneur, Tech Founder & Medical AI Visionary">
     <meta name="description" content="Rakibur Islam, visionary entrepreneur from Morigaon, Assam. Founded Future Top India at age 15, creator of Rozgarfly App, B.Pharmacy student & Medical AI visionary transforming tech, healthcare & employment in India.">
     <meta name="keywords" content="Rakibur Islam, Future Top India founder, Rozgarfly App, young entrepreneur Assam, medical AI innovator, software company founder at 15, B.Pharmacy student entrepreneur, tech for employment, Indian startup founder">
@@ -39,15 +39,52 @@
     <meta name="twitter:image" content="image/CEO.jpg">
     <meta name="twitter:image:alt" content="Rakibur Islam – young entrepreneur and software founder">
     
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png">
+
+    <!-- Google Fonts: Inter & Playfair Display (Matching Director Executive Design) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
     
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#040914',
+                            900: '#071124',
+                            800: '#0D1E3D',
+                            700: '#162F5B',
+                        },
+                        gold: {
+                            300: '#F3D687',
+                            400: '#E5BF5B',
+                            500: '#D4AF37',
+                            600: '#B59124',
+                        },
+                        slate: {
+                            850: '#1E293B',
+                        }
+                    },
+                    boxShadow: {
+                        'executive': '0 20px 50px -12px rgba(7, 17, 36, 0.12)',
+                        'gold-glow': '0 10px 30px -5px rgba(212, 175, 55, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
@@ -164,1485 +201,1086 @@
     </script>
 
     <style>
-        :root {
-            --bg-dark: #060913;
-            --bg-card: rgba(15, 23, 42, 0.65);
-            --bg-card-hover: rgba(22, 33, 58, 0.85);
-            --border-glass: rgba(255, 255, 255, 0.09);
-            --border-glow: rgba(242, 122, 35, 0.35);
-            --accent-orange: #f27a23;
-            --accent-orange-glow: rgba(242, 122, 35, 0.25);
-            --accent-teal: #10b981;
-            --accent-blue: #0095f6;
-            --text-primary: #f8fafc;
-            --text-secondary: #cbd5e1;
-            --text-muted: #94a3b8;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
+        /* Executive Styling & Animations matching Director Profile */
         body {
-            background-color: var(--bg-dark);
-            background-image: 
-                radial-gradient(circle at 15% 10%, rgba(242, 122, 35, 0.14) 0%, transparent 40%),
-                radial-gradient(circle at 85% 30%, rgba(16, 185, 129, 0.11) 0%, transparent 42%),
-                radial-gradient(circle at 50% 85%, rgba(0, 149, 246, 0.1) 0%, transparent 45%);
-            background-attachment: fixed;
-            font-family: 'Inter', system-ui, -apple-system, sans-serif;
-            color: var(--text-primary);
-            line-height: 1.65;
+            background-color: #F8FAFC;
+            color: #1E293B;
             overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
         }
 
-        /* Subtle Ambient Grid Overlay */
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                              linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-            background-size: 38px 38px;
-            pointer-events: none;
-            z-index: -1;
+        .hero-pattern {
+            background-color: #071124;
+            background-image: 
+                radial-gradient(at 85% 15%, rgba(212, 175, 55, 0.14) 0px, transparent 50%),
+                radial-gradient(at 15% 85%, rgba(22, 47, 91, 0.6) 0px, transparent 55%),
+                linear-gradient(135deg, #040914 0%, #071124 50%, #0D1E3D 100%);
         }
 
-        /* Top Scroll Progress Bar */
-        .scroll-progress {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 3px;
-            width: 0%;
-            background: linear-gradient(90deg, var(--accent-orange), #fbbf24, var(--accent-teal));
-            z-index: 1000;
-            transition: width 0.1s ease-out;
-        }
-
-        /* Floating Navigation Pill */
-        .top-nav {
-            position: sticky;
-            top: 14px;
-            z-index: 99;
-            max-width: 920px;
-            margin: 14px auto 0;
-            padding: 0 16px;
-        }
-
-        .nav-inner {
-            background: rgba(10, 15, 28, 0.78);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border: 1px solid var(--border-glass);
-            border-radius: 100px;
-            padding: 10px 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
-        }
-
-        .nav-brand {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 700;
-            font-size: 0.95rem;
-            color: #fff;
-            text-decoration: none;
-        }
-
-        .nav-brand .dot {
-            width: 9px;
-            height: 9px;
-            border-radius: 50%;
-            background: var(--accent-orange);
-            box-shadow: 0 0 10px var(--accent-orange);
-            animation: pulseDot 2s infinite;
-        }
-
-        @keyframes pulseDot {
-            0%, 100% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.35); opacity: 0.65; }
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 18px;
-        }
-
-        .nav-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.82rem;
-            font-weight: 500;
-            transition: color 0.25s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent-orange);
-        }
-
-        .nav-age-pill {
-            background: rgba(242, 122, 35, 0.14);
-            border: 1px solid rgba(242, 122, 35, 0.35);
-            color: #ff9d57;
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 4px 12px;
-            border-radius: 50px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* Main Container */
-        .app-shell {
-            max-width: 920px;
-            margin: 24px auto 60px;
-            padding: 0 16px;
-        }
-
-        /* HERO SECTION */
-        .hero-card {
-            position: relative;
-            background: linear-gradient(145deg, rgba(17, 25, 46, 0.88) 0%, rgba(9, 14, 26, 0.94) 100%);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 28px;
-            padding: 36px 32px;
-            margin-bottom: 24px;
-            box-shadow: 0 28px 60px -15px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-            overflow: hidden;
-        }
-
-        .hero-card::before {
-            content: "";
-            position: absolute;
-            top: -80px;
-            right: -80px;
-            width: 280px;
-            height: 280px;
-            background: radial-gradient(circle, rgba(242, 122, 35, 0.24) 0%, transparent 70%);
-            pointer-events: none;
-        }
-
-        .hero-top {
-            display: flex;
-            align-items: center;
-            gap: 24px;
-            flex-wrap: wrap;
-        }
-
-        .avatar-wrapper {
-            position: relative;
-            width: 102px;
-            height: 102px;
-            flex-shrink: 0;
-        }
-
-        .avatar-ring {
-            position: absolute;
-            inset: -4px;
-            border-radius: 50%;
-            background: conic-gradient(from 0deg, var(--accent-orange), #fbbf24, var(--accent-teal), var(--accent-blue), var(--accent-orange));
-            animation: spinRing 8s linear infinite;
-        }
-
-        @keyframes spinRing {
-            to { transform: rotate(360deg); }
-        }
-
-        .avatar-icon {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 3px solid #0b1120;
-            background: #131c31;
-            z-index: 1;
-        }
-
-        .avatar-icon img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.4s ease;
-        }
-
-        .avatar-wrapper:hover .avatar-icon img {
-            transform: scale(1.06);
-        }
-
-        .verified-badge {
-            position: absolute;
-            bottom: 2px;
-            right: 2px;
-            width: 26px;
-            height: 26px;
-            background: var(--accent-blue);
-            color: #fff;
-            border-radius: 50%;
-            border: 2.5px solid #0b1120;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.72rem;
-            z-index: 2;
-            box-shadow: 0 4px 12px rgba(0, 149, 246, 0.5);
-        }
-
-        .hero-info {
-            flex: 1;
-            min-width: 240px;
-        }
-
-        .hero-eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.74rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.2px;
-            color: var(--accent-orange);
-            background: rgba(242, 122, 35, 0.12);
-            border: 1px solid rgba(242, 122, 35, 0.28);
-            padding: 4px 12px;
-            border-radius: 50px;
-            margin-bottom: 10px;
-        }
-
-        .hero-info h1 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: clamp(1.95rem, 4vw, 2.65rem);
-            font-weight: 800;
-            letter-spacing: -0.6px;
-            line-height: 1.15;
-            background: linear-gradient(135deg, #ffffff 30%, #cbd5e1 100%);
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F3D687 0%, #D4AF37 50%, #B59124 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            margin-bottom: 10px;
         }
 
-        .hero-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 14px;
-            font-size: 0.88rem;
-            color: var(--text-secondary);
-        }
-
-        .hero-meta span {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(255, 255, 255, 0.05);
-            padding: 5px 12px;
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.07);
-        }
-
-        .hero-meta i {
-            color: var(--accent-orange);
-        }
-
-        /* Dynamic Stats Bento Strip */
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
-            margin-top: 26px;
-            padding-top: 22px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .stat-pill {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
-            padding: 14px 16px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
-        }
-
-        .stat-pill:hover {
-            transform: translateY(-2px);
-            background: rgba(255, 255, 255, 0.07);
-            border-color: rgba(242, 122, 35, 0.38);
-        }
-
-        .stat-icon {
-            width: 38px;
-            height: 38px;
-            border-radius: 11px;
-            background: rgba(242, 122, 35, 0.15);
-            color: var(--accent-orange);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1rem;
-            flex-shrink: 0;
-        }
-
-        .stat-pill:nth-child(2) .stat-icon {
-            background: rgba(16, 185, 129, 0.15);
-            color: var(--accent-teal);
-        }
-
-        .stat-pill:nth-child(3) .stat-icon {
-            background: rgba(0, 149, 246, 0.15);
-            color: var(--accent-blue);
-        }
-
-        .stat-text strong {
-            display: block;
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: #fff;
-            line-height: 1.25;
-        }
-
-        .stat-text small {
-            font-size: 0.74rem;
-            color: var(--text-muted);
-        }
-
-        /* BENTO LAYOUT FOR CONTENT SECTIONS */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            gap: 20px;
-        }
-
-        .col-12 { grid-column: span 12; }
-        .col-6 { grid-column: span 6; }
-
-        .section-card {
-            background: var(--bg-card);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-radius: 24px;
-            padding: 28px;
-            border: 1px solid var(--border-glass);
-            box-shadow: 0 14px 35px -10px rgba(0, 0, 0, 0.45);
-            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, background 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .section-card:hover {
-            transform: translateY(-3px);
-            border-color: rgba(255, 255, 255, 0.16);
-            background: var(--bg-card-hover);
-        }
-
-        .section-header {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            margin-bottom: 18px;
-        }
-
-        .icon-box {
-            width: 44px;
-            height: 44px;
-            border-radius: 13px;
-            background: linear-gradient(135deg, rgba(242, 122, 35, 0.2), rgba(242, 122, 35, 0.05));
-            border: 1px solid rgba(242, 122, 35, 0.3);
-            color: var(--accent-orange);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            flex-shrink: 0;
-        }
-
-        .icon-box.teal {
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(16, 185, 129, 0.05));
-            border-color: rgba(16, 185, 129, 0.3);
-            color: var(--accent-teal);
-        }
-
-        .icon-box.blue {
-            background: linear-gradient(135deg, rgba(0, 149, 246, 0.2), rgba(0, 149, 246, 0.05));
-            border-color: rgba(0, 149, 246, 0.3);
-            color: var(--accent-blue);
-        }
-
-        .section-title {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1.32rem;
-            font-weight: 700;
-            color: #ffffff;
-            letter-spacing: -0.25px;
-            line-height: 1.3;
-        }
-
-        .content-text {
-            font-size: 0.96rem;
-            color: var(--text-secondary);
-            font-weight: 400;
-        }
-
-        .content-text p {
-            margin-bottom: 14px;
-        }
-
-        .content-text p:last-child {
-            margin-bottom: 0;
-        }
-
-        .content-text strong {
-            color: #ffffff;
-            font-weight: 600;
-        }
-
-        .content-text i {
-            color: #ffb178;
-        }
-
-        .lead-subtitle {
-            display: inline-block;
-            color: #ff9f5a;
-            font-weight: 600;
-            font-size: 0.92rem;
-            margin-bottom: 8px;
-        }
-
-        /* Styled Feature / Bullet Lists */
-        .bullet-list {
-            list-style: none;
-            margin: 14px 0;
-            display: grid;
-            gap: 10px;
-        }
-
-        .bullet-list.grid-2 {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .bullet-list li {
-            background: rgba(255, 255, 255, 0.035);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 12px;
-            padding: 11px 14px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 0.92rem;
-            color: #e2e8f0;
-            transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-        }
-
-        .bullet-list li:hover {
-            background: rgba(255, 255, 255, 0.065);
-            border-color: rgba(242, 122, 35, 0.3);
-            transform: translateX(3px);
-        }
-
-        .bullet-list li i {
-            color: var(--accent-teal);
-            font-size: 1rem;
-            width: 20px;
-            text-align: center;
-            flex-shrink: 0;
-        }
-
-        .bullet-list.orange-icons li i {
-            color: var(--accent-orange);
-        }
-
-        /* Mission & Quote Blocks */
-        .mission-box {
-            margin-top: 18px;
-            background: linear-gradient(135deg, rgba(242, 122, 35, 0.14), rgba(16, 185, 129, 0.08));
-            border: 1px solid rgba(242, 122, 35, 0.3);
-            border-radius: 16px;
-            padding: 16px 20px;
-            text-align: center;
-            font-weight: 600;
-            color: #fff;
-            font-size: 0.96rem;
-        }
-
-        .mission-box i {
-            color: var(--accent-orange);
-            margin-right: 6px;
-        }
-
-        .quote-block {
-            position: relative;
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(0, 149, 246, 0.08));
-            border: 1px solid rgba(16, 185, 129, 0.3);
-            border-left: 4px solid var(--accent-teal);
-            padding: 20px 22px;
-            border-radius: 16px;
-            font-size: 1.02rem;
-            font-weight: 600;
-            color: #f1f5f9;
-            margin: 6px 0 14px;
-            line-height: 1.6;
-        }
-
-        /* Conclusion Highlight Card */
-        .conclusion-card {
-            background: linear-gradient(145deg, rgba(242, 122, 35, 0.14) 0%, rgba(15, 23, 42, 0.85) 100%);
-            border: 1px solid rgba(242, 122, 35, 0.32);
-        }
-
-        /* Dynamic Age Pill Highlight */
-        .dynamic-age-tag {
-            display: inline-block;
-            background: rgba(242, 122, 35, 0.18);
-            color: #ffb074;
-            padding: 0 7px;
-            border-radius: 6px;
-            font-weight: 700;
-            border: 1px solid rgba(242, 122, 35, 0.35);
-        }
-
-        /* ================= HORIZONTAL GALLERY & LIGHTBOX STYLES ================= */
-        .gallery-header-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 14px;
-            flex-wrap: wrap;
-            margin-bottom: 18px;
-        }
-
-        .gallery-title-group {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-        }
-
-        .gallery-subtitle {
-            display: block;
-            font-size: 0.82rem;
-            color: var(--text-muted);
-            margin-top: 2px;
-        }
-
-        .gallery-filters {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-
-        .filter-btn {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--border-glass);
-            color: var(--text-muted);
-            font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
-            font-weight: 600;
-            padding: 6px 14px;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: all 0.25s ease;
-        }
-
-        .filter-btn:hover {
-            color: #fff;
-            border-color: rgba(242, 122, 35, 0.4);
-            background: rgba(242, 122, 35, 0.1);
-        }
-
-        .filter-btn.active {
-            background: var(--accent-orange);
-            border-color: var(--accent-orange);
-            color: #fff;
-            box-shadow: 0 4px 14px var(--accent-orange-glow);
-        }
-
-        .horizontal-gallery-wrapper {
-            position: relative;
-            margin-top: 6px;
-        }
-
-        .horizontal-gallery {
-            display: flex;
-            gap: 16px;
-            overflow-x: auto;
-            scroll-behavior: smooth;
-            scroll-snap-type: x mandatory;
-            padding: 4px 2px 14px;
-            scrollbar-width: thin;
-            scrollbar-color: rgba(242, 122, 35, 0.45) rgba(255, 255, 255, 0.04);
-            cursor: grab;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        .horizontal-gallery.dragging {
-            cursor: grabbing;
-            scroll-behavior: auto;
-            scroll-snap-type: none;
-            user-select: none;
-        }
-
-        .horizontal-gallery::-webkit-scrollbar {
-            height: 7px;
-        }
-
-        .horizontal-gallery::-webkit-scrollbar-track {
-            background: rgba(255, 255, 255, 0.04);
-            border-radius: 999px;
-        }
-
-        .horizontal-gallery::-webkit-scrollbar-thumb {
-            background: rgba(242, 122, 35, 0.45);
-            border-radius: 999px;
-        }
-
-        .horizontal-gallery::-webkit-scrollbar-thumb:hover {
-            background: var(--accent-orange);
-        }
-
-        .gallery-item.h-item {
-            position: relative;
-            flex: 0 0 300px;
-            height: 230px;
-            border-radius: 18px;
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: #0d1526;
-            cursor: pointer;
-            scroll-snap-align: start;
-            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .gallery-item.hide {
-            display: none;
-        }
-
-        .gallery-item.h-item:hover {
-            transform: translateY(-4px);
-            border-color: rgba(242, 122, 35, 0.45);
-            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
-        }
-
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            pointer-events: none;
-            transition: transform 0.5s ease;
-        }
-
-        .gallery-item.h-item:hover img {
-            transform: scale(1.08);
-        }
-
-        .gallery-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(6, 9, 19, 0.94) 10%, rgba(6, 9, 19, 0.35) 55%, transparent 100%);
-            padding: 18px;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            pointer-events: none;
-        }
-
-        .gallery-tag {
-            align-self: flex-start;
-            font-size: 0.68rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            padding: 3px 9px;
-            border-radius: 6px;
-            margin-bottom: 6px;
-            background: rgba(242, 122, 35, 0.22);
-            color: #ffb074;
-            border: 1px solid rgba(242, 122, 35, 0.4);
-        }
-
-        .gallery-tag.teal {
-            background: rgba(16, 185, 129, 0.22);
-            color: #6ee7b7;
-            border-color: rgba(16, 185, 129, 0.4);
-        }
-
-        .gallery-tag.blue {
-            background: rgba(0, 149, 246, 0.22);
-            color: #7dd3fc;
-            border-color: rgba(0, 149, 246, 0.4);
-        }
-
-        .gallery-overlay h4 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1rem;
-            font-weight: 700;
-            color: #fff;
-            margin-bottom: 2px;
-        }
-
-        .gallery-overlay p {
-            font-size: 0.78rem;
-            color: var(--text-secondary);
-            line-height: 1.4;
-        }
-
-        .gallery-zoom {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            width: 32px;
-            height: 32px;
-            border-radius: 50%;
-            background: rgba(10, 15, 28, 0.72);
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.78rem;
-            opacity: 0;
-            transform: scale(0.85);
-            transition: all 0.25s ease;
-            pointer-events: none;
-        }
-
-        .gallery-item.h-item:hover .gallery-zoom {
-            opacity: 1;
-            transform: scale(1);
-        }
-
-        .h-scroll-btn {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-56%);
-            z-index: 4;
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background: rgba(10, 15, 28, 0.88);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
-            transition: all 0.25s ease;
-        }
-
-        .h-scroll-btn:hover {
-            background: var(--accent-orange);
-            border-color: var(--accent-orange);
-            transform: translateY(-56%) scale(1.06);
-        }
-
-        .h-scroll-btn.prev { left: 10px; }
-        .h-scroll-btn.next { right: 10px; }
-
-        /* Fullscreen Lightbox Modal */
-        .lightbox-modal {
-            position: fixed;
-            inset: 0;
-            background: rgba(4, 7, 15, 0.92);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            z-index: 2000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.3s ease;
-        }
-
-        .lightbox-modal.open {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        .lightbox-content {
-            max-width: 820px;
-            width: 100%;
-            text-align: center;
-        }
-
-        .lightbox-content img {
-            max-height: 70vh;
-            max-width: 100%;
-            border-radius: 18px;
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
-        }
-
-        .lightbox-caption {
-            margin-top: 14px;
-        }
-
-        .lightbox-caption h4 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1.15rem;
-            color: #fff;
-        }
-
-        .lightbox-caption p {
-            font-size: 0.88rem;
-            color: var(--text-muted);
-            margin-top: 4px;
-        }
-
-        .lightbox-close,
-        .lightbox-nav {
-            position: fixed;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #fff;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.05rem;
-            transition: background 0.2s ease, transform 0.2s ease;
-            z-index: 2005;
-        }
-
-        .lightbox-close:hover,
-        .lightbox-nav:hover {
-            background: var(--accent-orange);
-            border-color: var(--accent-orange);
-        }
-
-        .lightbox-close { top: 20px; right: 20px; }
-        .lightbox-nav.prev { left: 20px; top: 50%; transform: translateY(-50%); }
-        .lightbox-nav.next { right: 20px; top: 50%; transform: translateY(-50%); }
-
-        /* Footer */
-        .footer-note {
-            margin-top: 32px;
-            padding: 20px;
-            text-align: center;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            color: var(--text-muted);
-            font-size: 0.82rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .footer-note strong {
-            color: #e2e8f0;
-        }
-
-        /* Reveal Animation */
+        /* Scroll Reveal Animation */
         .reveal {
             opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            transform: translateY(28px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
         }
-
-        .reveal.visible {
+        .reveal.active {
             opacity: 1;
             transform: translateY(0);
         }
 
-        /* Responsive Adjustments */
-        @media (max-width: 768px) {
-            .col-6 {
-                grid-column: span 12;
-            }
-            .stats-grid {
-                grid-template-columns: 1fr;
-            }
-            .bullet-list.grid-2 {
-                grid-template-columns: 1fr;
-            }
-            .nav-links {
-                display: none;
-            }
-            .hero-card {
-                padding: 26px 20px;
-                border-radius: 22px;
-            }
-            .section-card {
-                padding: 22px 20px;
-                border-radius: 20px;
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #071124;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B59124;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+
+        /* Timeline Connector Line */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 20px;
+            width: 2px;
+            background: linear-gradient(to bottom, #D4AF37, rgba(212, 175, 55, 0.15));
+        }
+        @media (min-width: 768px) {
+            .timeline-line::before {
+                left: 50%;
+                transform: translateX(-50%);
             }
         }
 
-        @media (max-width: 600px) {
-            .gallery-item.h-item {
-                flex: 0 0 250px;
-                height: 195px;
-            }
-            .h-scroll-btn {
-                width: 34px;
-                height: 34px;
-            }
-            .lightbox-nav {
-                width: 38px;
-                height: 38px;
-            }
-            .lightbox-nav.prev { left: 10px; }
-            .lightbox-nav.next { right: 10px; }
+        /* Gallery Filtering Hide */
+        .gallery-card.hide {
+            display: none;
         }
     </style>
 </head>
-<body>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950">
 
-<div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-gold-600 via-gold-400 to-gold-300 z-50 transition-all duration-150" style="width: 0%;"></div>
 
-<!-- Top Floating Bar -->
-<nav class="top-nav">
-    <div class="nav-inner">
-        <a href="#" class="nav-brand">
-            <span class="dot"></span>
-            <span>Rakibur Islam</span>
-        </a>
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#journey">Journey</a>
-            <a href="#ventures">Ventures</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#vision">Vision</a>
-        </div>
-        <div class="nav-age-pill" title="Auto-calculated from 15 Oct 2006">
-            <i class="fas fa-bolt"></i>
-            <span>Age: <span class="js-exact-age">20</span> yrs</span>
-        </div>
-    </div>
-</nav>
+    <!-- Navigation Bar -->
+    <header id="navbar" class="fixed w-full top-0 z-40 transition-all duration-300 bg-navy-950/85 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand / Name -->
+                <a href="#top" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-950 font-serif font-bold text-xl shadow-gold-glow group-hover:scale-105 transition-transform">
+                        RI
+                    </div>
+                    <div>
+                        <span class="block text-white font-serif font-bold text-lg tracking-wide leading-none">MR. RAKIBUR ISLAM</span>
+                        <span class="block text-gold-400 text-[11px] uppercase tracking-[0.2em] mt-1 font-medium">Founder & CEO • Future Top India</span>
+                    </div>
+                </a>
 
-<div class="app-shell">
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-300">
+                    <a href="#about" class="hover:text-gold-400 transition-colors">Biography</a>
+                    <a href="#education" class="hover:text-gold-400 transition-colors">Education</a>
+                    <a href="#ventures" class="hover:text-gold-400 transition-colors">Ventures</a>
+                    <a href="#milestones" class="hover:text-gold-400 transition-colors">Milestones</a>
+                    <a href="#vision" class="hover:text-gold-400 transition-colors">Vision</a>
+                    <a href="#gallery" class="hover:text-gold-400 transition-colors">Gallery</a>
+                    <span class="px-3.5 py-1.5 rounded-full bg-gold-500/15 border border-gold-500/40 text-gold-300 text-xs font-semibold tracking-wider" title="Auto-calculated from 15 October 2006">
+                        Age: <span class="js-exact-age">20</span> Yrs
+                    </span>
+                </nav>
 
-    <!-- HERO CARD -->
-    <header class="hero-card reveal visible">
-        <div class="hero-top">
-            <div class="avatar-wrapper">
-                <div class="avatar-ring"></div>
-                <div class="avatar-icon">
-                    <img src="image/CEO.jpg" alt="Rakibur Islam">
-                </div>
-                <div class="verified-badge" title="Verified Founder">
-                    <i class="fas fa-check"></i>
-                </div>
-            </div>
-
-            <div class="hero-info">
-                <div class="hero-eyebrow">
-                    <i class="fas fa-crown"></i> Founder &amp; CEO · Future Top India
-                </div>
-                <h1>Rakibur Islam</h1>
-                <div class="hero-meta">
-                    <span><i class="fas fa-map-marker-alt"></i> Morigaon, Assam</span>
-                    <span><i class="far fa-calendar-alt"></i> Born 15 Oct 2006 (<strong class="js-exact-age" style="color:#fff;">20</strong> Years Old)</span>
-                </div>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden text-slate-200 hover:text-gold-400 p-2 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
             </div>
         </div>
 
-        <div class="stats-grid">
-            <div class="stat-pill">
-                <div class="stat-icon"><i class="fas fa-laptop-code"></i></div>
-                <div class="stat-text">
-                    <strong>Founder @<span class="js-exact-age">20</span></strong>
-                    <small>Started at age 15</small>
-                </div>
-            </div>
-            <div class="stat-pill">
-                <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
-                <div class="stat-text">
-                    <strong>B.Pharmacy + Software Developer</strong>
-                    <small>Tech &amp; Healthcare</small>
-                </div>
-            </div>
-            <div class="stat-pill">
-                <div class="stat-icon"><i class="fas fa-lightbulb"></i></div>
-                <div class="stat-text">
-                    <strong>Medical AI vision</strong>
-                    <small>Next-Gen Innovation</small>
-                </div>
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-b border-white/10 px-6 pt-4 pb-6 space-y-3 shadow-2xl">
+            <a href="#about" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium border-b border-white/5">1. Visionary Entrepreneur & Profile</a>
+            <a href="#education" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium border-b border-white/5">2. Education & Early Beginning</a>
+            <a href="#ventures" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium border-b border-white/5">3. Future Top India & Rozgarfly App</a>
+            <a href="#milestones" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium border-b border-white/5">4. Challenges & Achievements</a>
+            <a href="#vision" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium border-b border-white/5">5. Vision & Message to Youth</a>
+            <a href="#gallery" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium">6. Moments & Milestones Gallery</a>
+            <div class="pt-3 flex items-center justify-between gap-3">
+                <span class="px-4 py-2.5 rounded-lg bg-white/5 border border-gold-500/30 text-gold-300 text-xs font-semibold">
+                    Age: <span class="js-exact-age">20</span> Years
+                </span>
+                <a href="https://futuretopindia.com" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold text-sm">
+                    Future Top India
+                </a>
             </div>
         </div>
     </header>
 
-    <!-- BENTO SECTIONS -->
-    <main class="bento-grid">
+    <!-- HERO SECTION -->
+    <section id="top" class="hero-pattern pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden">
+        <!-- Decorative Ambient Rings -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full border border-gold-500/10 pointer-events-none"></div>
+        <div class="absolute top-1/2 -left-32 w-80 h-80 rounded-full bg-gold-500/5 blur-3xl pointer-events-none"></div>
 
-        <!-- 1. Visionary Entrepreneur -->
-        <section id="about" class="section-card col-12 reveal">
-            <div class="section-header">
-                <div class="icon-box"><i class="fas fa-chart-line"></i></div>
-                <h2 class="section-title">Rakibur Islam: A Visionary Entrepreneur</h2>
-            </div>
-            <div class="content-text">
-                <span class="lead-subtitle">Bridging Technology, Healthcare &amp; Employment</span>
-                <p>Born on <strong>15 October 2006</strong> in <strong>Morigaon, Assam, India</strong>, Mr. Rakibur Islam is a young, dynamic, and forward-thinking entrepreneur who represents the new generation of Indian innovators. What truly sets him apart is the fact that he <strong>started his professional entrepreneurial journey at the age of just 15.</strong></p>
-                <p>At an age when most students are still exploring basic career options, Rakibur Islam <strong>founded his software company, <i>Future Top India</i>, at only 15 years old.</strong> Today, at <span class="dynamic-age-tag"><span class="js-exact-age">20</span>+ years of age</span>, he stands as the Founder &amp; Owner of multiple tech-driven initiatives, proving that <strong>vision and execution matter more than age.</strong></p>
-            </div>
-        </section>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Column: Executive Identity -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/5 border border-gold-500/30 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                        <span class="text-gold-300 text-xs font-semibold uppercase tracking-[0.2em]">Founder & CEO · Future Top India</span>
+                    </div>
 
-        <!-- 2. Early Life & Educational Journey -->
-        <section id="journey" class="section-card col-6 reveal">
-            <div class="section-header">
-                <div class="icon-box blue"><i class="fas fa-book-open"></i></div>
-                <h2 class="section-title">Early Life &amp; Educational Journey</h2>
-            </div>
-            <div class="content-text">
-                <p>Rakibur Islam completed his <strong>12th standard</strong> from <strong>Laharighat Golden Senior Secondary School</strong>. From a very young age, he showed a strong inclination toward <strong>technology, systems, and innovation</strong>, which motivated him to step into the world of <strong>software development much earlier than his peers.</strong></p>
-                <p>To strengthen his technical expertise, he pursued and successfully completed a <strong>Software Development in Delhi,</strong> gaining hands-on experience in development, real-world projects, and modern digital systems.</p>
-                <p>Currently, he is pursuing <strong>Bachelor of Pharmacy (B. Pharmacy)</strong> from <strong>Chaitanya Deemed to be University, Hyderabad</strong>, with completion expected in <strong>2028</strong>. This rare combination of IT + Pharmacy allows him to work at the intersection of <strong>technology, healthcare, and artificial intelligence.</strong></p>
-            </div>
-        </section>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-tight">
+                        MR. RAKIBUR <span class="gold-gradient-text">ISLAM</span>
+                    </h1>
 
-        <!-- 3. Entrepreneurial Beginning at 15 -->
-        <section class="section-card col-6 reveal">
-            <div class="section-header">
-                <div class="icon-box"><i class="fas fa-rocket"></i></div>
-                <h2 class="section-title">Entrepreneurial Beginning at 15</h2>
-            </div>
-            <div class="content-text">
-                <p>Rakibur Islam’s entrepreneurial mindset became reality at the age of <strong>15</strong>, when he officially launched <strong>Future Top India</strong> as a <strong>software and technology services company</strong>. Starting at such a young age came with challenges—limited resources, experience gaps, and balancing education—but it also built <strong>exceptional discipline, confidence, and leadership skills.</strong></p>
-                <p>Alongside his studies, he actively worked with <strong>small businesses, colleges, universities, and the medical field,</strong> understanding real operational problems and designing practical tech-based solutions.</p>
-            </div>
-        </section>
+                    <p class="mt-4 text-lg sm:text-xl font-medium text-gold-300 tracking-wide">
+                        Young Entrepreneur, Tech Founder &amp; Medical AI Visionary
+                    </p>
 
-        <!-- 4. Founder of Future Top India -->
-        <section id="ventures" class="section-card col-12 reveal">
-            <div class="section-header">
-                <div class="icon-box"><i class="fas fa-building"></i></div>
-                <h2 class="section-title">Founder of Future Top India</h2>
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 mt-4 text-xs sm:text-sm text-slate-300">
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
+                            <i class="fa-solid fa-location-dot text-gold-400 mr-2"></i> Morigaon, Assam, India
+                        </span>
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
+                            <i class="fa-regular fa-calendar text-gold-400 mr-2"></i> Born 15 Oct 2006 (<strong class="js-exact-age text-white mx-1">20</strong> Years Old)
+                        </span>
+                    </div>
+
+                    <div class="w-20 h-1 bg-gradient-to-r from-gold-500 to-transparent my-6 mx-auto lg:mx-0 rounded-full"></div>
+
+                    <blockquote class="text-slate-200 text-lg sm:text-xl font-serif italic leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        “Bridging Technology, Healthcare &amp; Employment — Proving that vision and execution matter more than age.”
+                    </blockquote>
+
+                    <!-- Quick Key Highlights -->
+                    <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-2xl mx-auto lg:mx-0">
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-4 text-center lg:text-left">
+                            <span class="block font-serif text-xl sm:text-2xl font-bold text-gold-400">Founder @<span class="js-exact-age">20</span></span>
+                            <span class="text-xs text-slate-300 mt-1 block">Started Future Top India at 15</span>
+                        </div>
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-4 text-center lg:text-left">
+                            <span class="block font-serif text-xl sm:text-2xl font-bold text-gold-400">B.Pharm + Dev</span>
+                            <span class="text-xs text-slate-300 mt-1 block">Software Developer &amp; Pharmacy</span>
+                        </div>
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-4 text-center lg:text-left">
+                            <span class="block font-serif text-xl sm:text-2xl font-bold text-gold-400">Medical AI</span>
+                            <span class="text-xs text-slate-300 mt-1 block">Next-Gen Healthcare Vision</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="mt-9 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#about" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold text-sm tracking-wide shadow-gold-glow hover:brightness-110 transition-all flex items-center justify-center">
+                            Explore Executive Profile <i class="fa-solid fa-arrow-down ml-2 text-xs"></i>
+                        </a>
+                        <a href="#gallery" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white hover:border-gold-400/50 hover:bg-white/10 font-medium text-sm tracking-wide transition-all flex items-center justify-center">
+                            <i class="fa-regular fa-images mr-2 text-gold-400"></i> Moments &amp; Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Framed Executive Portrait -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative max-w-sm w-full">
+                        <!-- Offset Gold Frame -->
+                        <div class="absolute -inset-3 rounded-2xl border border-gold-500/40 translate-x-3 translate-y-3 pointer-events-none"></div>
+                        <div class="relative rounded-2xl overflow-hidden bg-navy-800 border border-white/15 shadow-2xl aspect-[4/5]">
+                            <img 
+                                src="image/CEO.jpg" 
+                                alt="Rakibur Islam - Founder & CEO, Future Top India" 
+                                class="w-full h-full object-cover object-top"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22 viewBox=%220 0 400 500%22><rect width=%22400%22 height=%22500%22 fill=%22%230D1E3D%22/><circle cx=%22200%22 cy=%22180%22 r=%2270%22 fill=%22%23162F5B%22 stroke=%22%23D4AF37%22 stroke-width=%222%22/><path d=%22M90 420 C90 320 310 320 310 420%22 fill=%22%23162F5B%22 stroke=%22%23D4AF37%22 stroke-width=%222%22/><text x=%22200%22 y=%22465%22 font-family=%22serif%22 font-size=%2216%22 fill=%22%23D4AF37%22 text-anchor=%22middle%22>Rakibur Islam</text></svg>';"
+                            >
+                            <!-- Verified CEO Badge -->
+                            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-navy-950/85 backdrop-blur-md border border-gold-500/40 text-gold-300 text-xs font-semibold flex items-center gap-1.5">
+                                <i class="fa-solid fa-circle-check text-gold-400"></i> Verified Founder
+                            </div>
+                            <!-- Bottom Glass Badge -->
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950 via-navy-950/90 to-transparent p-6 pt-12">
+                                <p class="text-white font-serif font-bold text-lg">Mr. Rakibur Islam</p>
+                                <p class="text-gold-400 text-xs uppercase tracking-widest mt-0.5">Founder &amp; CEO • Future Top India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-            <div class="content-text">
-                <p>Founded at the age of <strong>15</strong>, <strong>Future Top India in Guwahati</strong> has grown into a multi-service technology company offering:</p>
-                <ul class="bullet-list grid-2 orange-icons">
-                    <li><i class="fas fa-code"></i> <span>Website &amp; App Development</span></li>
-                    <li><i class="fas fa-robot"></i> <span>Software &amp; Automation Solutions</span></li>
-                    <li><i class="fas fa-chart-simple"></i> <span>Digital Marketing &amp; SEO</span></li>
-                    <li><i class="fas fa-chart-line"></i> <span>Business Growth Tools</span></li>
-                    <li><i class="fas fa-briefcase"></i> <span>Job &amp; Hiring Support</span></li>
-                    <li><i class="fas fa-users"></i> <span>Meet Panel &amp; Technical Services</span></li>
-                </ul>
-                <div class="mission-box">
-                    <i class="fas fa-quote-left"></i> “To make powerful technology accessible, affordable, and impactful.”
+        </div>
+    </section>
+
+    <!-- SECTION 1: VISIONARY ENTREPRENEUR & EXECUTIVE DOSSIER -->
+    <section id="about" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Narrative Biography (7 cols) -->
+                <div class="lg:col-span-7 space-y-6 reveal">
+                    <div class="flex items-center space-x-3 mb-2">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">01 / Executive Overview</span>
+                        <span class="h-px w-12 bg-gold-500"></span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Rakibur Islam: A Visionary Entrepreneur</h2>
+                    <p class="text-gold-600 font-semibold text-base tracking-wide">
+                        Bridging Technology, Healthcare &amp; Employment
+                    </p>
+
+                    <div class="space-y-4 text-slate-600 leading-relaxed text-base sm:text-[17px]">
+                        <p>
+                            Born on <strong class="text-navy-900 font-semibold">15 October 2006</strong> in <strong class="text-navy-900 font-semibold">Morigaon, Assam, India</strong>, Mr. Rakibur Islam is a young, dynamic, and forward-thinking entrepreneur who represents the new generation of Indian innovators. What truly sets him apart is the fact that he <strong class="text-navy-900 font-semibold">started his professional entrepreneurial journey at the age of just 15.</strong>
+                        </p>
+                        <p>
+                            At an age when most students are still exploring basic career options, Rakibur Islam <strong class="text-navy-900 font-semibold">founded his software company, <em class="text-navy-900">Future Top India</em>, at only 15 years old.</strong> Today, at <span class="px-2 py-0.5 rounded bg-gold-500/15 text-navy-900 font-bold border border-gold-500/30"><span class="js-exact-age">20</span>+ years of age</span>, he stands as the Founder &amp; Owner of multiple tech-driven initiatives, proving that <strong class="text-navy-900 font-semibold">vision and execution matter more than age.</strong>
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-50 border-l-4 border-gold-500 p-5 rounded-r-xl mt-6">
+                        <p class="text-navy-900 font-serif italic text-base sm:text-lg">
+                            “To make powerful technology accessible, affordable, and impactful.”
+                        </p>
+                        <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold mt-2 block">— Core Mission, Future Top India</span>
+                    </div>
+                </div>
+
+                <!-- Executive Dossier Card (5 cols) -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="bg-navy-900 text-white rounded-2xl p-7 sm:p-8 shadow-executive border border-navy-700 sticky top-28">
+                        <div class="flex items-center justify-between pb-5 mb-6 border-b border-white/10">
+                            <div>
+                                <span class="text-gold-400 text-xs uppercase tracking-[0.2em] font-semibold">Founder Profile</span>
+                                <h3 class="font-serif text-2xl font-bold text-white mt-1">Executive Summary</h3>
+                            </div>
+                            <div class="w-11 h-11 rounded-full bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400">
+                                <i class="fa-solid fa-id-card"></i>
+                            </div>
+                        </div>
+
+                        <dl class="space-y-4 text-sm sm:text-base">
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5 border-b border-white/10">
+                                <dt class="text-slate-400 font-medium">Full Name</dt>
+                                <dd class="text-white font-semibold mt-0.5 sm:mt-0">Mr. Rakibur Islam</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5 border-b border-white/10">
+                                <dt class="text-slate-400 font-medium">Date of Birth</dt>
+                                <dd class="text-white font-semibold mt-0.5 sm:mt-0">15 October 2006 (<span class="js-exact-age text-gold-400">20</span> Yrs)</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5 border-b border-white/10">
+                                <dt class="text-slate-400 font-medium">Hometown</dt>
+                                <dd class="text-white font-semibold mt-0.5 sm:mt-0">Morigaon, Assam, India</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5 border-b border-white/10">
+                                <dt class="text-slate-400 font-medium">Primary Role</dt>
+                                <dd class="text-gold-400 font-semibold mt-0.5 sm:mt-0">Founder &amp; CEO (Started at 15)</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5 border-b border-white/10">
+                                <dt class="text-slate-400 font-medium">Ventures</dt>
+                                <dd class="text-white font-semibold mt-0.5 sm:mt-0">Future Top India &amp; Rozgarfly App</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5 border-b border-white/10">
+                                <dt class="text-slate-400 font-medium">Current Education</dt>
+                                <dd class="text-gold-300 font-semibold mt-0.5 sm:mt-0">B.Pharmacy (2024–2028)</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between py-2.5">
+                                <dt class="text-slate-400 font-medium">Core Focus</dt>
+                                <dd class="text-white font-semibold mt-0.5 sm:mt-0">Software, Employment &amp; Medical AI</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 & 3: EDUCATION & ENTREPRENEURIAL BEGINNING AT 15 -->
+    <section id="education" class="py-20 lg:py-28 bg-slate-50 border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- 2. Early Life & Educational Journey -->
+                <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-executive border border-slate-100 reveal">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">02 / Academic &amp; Tech Foundation</span>
+                        <span class="h-px w-10 bg-gold-500"></span>
+                    </div>
+                    <h2 class="font-serif text-3xl font-bold text-navy-900 mb-5">Early Life &amp; Educational Journey</h2>
+                    
+                    <div class="space-y-4 text-slate-600 leading-relaxed mb-7">
+                        <p>
+                            Rakibur Islam completed his <strong class="text-navy-900">12th standard</strong> from <strong class="text-navy-900">Laharighat Golden Senior Secondary School</strong>. From a very young age, he showed a strong inclination toward <strong class="text-navy-900">technology, systems, and innovation</strong>, which motivated him to step into the world of <strong class="text-navy-900">software development much earlier than his peers.</strong>
+                        </p>
+                        <p>
+                            To strengthen his technical expertise, he pursued and successfully completed a <strong class="text-navy-900">Software Development in Delhi</strong>, gaining hands-on experience in development, real-world projects, and modern digital systems.
+                        </p>
+                        <p>
+                            Currently, he is pursuing <strong class="text-navy-900">Bachelor of Pharmacy (B. Pharmacy)</strong> from <strong class="text-navy-900">Chaitanya Deemed to be University, Hyderabad</strong>, with completion expected in <strong class="text-navy-900">2028</strong>. This rare combination of IT + Pharmacy allows him to work at the intersection of <strong class="text-navy-900">technology, healthcare, and artificial intelligence.</strong>
+                        </p>
+                    </div>
+
+                    <!-- Academic Credentials Cards -->
+                    <div class="space-y-3 pt-4 border-t border-slate-100">
+                        <div class="flex items-start p-3.5 rounded-xl bg-slate-50 border border-slate-200/70">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-school text-xs"></i>
+                            </div>
+                            <div class="ml-3.5">
+                                <h4 class="font-semibold text-navy-900 text-sm">Higher Secondary Education (12th Standard)</h4>
+                                <p class="text-xs text-slate-500">Laharighat Golden Senior Secondary School</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start p-3.5 rounded-xl bg-slate-50 border border-slate-200/70">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-code text-xs"></i>
+                            </div>
+                            <div class="ml-3.5">
+                                <h4 class="font-semibold text-navy-900 text-sm">Software Development Training</h4>
+                                <p class="text-xs text-slate-500">Delhi — Hands-on Real-World Projects &amp; Digital Systems</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start p-3.5 rounded-xl bg-navy-900 text-white border border-navy-800">
+                            <div class="w-9 h-9 rounded-lg bg-gold-500 text-navy-950 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-pills text-xs"></i>
+                            </div>
+                            <div class="ml-3.5">
+                                <h4 class="font-semibold text-white text-sm">Bachelor of Pharmacy (B. Pharmacy)</h4>
+                                <p class="text-xs text-gold-300">Chaitanya Deemed to be University, Hyderabad • Expected 2028</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Entrepreneurial Beginning at 15 -->
+                <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-executive border border-slate-100 reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">03 / Founding Story</span>
+                            <span class="h-px w-10 bg-gold-500"></span>
+                        </div>
+                        <h2 class="font-serif text-3xl font-bold text-navy-900 mb-5">Entrepreneurial Beginning at 15</h2>
+                        
+                        <div class="space-y-4 text-slate-600 leading-relaxed">
+                            <p>
+                                Rakibur Islam’s entrepreneurial mindset became reality at the age of <strong class="text-navy-900">15</strong>, when he officially launched <strong class="text-navy-900">Future Top India</strong> as a <strong class="text-navy-900">software and technology services company</strong>.
+                            </p>
+                            <p>
+                                Starting at such a young age came with challenges—limited resources, experience gaps, and balancing education—but it also built <strong class="text-navy-900">exceptional discipline, confidence, and leadership skills.</strong>
+                            </p>
+                            <p>
+                                Alongside his studies, he actively worked with <strong class="text-navy-900">small businesses, colleges, universities, and the medical field</strong>, understanding real operational problems and designing practical tech-based solutions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-100">
+                        <span class="text-xs font-bold uppercase tracking-[0.18em] text-navy-800 block mb-3">Sectors Served Early On</span>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70 flex items-center space-x-2.5">
+                                <i class="fa-solid fa-store text-gold-600 text-sm"></i>
+                                <span class="text-sm font-semibold text-navy-900">Small Businesses</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70 flex items-center space-x-2.5">
+                                <i class="fa-solid fa-building-columns text-gold-600 text-sm"></i>
+                                <span class="text-sm font-semibold text-navy-900">Colleges &amp; Universities</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70 flex items-center space-x-2.5">
+                                <i class="fa-solid fa-stethoscope text-gold-600 text-sm"></i>
+                                <span class="text-sm font-semibold text-navy-900">Medical Field</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70 flex items-center space-x-2.5">
+                                <i class="fa-solid fa-gears text-gold-600 text-sm"></i>
+                                <span class="text-sm font-semibold text-navy-900">Digital Operations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 & 5: VENTURES (FUTURE TOP INDIA & ROZGARFLY APP) -->
+    <section id="ventures" class="py-20 lg:py-28 hero-pattern text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mx-auto text-center reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">04 &amp; 05 / Flagship Ventures</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">Technology &amp; Employment Platforms</h2>
+                <p class="text-slate-300 mt-4 text-base sm:text-lg leading-relaxed">
+                    Building scalable software ecosystems and impactful career platforms designed for real-world transformation.
+                </p>
+            </div>
+
+            <!-- 4. Founder of Future Top India -->
+            <div class="bg-navy-800/75 backdrop-blur-md rounded-3xl p-8 sm:p-12 border border-gold-500/30 reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-5 space-y-5">
+                        <div class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-wider">
+                            <i class="fa-solid fa-building"></i> <span>Guwahati, Assam</span>
+                        </div>
+                        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-white">Founder of Future Top India</h3>
+                        <p class="text-slate-300 leading-relaxed">
+                            Founded at the age of <strong class="text-white">15</strong>, <strong class="text-gold-300">Future Top India in Guwahati</strong> has grown into a multi-service technology company delivering end-to-end digital solutions for businesses and institutions.
+                        </p>
+                        <div class="p-5 rounded-2xl bg-navy-950/80 border border-gold-500/25">
+                            <p class="font-serif italic text-gold-300 text-base sm:text-lg">
+                                “To make powerful technology accessible, affordable, and impactful.”
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <span class="text-xs font-bold uppercase tracking-[0.18em] text-gold-400 block mb-4">Core Services &amp; Solutions Offered</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-gold-500/40 transition-all flex items-center space-x-3.5">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <span class="text-sm sm:text-base font-medium text-slate-100">Website &amp; App Development</span>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-gold-500/40 transition-all flex items-center space-x-3.5">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-robot"></i>
+                                </div>
+                                <span class="text-sm sm:text-base font-medium text-slate-100">Software &amp; Automation Solutions</span>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-gold-500/40 transition-all flex items-center space-x-3.5">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                                </div>
+                                <span class="text-sm sm:text-base font-medium text-slate-100">Digital Marketing &amp; SEO</span>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-gold-500/40 transition-all flex items-center space-x-3.5">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                </div>
+                                <span class="text-sm sm:text-base font-medium text-slate-100">Business Growth Tools</span>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-gold-500/40 transition-all flex items-center space-x-3.5">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                </div>
+                                <span class="text-sm sm:text-base font-medium text-slate-100">Job &amp; Hiring Support</span>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-gold-500/40 transition-all flex items-center space-x-3.5">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-video"></i>
+                                </div>
+                                <span class="text-sm sm:text-base font-medium text-slate-100">Meet Panel &amp; Technical Services</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </section>
 
-        <!-- 5. Creator of Rozgarfly App -->
-        <section class="section-card col-6 reveal">
-            <div class="section-header">
-                <div class="icon-box teal"><i class="fas fa-mobile-alt"></i></div>
-                <h2 class="section-title">Creator of Rozgarfly App – Employment with Purpose</h2>
-            </div>
-            <div class="content-text">
-                <p>With a deep understanding of youth employment challenges, Rakibur Islam also created the Rozgarfly App, a platform dedicated to:</p>
-                <ul class="bullet-list">
-                    <li><i class="fas fa-link"></i> <span>Connecting job seekers with genuine opportunities</span></li>
-                    <li><i class="fas fa-file-signature"></i> <span>Simplifying job applications</span></li>
-                    <li><i class="fas fa-chart-line"></i> <span>Supporting employment generation through technology</span></li>
-                </ul>
-                <p>Rozgarfly reflects his belief that technology should solve real social problems, not just business needs.</p>
-            </div>
-        </section>
-
-        <!-- 6. Challenges, Growth & Mindset -->
-        <section class="section-card col-6 reveal">
-            <div class="section-header">
-                <div class="icon-box blue"><i class="fas fa-brain"></i></div>
-                <h2 class="section-title">Challenges, Growth &amp; Mindset</h2>
-            </div>
-            <div class="content-text">
-                <p>Starting a company at 15 was not easy. Rakibur Islam faced:</p>
-                <ul class="bullet-list orange-icons">
-                    <li><i class="fas fa-coins"></i> <span>Financial limitations</span></li>
-                    <li><i class="fas fa-handshake"></i> <span>Trust-building challenges due to young age</span></li>
-                    <li><i class="fas fa-microchip"></i> <span>Technical and operational pressure</span></li>
-                    <li><i class="fas fa-graduation-cap"></i> <span>Academic responsibilities alongside business</span></li>
-                </ul>
-                <p>Yet, these challenges became his greatest training ground. Today, at <span class="dynamic-age-tag"><span class="js-exact-age">20</span>+</span>, he operates with maturity, clarity, and strategic vision far beyond his years.</p>
-            </div>
-        </section>
-
-        <!-- Horizontal Gallery Section -->
-        <section id="gallery" class="section-card col-12 reveal">
-            <div class="gallery-header-row">
-                <div class="gallery-title-group">
-                    <div class="icon-box"><i class="fas fa-images"></i></div>
-                    <div>
-                        <h2 class="section-title">Moments &amp; Milestones Gallery</h2>
-                        <span class="gallery-subtitle">Glimpses of Future Top India, Rozgarfly &amp; Medical AI journey</span>
+            <!-- 5. Creator of Rozgarfly App -->
+            <div class="bg-white/5 backdrop-blur-sm rounded-3xl p-8 sm:p-12 border border-white/15 reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-6 space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">05 / Social Impact Tech</span>
+                        <h3 class="font-serif text-3xl font-bold text-white">Creator of Rozgarfly App – Employment with Purpose</h3>
+                        <p class="text-slate-300 leading-relaxed">
+                            With a deep understanding of youth employment challenges, Rakibur Islam also created the <strong class="text-gold-300">Rozgarfly App</strong>, a platform dedicated to bridging the gap between talent and opportunity.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            Rozgarfly reflects his belief that technology should solve real social problems, not just business needs.
+                        </p>
                     </div>
+
+                    <div class="lg:col-span-6 space-y-3.5">
+                        <div class="p-4 rounded-xl bg-navy-950/70 border border-white/10 flex items-start space-x-3.5">
+                            <i class="fa-solid fa-link text-gold-400 mt-1"></i>
+                            <span class="text-slate-200 text-sm sm:text-base font-medium">Connecting job seekers with genuine opportunities</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-navy-950/70 border border-white/10 flex items-start space-x-3.5">
+                            <i class="fa-solid fa-file-signature text-gold-400 mt-1"></i>
+                            <span class="text-slate-200 text-sm sm:text-base font-medium">Simplifying job applications</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-navy-950/70 border border-white/10 flex items-start space-x-3.5">
+                            <i class="fa-solid fa-chart-line text-gold-400 mt-1"></i>
+                            <span class="text-slate-200 text-sm sm:text-base font-medium">Supporting employment generation through technology</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 6 & 7: CHALLENGES, GROWTH & ACHIEVEMENTS -->
+    <section id="milestones" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- 6. Challenges, Growth & Mindset -->
+                <div class="bg-slate-50 rounded-2xl p-8 sm:p-10 border border-slate-200/80 reveal">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">06 / Resilience &amp; Grit</span>
+                    <h2 class="font-serif text-3xl font-bold text-navy-900 mt-2 mb-5">Challenges, Growth &amp; Mindset</h2>
+                    
+                    <p class="text-slate-600 leading-relaxed mb-5">
+                        Starting a company at 15 was not easy. Rakibur Islam navigated multiple early hurdles with determination:
+                    </p>
+
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-coins text-xs"></i>
+                            </div>
+                            <span class="text-sm sm:text-base font-semibold text-navy-900">Financial limitations</span>
+                        </div>
+
+                        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-handshake text-xs"></i>
+                            </div>
+                            <span class="text-sm sm:text-base font-semibold text-navy-900">Trust-building challenges due to young age</span>
+                        </div>
+
+                        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-microchip text-xs"></i>
+                            </div>
+                            <span class="text-sm sm:text-base font-semibold text-navy-900">Technical and operational pressure</span>
+                        </div>
+
+                        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-graduation-cap text-xs"></i>
+                            </div>
+                            <span class="text-sm sm:text-base font-semibold text-navy-900">Academic responsibilities alongside business</span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Yet, these challenges became his greatest training ground. Today, at <strong class="text-navy-900"><span class="js-exact-age">20</span>+</strong>, he operates with maturity, clarity, and strategic vision far beyond his years.
+                    </p>
+                </div>
+
+                <!-- 7. Achievements & Milestones -->
+                <div class="bg-navy-900 text-white rounded-2xl p-8 sm:p-10 shadow-executive border border-navy-700 reveal flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">07 / Track Record</span>
+                        <h2 class="font-serif text-3xl font-bold text-white mt-2 mb-6">Achievements &amp; Milestones</h2>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start p-4 rounded-xl bg-white/5 border border-white/10">
+                                <i class="fa-solid fa-trophy text-gold-400 mt-1 mr-3.5 shrink-0"></i>
+                                <span class="text-slate-100 text-sm sm:text-base font-medium">Founded Future Top India at 15 years of age</span>
+                            </div>
+
+                            <div class="flex items-start p-4 rounded-xl bg-white/5 border border-white/10">
+                                <i class="fa-solid fa-layer-group text-gold-400 mt-1 mr-3.5 shrink-0"></i>
+                                <span class="text-slate-100 text-sm sm:text-base font-medium">Owner of multiple tech and employment platforms</span>
+                            </div>
+
+                            <div class="flex items-start p-4 rounded-xl bg-white/5 border border-white/10">
+                                <i class="fa-solid fa-brain text-gold-400 mt-1 mr-3.5 shrink-0"></i>
+                                <span class="text-slate-100 text-sm sm:text-base font-medium">Active contributor to software, medical, and AI-based solutions</span>
+                            </div>
+
+                            <div class="flex items-start p-4 rounded-xl bg-white/5 border border-white/10">
+                                <i class="fa-solid fa-staff-snake text-gold-400 mt-1 mr-3.5 shrink-0"></i>
+                                <span class="text-slate-100 text-sm sm:text-base font-medium">Strong expertise across technology + healthcare</span>
+                            </div>
+
+                            <div class="flex items-start p-4 rounded-xl bg-white/5 border border-white/10">
+                                <i class="fa-solid fa-network-wired text-gold-400 mt-1 mr-3.5 shrink-0"></i>
+                                <span class="text-slate-100 text-sm sm:text-base font-medium">Continuous expansion of digital systems and platforms</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-7 pt-5 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                        <span>Guwahati • Hyderabad • Morigaon</span>
+                        <span class="text-gold-400 font-semibold">2022 – Present</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8, 9 & 10: VISION FOR THE FUTURE, MESSAGE TO YOUTH & CONCLUSION -->
+    <section id="vision" class="py-20 lg:py-28 bg-slate-50 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <!-- 8 & 9 Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
+                
+                <!-- 8. Vision for the Future -->
+                <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-executive border-t-4 border-navy-900">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">08 / Strategic Horizon</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-2 mb-4">Vision for the Future</h2>
+                    <p class="text-slate-600 mb-6">Rakibur Islam’s long-term vision includes:</p>
+
+                    <ul class="space-y-3.5 text-slate-700 text-sm sm:text-base">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-microchip text-gold-600 mt-1 mr-3 shrink-0"></i>
+                            <span class="font-medium">Developing AI-driven solutions for the medical field</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-hospital-user text-gold-600 mt-1 mr-3 shrink-0"></i>
+                            <span class="font-medium">Creating next-generation healthcare technologies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-globe text-gold-600 mt-1 mr-3 shrink-0"></i>
+                            <span class="font-medium">Building impactful products in the global tech industry</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-graduation-cap text-gold-600 mt-1 mr-3 shrink-0"></i>
+                            <span class="font-medium">Empowering youth through skills, systems, and employment</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-flag-checkered text-gold-600 mt-1 mr-3 shrink-0"></i>
+                            <span class="font-medium">Positioning India as a leader in Medical AI Innovation</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 9. Message to the Youth -->
+                <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-executive border-t-4 border-gold-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">09 / Inspiration</span>
+                            <i class="fa-solid fa-quote-right text-2xl text-gold-500/30"></i>
+                        </div>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mb-6">Message to the Youth</h2>
+                        
+                        <blockquote class="p-6 rounded-2xl bg-navy-900 text-gold-300 font-serif italic text-lg sm:text-xl leading-relaxed shadow-lg">
+                            “I started at 15, not because I had everything ready,<br>
+                            but because I was ready to start.<br>
+                            Don’t wait for age, permission, or perfection.”
+                        </blockquote>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-slate-100">
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            He believes that <strong class="text-navy-900">early responsibility, skill-based learning, and consistency</strong> are the real keys to success.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 10. Conclusion Statement -->
+            <div class="hero-pattern rounded-3xl p-8 sm:p-12 lg:p-14 text-white relative overflow-hidden shadow-executive reveal">
+                <div class="absolute right-0 bottom-0 opacity-5 pointer-events-none">
+                    <i class="fa-solid fa-rocket text-[220px]"></i>
+                </div>
+                <div class="max-w-4xl relative z-10">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">10 / Conclusion</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-5">Age Is Just a Number</h2>
+                    <p class="text-slate-200 leading-relaxed text-base sm:text-lg">
+                        At just <strong class="text-gold-300"><span class="js-exact-age">20</span>+ years of age</strong>, Mr. Rakibur Islam has already established himself as a young entrepreneur, software company founder, and future medical-AI innovator. His journey proves that with vision, discipline, and courage, age becomes just a number.
+                    </p>
+
+                    <div class="mt-8 pt-8 border-t border-white/15 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-white">Mr. Rakibur Islam</p>
+                            <p class="text-gold-400 font-medium text-sm mt-0.5">Founder &amp; CEO • Future Top India | Creator of Rozgarfly</p>
+                        </div>
+                        <p class="font-serif italic text-gold-300 text-base sm:text-lg">
+                            “Tech for good. Innovation for Healthcare &amp; Employment.”
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MOMENTS & MILESTONES GALLERY SECTION -->
+    <section id="gallery" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Visual Chronicle</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Moments &amp; Milestones Gallery</h2>
+                    <p class="text-slate-600 mt-2">Glimpses of Future Top India, Rozgarfly &amp; Medical AI journey. Click any photo to view full screen.</p>
                 </div>
 
                 <!-- Category Filter Buttons -->
-                <div class="gallery-filters" role="tablist">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="ventures">Ventures</button>
-                    <button class="filter-btn" data-filter="tech">Tech &amp; AI</button>
-                    <button class="filter-btn" data-filter="events">Events</button>
+                <div class="flex flex-wrap gap-2" role="tablist">
+                    <button class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-navy-900 text-gold-400 border border-navy-900 transition-all" data-filter="all">All</button>
+                    <button class="filter-btn px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-slate-100 text-slate-600 border border-slate-200 hover:border-gold-500 transition-all" data-filter="ventures">Ventures</button>
+                    <button class="filter-btn px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-slate-100 text-slate-600 border border-slate-200 hover:border-gold-500 transition-all" data-filter="tech">Tech &amp; AI</button>
+                    <button class="filter-btn px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-slate-100 text-slate-600 border border-slate-200 hover:border-gold-500 transition-all" data-filter="events">Events</button>
                 </div>
             </div>
 
-            <!-- Horizontal Gallery Track -->
-            <div class="horizontal-gallery-wrapper">
-                <button class="h-scroll-btn prev" id="hScrollPrev" aria-label="Scroll left">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-
-                <div class="horizontal-gallery" id="horizontalGallery">
-                    <div class="gallery-item h-item" data-category="ventures">
-                        <img src="image/CEO.jpg" alt="Rakibur Islam - Founder & CEO" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span class="gallery-tag">Leadership</span>
-                            <h4>Founder &amp; CEO</h4>
-                            <p>Leading Future Top India from Guwahati, Assam</p>
-                        </div>
-                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal" id="galleryGrid">
+                
+                <!-- Card 1 -->
+                <div class="gallery-card group cursor-pointer relative rounded-2xl overflow-hidden bg-navy-900 shadow-lg aspect-[4/3]" data-category="ventures">
+                    <img src="image/CEO.jpg" alt="Rakibur Islam - Founder & CEO" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22450%22><rect width=%22600%22 height=%22450%22 fill=%22%230D1E3D%22/><text x=%22300%22 y=%22225%22 font-family=%22serif%22 font-size=%2220%22 fill=%22%23D4AF37%22 text-anchor=%22middle%22>Founder & CEO</text></svg>';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-gold-400 text-xs uppercase tracking-widest font-semibold">Leadership</span>
+                        <h3 class="text-white font-serif text-xl font-bold mt-0.5">Founder &amp; CEO</h3>
+                        <p class="text-slate-300 text-xs mt-1">Leading Future Top India from Guwahati, Assam</p>
                     </div>
-
-                    <div class="gallery-item h-item" data-category="tech">
-                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Software & Automation Development" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span class="gallery-tag teal">Software</span>
-                            <h4>Future Top India Tech</h4>
-                            <p>Building scalable web, app &amp; automation systems</p>
-                        </div>
-                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-                    </div>
-
-                    <div class="gallery-item h-item" data-category="ventures">
-                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Rozgarfly Employment Platform" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span class="gallery-tag blue">Product</span>
-                            <h4>Rozgarfly App</h4>
-                            <p>Connecting Indian youth with genuine career opportunities</p>
-                        </div>
-                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-                    </div>
-
-                    <div class="gallery-item h-item" data-category="tech">
-                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="B.Pharmacy & Medical AI Vision" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span class="gallery-tag teal">Healthcare + AI</span>
-                            <h4>Medical AI Innovation</h4>
-                            <p>Bridging B.Pharmacy insights with Artificial Intelligence</p>
-                        </div>
-                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-                    </div>
-
-                    <div class="gallery-item h-item" data-category="events">
-                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Startup & Youth Empowerment" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span class="gallery-tag">Community</span>
-                            <h4>Youth &amp; Startup Connect</h4>
-                            <p>Collaborating with colleges, businesses &amp; innovators</p>
-                        </div>
-                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
-                    </div>
-
-                    <div class="gallery-item h-item" data-category="events">
-                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Strategy & Growth" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span class="gallery-tag blue">Teamwork</span>
-                            <h4>Strategy &amp; Execution</h4>
-                            <p>Designing affordable digital growth tools for India</p>
-                        </div>
-                        <div class="gallery-zoom"><i class="fas fa-expand-alt"></i></div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
                     </div>
                 </div>
 
-                <button class="h-scroll-btn next" id="hScrollNext" aria-label="Scroll right">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
-        </section>
-
-        <!-- 7. Achievements & Milestones -->
-        <section class="section-card col-6 reveal">
-            <div class="section-header">
-                <div class="icon-box teal"><i class="fas fa-trophy"></i></div>
-                <h2 class="section-title">Achievements &amp; Milestones</h2>
-            </div>
-            <div class="content-text">
-                <ul class="bullet-list">
-                    <li><i class="fas fa-check-circle"></i> <span>Founded Future Top India at 15 years of age</span></li>
-                    <li><i class="fas fa-check-circle"></i> <span>Owner of multiple tech and employment platforms</span></li>
-                    <li><i class="fas fa-check-circle"></i> <span>Active contributor to software, medical, and AI-based solutions</span></li>
-                    <li><i class="fas fa-check-circle"></i> <span>Strong expertise across technology + healthcare</span></li>
-                    <li><i class="fas fa-check-circle"></i> <span>Continuous expansion of digital systems and platforms</span></li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- 8. Vision for the Future -->
-        <section id="vision" class="section-card col-6 reveal">
-            <div class="section-header">
-                <div class="icon-box"><i class="fas fa-eye"></i></div>
-                <h2 class="section-title">Vision for the Future</h2>
-            </div>
-            <div class="content-text">
-                <p>Rakibur Islam’s long-term vision includes:</p>
-                <ul class="bullet-list orange-icons">
-                    <li><i class="fas fa-microchip"></i> <span>Developing AI-driven solutions for the medical field</span></li>
-                    <li><i class="fas fa-hospital-user"></i> <span>Creating next-generation healthcare technologies</span></li>
-                    <li><i class="fas fa-globe"></i> <span>Building impactful products in the global tech industry</span></li>
-                    <li><i class="fas fa-graduation-cap"></i> <span>Empowering youth through skills, systems, and employment</span></li>
-                    <li><i class="fas fa-flag-checkered"></i> <span>Positioning India as a leader in Medical AI Innovation</span></li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- 9. Message to the Youth -->
-        <section class="section-card col-12 reveal">
-            <div class="section-header">
-                <div class="icon-box teal"><i class="fas fa-comment-dots"></i></div>
-                <h2 class="section-title">Message to the Youth</h2>
-            </div>
-            <div class="content-text">
-                <div class="quote-block">
-                    “I started at 15, not because I had everything ready,<br>
-                    but because I was ready to start.<br>
-                    Don’t wait for age, permission, or perfection.”
+                <!-- Card 2 -->
+                <div class="gallery-card group cursor-pointer relative rounded-2xl overflow-hidden bg-navy-900 shadow-lg aspect-[4/3]" data-category="tech">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Software & Automation Development" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-gold-400 text-xs uppercase tracking-widest font-semibold">Software</span>
+                        <h3 class="text-white font-serif text-xl font-bold mt-0.5">Future Top India Tech</h3>
+                        <p class="text-slate-300 text-xs mt-1">Building scalable web, app &amp; automation systems</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
                 </div>
-                <p>He believes that early responsibility, skill-based learning, and consistency are the real keys to success.</p>
-            </div>
-        </section>
 
-        <!-- 10. Conclusion -->
-        <section class="section-card conclusion-card col-12 reveal">
-            <div class="section-header">
-                <div class="icon-box"><i class="fas fa-star-of-life"></i></div>
-                <h2 class="section-title">Conclusion</h2>
-            </div>
-            <div class="content-text">
-                <p>At just <span class="dynamic-age-tag"><span class="js-exact-age">20</span>+ years of age</span>, Mr. Rakibur Islam has already established himself as a young entrepreneur, software company founder, and future medical-AI innovator. His journey proves that with vision, discipline, and courage, age becomes just a number.</p>
-            </div>
-        </section>
+                <!-- Card 3 -->
+                <div class="gallery-card group cursor-pointer relative rounded-2xl overflow-hidden bg-navy-900 shadow-lg aspect-[4/3]" data-category="ventures">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Rozgarfly Employment Platform" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-gold-400 text-xs uppercase tracking-widest font-semibold">Product</span>
+                        <h3 class="text-white font-serif text-xl font-bold mt-0.5">Rozgarfly App</h3>
+                        <p class="text-slate-300 text-xs mt-1">Connecting Indian youth with genuine career opportunities</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
 
-    </main>
+                <!-- Card 4 -->
+                <div class="gallery-card group cursor-pointer relative rounded-2xl overflow-hidden bg-navy-900 shadow-lg aspect-[4/3]" data-category="tech">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="B.Pharmacy & Medical AI Vision" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-gold-400 text-xs uppercase tracking-widest font-semibold">Healthcare + AI</span>
+                        <h3 class="text-white font-serif text-xl font-bold mt-0.5">Medical AI Innovation</h3>
+                        <p class="text-slate-300 text-xs mt-1">Bridging B.Pharmacy insights with Artificial Intelligence</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
 
-    <footer class="footer-note">
-        <div><i class="fas fa-code" style="color: var(--accent-orange);"></i> <strong>Future Top India</strong> · <strong>Rozgarfly</strong> · Tech for good</div>
-        <div>© <span id="currentYear">2026</span> Rakibur Islam. All Rights Reserved.</div>
+                <!-- Card 5 -->
+                <div class="gallery-card group cursor-pointer relative rounded-2xl overflow-hidden bg-navy-900 shadow-lg aspect-[4/3]" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Startup & Youth Empowerment" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-gold-400 text-xs uppercase tracking-widest font-semibold">Community</span>
+                        <h3 class="text-white font-serif text-xl font-bold mt-0.5">Youth &amp; Startup Connect</h3>
+                        <p class="text-slate-300 text-xs mt-1">Collaborating with colleges, businesses &amp; innovators</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="gallery-card group cursor-pointer relative rounded-2xl overflow-hidden bg-navy-900 shadow-lg aspect-[4/3]" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Strategy & Growth" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent flex flex-col justify-end p-6">
+                        <span class="text-gold-400 text-xs uppercase tracking-widest font-semibold">Teamwork</span>
+                        <h3 class="text-white font-serif text-xl font-bold mt-0.5">Strategy &amp; Execution</h3>
+                        <p class="text-slate-300 text-xs mt-1">Designing affordable digital growth tools for India</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFICIAL ORGANISATION FOOTER -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Official Organisation Card -->
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Official Ventures</span>
+                    <h2 class="font-serif text-3xl font-bold text-white">Future Top India · Rozgarfly</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                            <span class="text-slate-400 block text-xs uppercase tracking-wider">Leadership Role</span>
+                            <span class="text-white font-semibold text-base mt-1 block">Founder &amp; CEO</span>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                            <span class="text-slate-400 block text-xs uppercase tracking-wider">Official Portal</span>
+                            <a href="https://futuretopindia.com" target="_blank" rel="noopener noreferrer" class="text-gold-400 hover:text-gold-300 font-semibold text-base mt-1 inline-flex items-center">
+                                https://futuretopindia.com <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 pt-2">
+                        <strong class="text-slate-200">Focus Areas:</strong> Software Development, Automation, Employment Platforms &amp; Medical AI Innovation.
+                    </p>
+                </div>
+
+                <!-- Quick Navigation & Share -->
+                <div class="lg:col-span-5 flex flex-col justify-between lg:items-end">
+                    <div class="w-full lg:text-right">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Profile Navigation</span>
+                        <div class="flex flex-wrap lg:justify-end gap-x-5 gap-y-2 mt-4 text-sm">
+                            <a href="#about" class="hover:text-gold-400 transition-colors">Biography</a>
+                            <a href="#education" class="hover:text-gold-400 transition-colors">Education</a>
+                            <a href="#ventures" class="hover:text-gold-400 transition-colors">Ventures</a>
+                            <a href="#milestones" class="hover:text-gold-400 transition-colors">Milestones</a>
+                            <a href="#vision" class="hover:text-gold-400 transition-colors">Vision</a>
+                            <a href="#gallery" class="hover:text-gold-400 transition-colors">Gallery</a>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex items-center gap-3">
+                        <button onclick="copyProfileLink()" id="share-btn" class="px-5 py-2.5 rounded-xl bg-white/5 border border-white/15 hover:border-gold-400 text-white text-xs font-semibold uppercase tracking-wider transition-all flex items-center">
+                            <i class="fa-solid fa-share-nodes mr-2 text-gold-400"></i> Share Profile
+                        </button>
+                        <a href="#top" aria-label="Back to Top" class="w-10 h-10 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center hover:bg-gold-400 transition-colors">
+                            <i class="fa-solid fa-arrow-up"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; <span id="currentYear">2026</span> Rakibur Islam. All Rights Reserved. • Future Top India · Rozgarfly · Tech for good</p>
+                <p class="text-slate-400">Morigaon &amp; Guwahati, Assam • Hyderabad, India</p>
+            </div>
+        </div>
     </footer>
 
-</div>
+    <!-- LIGHTBOX MODAL FOR GALLERY -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-navy-950/95 backdrop-blur-md flex items-center justify-center p-4" aria-hidden="true">
+        <button id="lightboxClose" aria-label="Close Lightbox" class="fixed top-5 right-5 z-20 w-11 h-11 rounded-full bg-navy-900 text-white hover:text-gold-400 flex items-center justify-center border border-white/15 transition-colors">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+        <button id="lightboxPrev" aria-label="Previous Image" class="fixed left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-navy-900 text-white hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center border border-white/15 transition-colors">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="lightboxNext" aria-label="Next Image" class="fixed right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-navy-900 text-white hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center border border-white/15 transition-colors">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
 
-<!-- Fullscreen Lightbox Modal -->
-<div class="lightbox-modal" id="lightboxModal" aria-hidden="true">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery"><i class="fas fa-times"></i></button>
-    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
-    <div class="lightbox-content">
-        <img id="lightboxImg" src="" alt="">
-        <div class="lightbox-caption">
-            <h4 id="lightboxTitle"></h4>
-            <p id="lightboxDesc"></p>
+        <div class="relative max-w-4xl w-full bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/30 shadow-2xl" onclick="event.stopPropagation()">
+            <div class="bg-black flex items-center justify-center max-h-[72vh] overflow-hidden">
+                <img id="lightboxImg" src="" alt="" class="max-h-[72vh] w-auto object-contain">
+            </div>
+            <div class="p-5 sm:p-6 bg-navy-900 border-t border-white/10">
+                <h4 id="lightboxTitle" class="font-serif text-xl font-bold text-white"></h4>
+                <p id="lightboxDesc" class="text-gold-400 text-sm mt-1"></p>
+            </div>
         </div>
     </div>
-    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
-</div>
 
-<script>
-    (function () {
-        // Exact Age Calculation from DOB: 15 October 2006
-        const dobYear = 2006;
-        const dobMonth = 9; // October (0-indexed: Jan = 0, Oct = 9)
-        const dobDay = 15;
+    <!-- JAVASCRIPT INTERACTIVITY -->
+    <script>
+        (function () {
+            // 1. Exact Age Auto-Calculation from DOB: 15 October 2006
+            const dobYear = 2006;
+            const dobMonth = 9; // October (0-indexed)
+            const dobDay = 15;
 
-        const today = new Date();
-        let age = today.getFullYear() - dobYear;
-        const monthDiff = today.getMonth() - dobMonth;
+            const today = new Date();
+            let age = today.getFullYear() - dobYear;
+            const monthDiff = today.getMonth() - dobMonth;
 
-        if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < dobDay)) {
-            age--;
-        }
+            if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < dobDay)) {
+                age--;
+            }
 
-        // Update every dynamic age placeholder across the page
-        document.querySelectorAll('.js-exact-age').forEach(el => {
-            el.textContent = age;
-        });
-
-        // Update dynamic Twitter meta description with live calculated age
-        const twitterDesc = document.querySelector('meta[name="twitter:description"]');
-        if (twitterDesc) {
-            twitterDesc.setAttribute(
-                'content',
-                `At just ${age}, Rakibur Islam is redefining tech + healthcare. Founded Future Top India at 15, created Rozgarfly, and aims to lead Medical AI innovation from India.`
-            );
-        }
-
-        // Update current year in footer automatically
-        const yearEl = document.getElementById('currentYear');
-        if (yearEl) {
-            yearEl.textContent = today.getFullYear();
-        }
-
-        // Scroll Progress Indicator
-        const progressBar = document.getElementById('scrollProgress');
-        window.addEventListener('scroll', () => {
-            const scrollTop = window.scrollY;
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-            progressBar.style.width = progress + '%';
-        }, { passive: true });
-
-        // Smooth IntersectionObserver Reveal Animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
+            document.querySelectorAll('.js-exact-age').forEach(el => {
+                el.textContent = age;
             });
-        }, { threshold: 0.08 });
 
-        document.querySelectorAll('.reveal').forEach(card => observer.observe(card));
+            // Update Twitter meta description dynamically
+            const twitterDesc = document.querySelector('meta[name="twitter:description"]');
+            if (twitterDesc) {
+                twitterDesc.setAttribute(
+                    'content',
+                    `At just ${age}, Rakibur Islam is redefining tech + healthcare. Founded Future Top India at 15, created Rozgarfly, and aims to lead Medical AI innovation from India.`
+                );
+            }
 
-        // ================= GALLERY FILTER, HORIZONTAL SCROLL & LIGHTBOX =================
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
-        const hGallery = document.getElementById('horizontalGallery');
-        const hPrev = document.getElementById('hScrollPrev');
-        const hNext = document.getElementById('hScrollNext');
+            // Update footer year dynamically
+            const yearEl = document.getElementById('currentYear');
+            if (yearEl) {
+                yearEl.textContent = today.getFullYear();
+            }
 
-        const lightboxModal = document.getElementById('lightboxModal');
-        const lightboxImg = document.getElementById('lightboxImg');
-        const lightboxTitle = document.getElementById('lightboxTitle');
-        const lightboxDesc = document.getElementById('lightboxDesc');
-        let currentIndex = 0;
+            // 2. Mobile Navigation Drawer Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
 
-        // Category Filtering
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-xmark');
+            });
 
-                const filter = btn.dataset.filter;
-                galleryItems.forEach(item => {
-                    const match = filter === 'all' || item.dataset.category === filter;
-                    item.classList.toggle('hide', !match);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-xmark');
                 });
+            });
 
-                if (hGallery) {
-                    hGallery.scrollTo({ left: 0, behavior: 'smooth' });
+            // 3. Scroll Progress Indicator & Navbar Shadow
+            const progressBar = document.getElementById('scroll-progress');
+            const navbar = document.getElementById('navbar');
+
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+                progressBar.style.width = scrollPercent + '%';
+
+                if (scrollTop > 40) {
+                    navbar.classList.add('shadow-xl', 'bg-navy-950/95');
+                } else {
+                    navbar.classList.remove('shadow-xl', 'bg-navy-950/95');
                 }
-            });
-        });
+            }, { passive: true });
 
-        // Horizontal Scroll Arrows & Mouse Drag
-        let hasDragged = false;
-        if (hGallery && hPrev && hNext) {
-            const scrollStep = 316;
-            let isDown = false;
-            let startX = 0;
-            let scrollLeftStart = 0;
-
-            hPrev.addEventListener('click', () => {
-                hGallery.scrollBy({ left: -scrollStep, behavior: 'smooth' });
-            });
-
-            hNext.addEventListener('click', () => {
-                hGallery.scrollBy({ left: scrollStep, behavior: 'smooth' });
+            // 4. Intersection Observer for Smooth Scroll Reveal
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -40px 0px'
             });
 
-            hGallery.addEventListener('mousedown', (e) => {
-                if (e.button !== 0) return;
-                isDown = true;
-                hasDragged = false;
-                hGallery.classList.add('dragging');
-                startX = e.pageX - hGallery.offsetLeft;
-                scrollLeftStart = hGallery.scrollLeft;
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 5. Gallery Category Filter & Lightbox Navigation
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryCards = Array.from(document.querySelectorAll('.gallery-card'));
+            const lightboxModal = document.getElementById('lightboxModal');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxTitle = document.getElementById('lightboxTitle');
+            const lightboxDesc = document.getElementById('lightboxDesc');
+            let currentIndex = 0;
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-navy-900', 'text-gold-400', 'border-navy-900');
+                        b.classList.add('bg-slate-100', 'text-slate-600', 'border-slate-200');
+                    });
+                    btn.classList.add('active', 'bg-navy-900', 'text-gold-400', 'border-navy-900');
+                    btn.classList.remove('bg-slate-100', 'text-slate-600', 'border-slate-200');
+
+                    const filter = btn.dataset.filter;
+                    galleryCards.forEach(card => {
+                        const match = filter === 'all' || card.dataset.category === filter;
+                        card.classList.toggle('hide', !match);
+                    });
+                });
             });
 
-            window.addEventListener('mouseup', () => {
-                if (!isDown) return;
-                isDown = false;
-                hGallery.classList.remove('dragging');
-                setTimeout(() => { hasDragged = false; }, 50);
+            function getVisibleCards() {
+                return galleryCards.filter(card => !card.classList.contains('hide'));
+            }
+
+            function openLightbox(index) {
+                const visible = getVisibleCards();
+                if (!visible.length) return;
+                currentIndex = (index + visible.length) % visible.length;
+
+                const target = visible[currentIndex];
+                const img = target.querySelector('img');
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightboxTitle.textContent = target.querySelector('h3').textContent;
+                lightboxDesc.textContent = target.querySelector('p').textContent;
+
+                lightboxModal.classList.remove('hidden');
+                lightboxModal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lightboxModal.classList.add('hidden');
+                lightboxModal.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            galleryCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const visible = getVisibleCards();
+                    openLightbox(visible.indexOf(card));
+                });
             });
 
-            hGallery.addEventListener('mousemove', (e) => {
-                if (!isDown) return;
-                e.preventDefault();
-                const x = e.pageX - hGallery.offsetLeft;
-                const walk = (x - startX) * 1.3;
-                if (Math.abs(walk) > 5) hasDragged = true;
-                hGallery.scrollLeft = scrollLeftStart - walk;
+            document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+            document.getElementById('lightboxPrev').addEventListener('click', (e) => {
+                e.stopPropagation();
+                openLightbox(currentIndex - 1);
             });
+            document.getElementById('lightboxNext').addEventListener('click', (e) => {
+                e.stopPropagation();
+                openLightbox(currentIndex + 1);
+            });
+
+            lightboxModal.addEventListener('click', closeLightbox);
+
+            document.addEventListener('keydown', (e) => {
+                if (lightboxModal.classList.contains('hidden')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
+                if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
+            });
+        })();
+
+        // 6. Share Profile Link Helper
+        function copyProfileLink() {
+            const shareBtn = document.getElementById('share-btn');
+            const url = window.location.href;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(url).then(() => {
+                    const originalHTML = shareBtn.innerHTML;
+                    shareBtn.innerHTML = '<i class="fa-solid fa-check mr-2 text-gold-400"></i> Link Copied';
+                    setTimeout(() => {
+                        shareBtn.innerHTML = originalHTML;
+                    }, 2500);
+                });
+            }
         }
-
-        // Lightbox Controls
-        function getVisibleItems() {
-            return galleryItems.filter(item => !item.classList.contains('hide'));
-        }
-
-        function openLightbox(index) {
-            const visible = getVisibleItems();
-            if (!visible.length) return;
-            currentIndex = (index + visible.length) % visible.length;
-
-            const target = visible[currentIndex];
-            const img = target.querySelector('img');
-            lightboxImg.src = img.src;
-            lightboxImg.alt = img.alt;
-            lightboxTitle.textContent = target.querySelector('h4').textContent;
-            lightboxDesc.textContent = target.querySelector('p').textContent;
-
-            lightboxModal.classList.add('open');
-            lightboxModal.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeLightbox() {
-            lightboxModal.classList.remove('open');
-            lightboxModal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-        }
-
-        galleryItems.forEach(item => {
-            item.addEventListener('click', () => {
-                if (hasDragged) return;
-                const visible = getVisibleItems();
-                openLightbox(visible.indexOf(item));
-            });
-        });
-
-        document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-        document.getElementById('lightboxPrev').addEventListener('click', () => openLightbox(currentIndex - 1));
-        document.getElementById('lightboxNext').addEventListener('click', () => openLightbox(currentIndex + 1));
-
-        lightboxModal.addEventListener('click', (e) => {
-            if (e.target === lightboxModal) closeLightbox();
-        });
-
-        document.addEventListener('keydown', (e) => {
-            if (!lightboxModal.classList.contains('open')) return;
-            if (e.key === 'Escape') closeLightbox();
-            if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
-            if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
-        });
-    })();
-</script>
+    </script>
 </body>
 </html>
