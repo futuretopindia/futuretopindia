@@ -40,4 +40,8 @@
     <loc>https://futuretopindia.com/rakiburislam</loc>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://futuretopindia.com/habiburrahman</loc>
+    <priority>0.80</priority>
+  </url>
 </urlset>
