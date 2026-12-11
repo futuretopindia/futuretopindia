@@ -2,562 +2,830 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>more - future top india</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>More — Future Top India</title>
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-	<link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png" />
+    <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png" />
     <script src="https://cdn.tailwindcss.com"></script>
 
-	<style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
-/* --- CSS Variables --- */
-:root {
-    --brand-blue: #2563eb; 
-    --brand-red: #dc2626;  
-    --light-blue-bg: #f0f6ff; 
-    --text-dark: #222;
-    --text-light: #555;
-    --text-extra-light: #888;
-    --page-bg: #f4f7f6;
-    --card-bg: #ffffff;
-    --card-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
-    --card-radius: 16px;
-}
+        :root {
+            --brand-dark-blue: #0a192f;
+            --brand-navy: #112240;
+            --brand-accent: #1e40af;
+            --brand-glow: #3b82f6;
+            --brand-red: #ef4444;
+            --app-bg: #f1f5f9;
+            --card-bg: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --border-subtle: #e2e8f0;
+        }
 
-/* --- Body --- */
-body {
-    font-family: 'Inter', sans-serif;
-    background-color: var(--page-bg); 
-    display: flex;
-    justify-content: center;
-    align-items: flex-start; 
-    min-height: 100vh;
-    padding: 20px;
-    padding-bottom: 100px; 
-}
-.menu-container {
-    width: 100%;
-    max-width: 400px;
-}
+        * {
+            -webkit-tap-highlight-color: transparent;
+            box-sizing: border-box;
+        }
 
-/* --- Base Card --- */
-.card-base {
-    background-color: var(--card-bg);
-    border-radius: var(--card-radius);
-    box-shadow: var(--card-shadow);
-    margin-bottom: 16px;
-    overflow: hidden; 
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.card-base:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-}
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #e2e8f0;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            color: var(--text-primary);
+        }
 
-/* --- Profile Card --- */
-.user-profile-card {
-    padding: 20px;
-    display: flex;
-    align-items: center;
-    position: relative; /* Added for edit button positioning */
-}
+        /* Mobile App Shell Wrapper */
+        .app-shell {
+            width: 100%;
+            max-width: 430px;
+            background-color: var(--app-bg);
+            min-height: 100vh;
+            position: relative;
+            padding-bottom: 105px;
+            box-shadow: 0 0 40px rgba(10, 25, 47, 0.12);
+            overflow-x: hidden;
+        }
 
-h1 {
-    font-size: 24px;
-    font-weight: 700;
-    margin-bottom: 24px;
-}
+        /* Dark Blue Top App Header & Curved Hero */
+        .app-header-bg {
+            background: linear-gradient(135deg, #060f1e 0%, #0a192f 55%, #172a46 100%);
+            padding: 20px 20px 76px 20px;
+            border-bottom-left-radius: 32px;
+            border-bottom-right-radius: 32px;
+            position: relative;
+            overflow: hidden;
+            color: #ffffff;
+        }
 
-/* --- Profile Picture --- */
-.avatar-label {
-    cursor: pointer;
-    position: relative;
-    display: block;
-    margin-right: 15px;
-    flex-shrink: 0; 
-}
-.avatar {
-    width: 50px;
-    height: 50px;
-    background-color: var(--brand-blue); 
-    color: white;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-.avatar-edit-icon {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    width: 22px;
-    height: 22px;
-    background-color: #333;
-    color: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 10px;
-    border: 2px solid white;
-    transition: transform 0.2s ease;
-}
-.avatar-label:hover .avatar-edit-icon {
-    transform: scale(1.1);
-}
-.avatar.has-image #avatarIcon {
-    display: none;
-}
+        /* Subtle Ambient Glow inside Dark Blue Header */
+        .app-header-bg::before {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 160px;
+            height: 160px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.25) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
 
-/* --- User Info --- */
-.user-info {
-    flex-grow: 1;
-}
-.user-info strong {
-    display: block;
-    font-size: 16px;
-    font-weight: 500;
-    color: var(--text-dark);
-}
-.user-info span {
-    font-size: 14px;
-    color: var(--text-extra-light);
-}
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+        }
 
-/* --- NEW: Edit Profile Button (Pencil Icon) --- */
-#editProfileBtn {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    background: none;
-    border: none;
-    color: var(--text-light);
-    cursor: pointer;
-    font-size: 14px;
-    padding: 5px;
-    border-radius: 50%;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-#editProfileBtn:hover {
-    background-color: var(--light-blue-bg);
-    color: var(--brand-blue);
-}
+        .top-bar-title {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: -0.4px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
 
+        .brand-pill {
+            background: rgba(59, 130, 246, 0.2);
+            border: 1px solid rgba(96, 165, 250, 0.35);
+            color: #93c5fd;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 999px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
 
-/* --- Menu Card --- */
-.menu-card {
-    padding: 12px; 
-}
-.menu-group {
-    list-style: none;
-    padding: 0;
-    margin: 0; 
-}
-.menu-group li {
-    margin-bottom: 4px; 
-}
-.menu-group li:last-child {
-    margin-bottom: 0;
-}
-.menu-group a {
-    display: flex;
-    align-items: center;
-    padding: 16px; 
-    text-decoration: none;
-    color: var(--text-dark);
-    border-radius: 10px; 
-    transition: background-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
-}
-.menu-group a:hover {
-    background-color: var(--light-blue-bg); 
-    color: var(--brand-blue); 
-    transform: translateX(4px); 
-}
-.menu-group a:hover .arrow {
-     color: var(--brand-blue);
-}
-.menu-group a:hover .icon {
-    color: var(--brand-blue);
-    animation: pulse-icon 0.6s ease-in-out;
-}
-.menu-group .icon {
-    font-size: 18px;
-    color: var(--text-light); 
-    width: 30px;
-    margin-right: 15px;
-    transition: color 0.2s ease;
-}
-.menu-group a span {
-    flex-grow: 1; 
-    font-size: 15px;
-    font-weight: 500;
-}
-.menu-group .arrow {
-    font-size: 12px;
-    color: #aaa;
-    transition: color 0.2s ease;
-}
+        /* Main Content Container Overlapping Header */
+        .app-content {
+            padding: 0 16px;
+            margin-top: -54px;
+            position: relative;
+            z-index: 5;
+        }
 
-/* Log Out Style */
-.menu-group a.logout .icon {
-    color: var(--brand-red); 
-}
-.menu-group a.logout:hover {
-    background-color: #fff1f1; 
-    color: var(--brand-red); 
-}
-.menu-group a.logout:hover .icon,
-.menu-group a.logout:hover .arrow {
-    color: var(--brand-red);
-}
+        /* Profile Card */
+        .profile-card {
+            background: var(--card-bg);
+            border-radius: 24px;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 12px 30px -8px rgba(10, 25, 47, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            margin-bottom: 18px;
+            position: relative;
+        }
 
-/* --- Bottom Nav Bar Styling --- */
-.mobile-nav-item:hover {
-    transform: translateY(-4px); 
-    color: var(--brand-blue); 
-}
-.mobile-nav-middle-btn {
-    transform: translateY(-1rem); 
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.mobile-nav-middle-btn:hover {
-    transform: translateY(-1.25rem) scale(1.1); 
-    background-color: #1d4ed8; 
-}
+        .avatar-label {
+            cursor: pointer;
+            position: relative;
+            display: block;
+            margin-right: 14px;
+            flex-shrink: 0;
+        }
 
-/* --- Animations --- */
-@keyframes pulse-icon {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.2); }
-    100% { transform: scale(1); }
-}
-.anim-item {
-    opacity: 0;
-    transform: translateY(20px); 
-    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
-}
-.anim-item.show {
-    opacity: 1;
-    transform: translateY(0); 
-}
+        .avatar {
+            width: 62px;
+            height: 62px;
+            background: linear-gradient(135deg, #0a192f, #1d4ed8);
+            color: #ffffff;
+            border-radius: 20px; /* Modern App Squircle */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            box-shadow: 0 6px 16px rgba(10, 25, 47, 0.2);
+            border: 2.5px solid #ffffff;
+        }
 
+        .avatar-edit-icon {
+            position: absolute;
+            bottom: -4px;
+            right: -4px;
+            width: 24px;
+            height: 24px;
+            background-color: var(--brand-dark-blue);
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s ease;
+        }
 
-/* --- NEW: Edit Profile Modal Styling --- */
-.modal-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.5); /* Black overlay */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-}
+        .avatar-label:active .avatar-edit-icon {
+            transform: scale(0.92);
+        }
 
-.modal-overlay.show {
-    opacity: 1;
-    visibility: visible;
-}
+        .avatar.has-image #avatarIcon {
+            display: none;
+        }
 
-.modal-content {
-    background-color: var(--card-bg);
-    padding: 24px;
-    border-radius: var(--card-radius);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    width: 90%;
-    max-width: 360px;
-    transform: scale(0.9);
-    transition: transform 0.3s ease;
-}
+        .user-info {
+            flex-grow: 1;
+            min-width: 0;
+            padding-right: 32px;
+        }
 
-.modal-overlay.show .modal-content {
-    transform: scale(1);
-}
+        .user-info h2 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 0 0 2px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
 
-.modal-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-}
-.modal-header h3 {
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--text-dark);
-}
-#closeModalBtn {
-    background: none;
-    border: none;
-    font-size: 20px;
-    color: var(--text-light);
-    cursor: pointer;
-    transition: color 0.2s ease;
-}
-#closeModalBtn:hover {
-    color: var(--brand-red);
-}
+        .user-info span {
+            display: block;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
 
-#profileForm label {
-    display: block;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--text-light);
-    margin-bottom: 6px;
-}
+        #editProfileBtn {
+            position: absolute;
+            top: 50%;
+            right: 16px;
+            transform: translateY(-50%);
+            background-color: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            color: var(--brand-dark-blue);
+            cursor: pointer;
+            font-size: 13px;
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
 
-#profileForm input[type="text"] {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    font-size: 15px;
-    margin-bottom: 16px;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
+        #editProfileBtn:hover, #editProfileBtn:active {
+            background-color: var(--brand-dark-blue);
+            color: #ffffff;
+        }
 
-#profileForm input[type="text"]:focus {
-    outline: none;
-    border-color: var(--brand-blue);
-    box-shadow: 0 0 0 3px var(--light-blue-bg);
-}
+        /* Featured FTI AI Banner Card */
+        .ai-highlight-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(135deg, #0a192f 0%, #172a46 100%);
+            color: #ffffff;
+            padding: 15px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 24px -6px rgba(10, 25, 47, 0.28);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
 
-#saveProfileBtn {
-    width: 100%;
-    background-color: var(--brand-blue);
-    color: white;
-    padding: 12px;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease;
-}
-#saveProfileBtn:hover {
-    background-color: #1d4ed8; /* Darker blue */
-}
-#saveProfileBtn:active {
-    transform: scale(0.98);
-}
-#saveProfileBtn:disabled {
-    background-color: #93c5fd; /* Lighter blue when disabled */
-    cursor: not-allowed;
-}
+        .ai-highlight-card:active {
+            transform: scale(0.98);
+        }
 
-</style>
+        .ai-left {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
 
+        .ai-icon-box {
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
+            background: rgba(59, 130, 246, 0.2);
+            border: 1px solid rgba(96, 165, 250, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #60a5fa;
+        }
+
+        .ai-text strong {
+            display: block;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+        }
+
+        .ai-text small {
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        /* Section Labels */
+        .section-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--text-secondary);
+            margin: 0 0 8px 6px;
+        }
+
+        /* Grouped App Menu Card */
+        .menu-card {
+            background: var(--card-bg);
+            border-radius: 22px;
+            padding: 6px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            margin-bottom: 18px;
+        }
+
+        .menu-group {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu-group li {
+            position: relative;
+        }
+
+        .menu-group li:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 58px;
+            right: 14px;
+            height: 1px;
+            background-color: #f1f5f9;
+        }
+
+        .menu-group a {
+            display: flex;
+            align-items: center;
+            padding: 12px 12px;
+            text-decoration: none;
+            color: var(--text-primary);
+            border-radius: 16px;
+            transition: background-color 0.18s ease, transform 0.15s ease;
+        }
+
+        .menu-group a:hover {
+            background-color: #f8fafc;
+        }
+
+        .menu-group a:active {
+            background-color: #eff6ff;
+            transform: scale(0.985);
+        }
+
+        .icon-badge {
+            width: 36px;
+            height: 36px;
+            border-radius: 11px;
+            background-color: #eff6ff;
+            color: var(--brand-dark-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            margin-right: 13px;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+
+        .menu-group a:hover .icon-badge {
+            background-color: var(--brand-dark-blue);
+            color: #ffffff;
+        }
+
+        .menu-group a span {
+            flex-grow: 1;
+            font-size: 14.5px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        .menu-group .arrow {
+            font-size: 11px;
+            color: #94a3b8;
+            padding-right: 4px;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .menu-group a:hover .arrow {
+            color: var(--brand-dark-blue);
+            transform: translateX(2px);
+        }
+
+        /* Log Out Button Styling */
+        .menu-group a.logout .icon-badge {
+            background-color: #fef2f2;
+            color: var(--brand-red);
+        }
+
+        .menu-group a.logout span {
+            color: var(--brand-red);
+        }
+
+        .menu-group a.logout:hover {
+            background-color: #fef2f2;
+        }
+
+        .menu-group a.logout:hover .icon-badge {
+            background-color: var(--brand-red);
+            color: #ffffff;
+        }
+
+        .menu-group a.logout .arrow {
+            color: #fca5a5;
+        }
+
+        /* Floating App Bottom Navigation Bar */
+        .bottom-nav-wrapper {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 430px;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid rgba(226, 232, 240, 0.9);
+            box-shadow: 0 -6px 24px rgba(10, 25, 47, 0.07);
+            z-index: 40;
+            padding-bottom: env(safe-area-inset-bottom, 4px);
+        }
+
+        .mobile-nav-item {
+            color: #64748b;
+            transition: all 0.2s ease;
+        }
+
+        .mobile-nav-item:hover, .mobile-nav-item.active {
+            color: var(--brand-dark-blue);
+        }
+
+        .mobile-nav-item.active i {
+            transform: translateY(-1px);
+        }
+
+        .mobile-nav-middle-btn {
+            transform: translateY(-1.1rem);
+            background: linear-gradient(135deg, #0a192f 0%, #1d4ed8 100%);
+            border: 4px solid #ffffff;
+            box-shadow: 0 8px 20px rgba(10, 25, 47, 0.35);
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .mobile-nav-middle-btn:hover {
+            transform: translateY(-1.25rem) scale(1.06);
+        }
+
+        /* Entry Stagger Animation */
+        .anim-item {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.38s ease-out, transform 0.38s ease-out;
+        }
+
+        .anim-item.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Bottom Sheet / App Modal Styling */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(6, 15, 30, 0.65);
+            backdrop-filter: blur(4px);
+            display: flex;
+            justify-content: center;
+            align-items: flex-end; /* Mobile bottom-sheet style on small screens */
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+        }
+
+        @media (min-width: 480px) {
+            .modal-overlay {
+                align-items: center;
+            }
+        }
+
+        .modal-overlay.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background-color: var(--card-bg);
+            padding: 24px 20px 28px 20px;
+            border-top-left-radius: 28px;
+            border-top-right-radius: 28px;
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 430px;
+            transform: translateY(100%);
+            transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        @media (min-width: 480px) {
+            .modal-content {
+                border-radius: 24px;
+                width: 90%;
+                max-width: 380px;
+                transform: scale(0.92);
+            }
+        }
+
+        .modal-overlay.show .modal-content {
+            transform: translateY(0) scale(1);
+        }
+
+        .sheet-handle {
+            width: 40px;
+            height: 4px;
+            background-color: #cbd5e1;
+            border-radius: 99px;
+            margin: 0 auto 16px auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .modal-header h3 {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--brand-dark-blue);
+            margin: 0;
+        }
+
+        #closeModalBtn {
+            background: #f1f5f9;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            font-size: 18px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+
+        #closeModalBtn:hover {
+            background: #fee2e2;
+            color: var(--brand-red);
+        }
+
+        #profileForm label {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+
+        #profileForm input[type="text"] {
+            width: 100%;
+            padding: 12px 14px;
+            background-color: #f8fafc;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 14.5px;
+            font-family: inherit;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            transition: all 0.2s ease;
+        }
+
+        #profileForm input[type="text"]:focus {
+            outline: none;
+            background-color: #ffffff;
+            border-color: var(--brand-dark-blue);
+            box-shadow: 0 0 0 3px rgba(10, 25, 47, 0.1);
+        }
+
+        #saveProfileBtn {
+            width: 100%;
+            background: linear-gradient(135deg, #0a192f 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 13px;
+            border: none;
+            border-radius: 14px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 4px;
+            box-shadow: 0 6px 18px rgba(10, 25, 47, 0.22);
+            transition: all 0.2s ease;
+        }
+
+        #saveProfileBtn:hover {
+            opacity: 0.95;
+        }
+
+        #saveProfileBtn:active {
+            transform: scale(0.98);
+        }
+
+        #saveProfileBtn:disabled {
+            background: #94a3b8;
+            box-shadow: none;
+            cursor: not-allowed;
+        }
+    </style>
 </head>
 <body>
     <input type="file" id="profileUpload" accept="image/*" style="display: none;">
 
-    <main class="menu-container">
-	
-       <h1 class="font-bold text-center text-3xl mb-8 text-gray-800 bg-gradient-to-r from-gray-100 via-gray-200 to-gray-300 py-3 rounded-full shadow-md">
-           More — <span class="text-blue-700 font-semibold">FTI</span>
-       </h1>
-
-        <div class="user-profile-card card-base anim-item">
-            <label for="profileUpload" class="avatar-label"> 
-                <div class="avatar" id="avatarDisplay"> 
-                    <i class="fa-solid fa-user" id="avatarIcon"></i> 
+    <div class="app-shell">
+        <!-- Dark Blue App Header -->
+        <header class="app-header-bg">
+            <div class="top-bar">
+                <div class="top-bar-title">
+                    <span>More</span>
+                    <span class="brand-pill">FTI App</span>
                 </div>
-                <div class="avatar-edit-icon">
-                    <i class="fa-solid fa-camera"></i>
-                </div>
-            </label>
-            <div class="user-info">
-                <h2 class="font-bold text-1xl" id="userName">Future Top India</h2>
-                <span id="userHandle">@futuretopindia</span>
-            </div>
-            <button id="editProfileBtn" title="Edit Profile">
-                <i class="fa-solid fa-pencil"></i>
-            </button>
-        </div>
-
-        <div class="menu-card card-base anim-item">
-            <ul class="menu-group">
-                <li> <a href="https://futuretopindia.com/fti.ai">
-                    <i class="icon fa-solid fa-microchip"></i>
-                    <span>FTI ai</span>
-                    <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-            </ul>
-        </div>
-       
-        <div class="menu-card card-base anim-item">
-            <ul class="menu-group">
-                <li>
-                    <a href="https://futuretopindia.com/helps">
-                        <i class="icon fa-solid fa-circle-question"></i>
-                        <span>Helps</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://blogs.futuretopindia.com">
-                        <i class="icon fa-solid fa-blog"></i>
-                        <span>Blogs</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://futuretopindia.com/portfolio">
-                        <i class="icon fa-solid fa-folder-open"></i>
-                        <span>Portfolio</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://futuretopindia.com/service">
-                        <i class="icon fa-solid fa-layer-group"></i>
-                        <span>Services</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://futuretopindia.com/technologies">
-                        <i class="icon fa-solid fa-laptop-code"></i>
-                        <span>Technology</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <div class="menu-card card-base anim-item">
-            <ul class="menu-group">
-                <li>
-                    <a href="https://futuretopindia.com/about">
-                        <i class="icon fa-solid fa-circle-info"></i>
-                        <span>About Us</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-
-			   <li>
-                    <a href="https://futuretopindia.com/careers">
-                        <i class="icon fa-solid fa-user-tie"></i>
-                        <span>Careers</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-				
-                <li>
-                    <a href="https://futuretopindia.com/contact">
-                        <i class="icon fa-solid fa-envelope"></i>
-                        <span>Contact Us</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://futuretopindia.com/FAQ">
-                        <i class="icon fa-solid fa-question"></i>
-                        <span>FAQs</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-				 <li>
-                    <a href="https://futuretopindia.com/rakiburislam">
-                        <i class="icon fa-solid fa-crown"></i>
-                        <span>Founder & CEO</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-				<li>
-                    <a href="https://futuretopindia.com/habiburrahman">
-                        <i class="icon fa-solid fa-crown"></i>
-                        <span>Director</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-				
-                <li>
-                    <a href="https://futuretopindia.com/privacy">
-                        <i class="icon fa-solid fa-shield-halved"></i>
-                        <span>Privacy Policy</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://futuretopindia.com/termsandconditions">
-                        <i class="icon fa-solid fa-file-contract"></i>
-                        <span>Term & Condition</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-                        <i class="icon fa-solid fa-lightbulb"></i>
-                        <span>Why Choose Us</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <div class="menu-card card-base anim-item">
-            <ul class="menu-group">
-                <li>
-                    <a href="#" class="logout">
-                        <i class="icon fa-solid fa-arrow-right-from-bracket"></i>
-                        <span>Log Out</span>
-                        <i class="arrow fa-solid fa-chevron-right"></i>
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </main>
-
-    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40" style="box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);">
-        <div class="flex justify-around items-center h-16">
-        
-        <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-house text-xl"></i>
-            <span class="text-xs mt-1">Home</span>
-        </a>
-        
-        <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-briefcase text-xl"></i>
-            <span class="text-xs mt-1">Service</span>
-        </a>
-        
-        <div style="flex: 1;" class="flex justify-center"> <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn">
-                    <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
+                <a href="https://futuretopindia.com/contact" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white text-sm hover:bg-white/20 transition" title="Support">
+                    <i class="fa-solid fa-headset"></i>
                 </a>
             </div>
-        
-        <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-phone-volume text-xl"></i>
-            <span class="text-xs mt-1">Call</span>
-        </a>
-        
-        <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-blue-600 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-ellipsis text-xl"></i>
-            <span class="text-xs mt-1">More</span>
-        </a>
-        
-    </div>
-</div>
+        </header>
 
+        <!-- Main App Body -->
+        <main class="app-content">
+            <!-- Profile Card -->
+            <div class="profile-card anim-item">
+                <label for="profileUpload" class="avatar-label">
+                    <div class="avatar" id="avatarDisplay">
+                        <i class="fa-solid fa-user" id="avatarIcon"></i>
+                    </div>
+                    <div class="avatar-edit-icon">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                </label>
+                <div class="user-info">
+                    <h2 id="userName">Future Top India</h2>
+                    <span id="userHandle">@futuretopindia</span>
+                </div>
+                <button id="editProfileBtn" title="Edit Profile">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+            </div>
+
+            <!-- Featured FTI AI Card -->
+            <a href="https://futuretopindia.com/fti.ai" class="ai-highlight-card anim-item">
+                <div class="ai-left">
+                    <div class="ai-icon-box">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <div class="ai-text">
+                        <strong>FTI ai <span class="text-[10px] bg-blue-500/30 text-blue-200 px-2 py-0.5 rounded-full ml-1 font-semibold">NEW</span></strong>
+                        <small>Smart AI Assistant & Tools</small>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right text-slate-400 text-xs"></i>
+            </a>
+
+            <!-- Explore Section -->
+            <p class="section-label anim-item">Explore & Solutions</p>
+            <div class="menu-card anim-item">
+                <ul class="menu-group">
+                    <li>
+                        <a href="https://futuretopindia.com/helps">
+                            <div class="icon-badge"><i class="fa-solid fa-circle-question"></i></div>
+                            <span>Helps</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://blogs.futuretopindia.com">
+                            <div class="icon-badge"><i class="fa-solid fa-blog"></i></div>
+                            <span>Blogs</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/portfolio">
+                            <div class="icon-badge"><i class="fa-solid fa-folder-open"></i></div>
+                            <span>Portfolio</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/service">
+                            <div class="icon-badge"><i class="fa-solid fa-layer-group"></i></div>
+                            <span>Services</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/technologies">
+                            <div class="icon-badge"><i class="fa-solid fa-laptop-code"></i></div>
+                            <span>Technology</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Company & Leadership Section -->
+            <p class="section-label anim-item">Company & Leadership</p>
+            <div class="menu-card anim-item">
+                <ul class="menu-group">
+                    <li>
+                        <a href="https://futuretopindia.com/about">
+                            <div class="icon-badge"><i class="fa-solid fa-circle-info"></i></div>
+                            <span>About Us</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/careers">
+                            <div class="icon-badge"><i class="fa-solid fa-user-tie"></i></div>
+                            <span>Careers</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/contact">
+                            <div class="icon-badge"><i class="fa-solid fa-envelope"></i></div>
+                            <span>Contact Us</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/FAQ">
+                            <div class="icon-badge"><i class="fa-solid fa-question"></i></div>
+                            <span>FAQs</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/rakiburislam">
+                            <div class="icon-badge"><i class="fa-solid fa-crown"></i></div>
+                            <span>Founder & CEO</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/habiburrahman">
+                            <div class="icon-badge"><i class="fa-solid fa-crown"></i></div>
+                            <span>Director</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/privacy">
+                            <div class="icon-badge"><i class="fa-solid fa-shield-halved"></i></div>
+                            <span>Privacy Policy</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://futuretopindia.com/termsandconditions">
+                            <div class="icon-badge"><i class="fa-solid fa-file-contract"></i></div>
+                            <span>Term & Condition</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="icon-badge"><i class="fa-solid fa-lightbulb"></i></div>
+                            <span>Why Choose Us</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Account Action -->
+            <div class="menu-card anim-item">
+                <ul class="menu-group">
+                    <li>
+                        <a href="#" class="logout">
+                            <div class="icon-badge"><i class="fa-solid fa-arrow-right-from-bracket"></i></div>
+                            <span>Log Out</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <p class="text-center text-[11px] text-slate-400 font-medium mt-4 mb-2">
+                Future Top India • Version 2.0
+            </p>
+        </main>
+
+        <!-- Bottom App Navigation Bar -->
+        <nav class="bottom-nav-wrapper">
+            <div class="flex justify-around items-center h-16 px-1">
+                <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center mobile-nav-item" style="flex: 1;">
+                    <i class="fa-solid fa-house text-lg"></i>
+                    <span class="text-[11px] font-semibold mt-1">Home</span>
+                </a>
+
+                <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center mobile-nav-item" style="flex: 1;">
+                    <i class="fa-solid fa-briefcase text-lg"></i>
+                    <span class="text-[11px] font-semibold mt-1">Service</span>
+                </a>
+
+                <div style="flex: 1;" class="flex justify-center">
+                    <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 text-white rounded-full mobile-nav-middle-btn">
+                        <i class="fa-solid fa-heart-circle-plus text-xl"></i>
+                    </a>
+                </div>
+
+                <a href="tel:9864551558" class="flex flex-col items-center justify-center mobile-nav-item" style="flex: 1;">
+                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                    <span class="text-[11px] font-semibold mt-1">Call</span>
+                </a>
+
+                <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center mobile-nav-item active" style="flex: 1;">
+                    <i class="fa-solid fa-ellipsis text-lg"></i>
+                    <span class="text-[11px] font-bold mt-1">More</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Edit Profile Modal (App Bottom-Sheet Style) -->
     <div id="editProfileModal" class="modal-overlay">
         <div class="modal-content">
+            <div class="sheet-handle"></div>
             <div class="modal-header">
                 <h3>Edit Your Profile</h3>
                 <button id="closeModalBtn" title="Close">&times;</button>
@@ -571,7 +839,7 @@ h1 {
                     <label for="handleInput">Your User Id</label>
                     <input type="text" id="handleInput" name="handle" placeholder="@username" required>
                 </div>
-			    <div>
+                <div>
                     <label for="phoneInput">Phone Number</label>
                     <input type="text" id="phoneInput" name="phone" placeholder="Enter Number" required>
                 </div>
@@ -581,171 +849,136 @@ h1 {
             </form>
         </div>
     </div>
-	
-	
-<script>
-    document.addEventListener("DOMContentLoaded", () => {
-    
-    // --- Card Animation ---
-    const itemsToAnimate = document.querySelectorAll('.anim-item');
-    itemsToAnimate.forEach((item, index) => {
-        setTimeout(() => {
-            item.classList.add('show');
-        }, index * 80); 
-    });
 
-
-    // --- Profile Picture Elements ---
-    const profileUpload = document.getElementById('profileUpload');
-    const avatarDisplay = document.getElementById('avatarDisplay');
-
-    // --- Profile Text & Modal Elements ---
-    const userNameElement = document.getElementById('userName');
-    const userHandleElement = document.getElementById('userHandle');
-    
-    const editProfileBtn = document.getElementById('editProfileBtn');
-    const editProfileModal = document.getElementById('editProfileModal');
-    const closeModalBtn = document.getElementById('closeModalBtn');
-    
-    const profileForm = document.getElementById('profileForm');
-    const nameInput = document.getElementById('nameInput');
-    const handleInput = document.getElementById('handleInput');
-    const saveProfileBtn = document.getElementById('saveProfileBtn');
-    
-    // --- FIX 3: Added reference to the new phone input field ---
-    const phoneInput = document.getElementById('phoneInput');
-
-
-    // --- Function to load ALL profile data (Image + Text) ---
-    function loadProfileData() {
-        // 1. Load Image
-        const savedImage = localStorage.getItem('profileImage');
-        if (savedImage) {
-            avatarDisplay.style.backgroundImage = `url(${savedImage})`;
-            avatarDisplay.classList.add('has-image');
-        }
+    <!-- Exact Same Logic Script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
         
-        // 2. Load Name
-        const savedName = localStorage.getItem('profileName');
-        if (savedName) {
-            userNameElement.textContent = savedName;
-        }
+        // --- Card Animation ---
+        const itemsToAnimate = document.querySelectorAll('.anim-item');
+        itemsToAnimate.forEach((item, index) => {
+            setTimeout(() => {
+                item.classList.add('show');
+            }, index * 70); 
+        });
 
-        // 3. Load Handle
-        const savedHandle = localStorage.getItem('profileHandle');
-        if (savedHandle) {
-            userHandleElement.textContent = savedHandle;
-        }
+        // --- Profile Picture Elements ---
+        const profileUpload = document.getElementById('profileUpload');
+        const avatarDisplay = document.getElementById('avatarDisplay');
+
+        // --- Profile Text & Modal Elements ---
+        const userNameElement = document.getElementById('userName');
+        const userHandleElement = document.getElementById('userHandle');
         
-        // 4. (Phone number is loaded directly into the modal, not displayed on the card)
-    }
-    
-    // Call the load function on page load
-    loadProfileData();
+        const editProfileBtn = document.getElementById('editProfileBtn');
+        const editProfileModal = document.getElementById('editProfileModal');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        
+        const profileForm = document.getElementById('profileForm');
+        const nameInput = document.getElementById('nameInput');
+        const handleInput = document.getElementById('handleInput');
+        const saveProfileBtn = document.getElementById('saveProfileBtn');
+        const phoneInput = document.getElementById('phoneInput');
 
-
-    // --- Profile Picture Upload Logic (Unchanged) ---
-    profileUpload.addEventListener('change', (event) => {
-        const file = event.target.files[0];
-        if (file) {
-            const reader = new FileReader();
-            reader.onload = (e) => {
-                const imageUrl = e.target.result;
-                avatarDisplay.style.backgroundImage = `url(${imageUrl})`;
+        // --- Load Profile Data ---
+        function loadProfileData() {
+            const savedImage = localStorage.getItem('profileImage');
+            if (savedImage) {
+                avatarDisplay.style.backgroundImage = `url(${savedImage})`;
                 avatarDisplay.classList.add('has-image');
-                localStorage.setItem('profileImage', imageUrl);
-            };
-            reader.readAsDataURL(file);
-        }
-    });
-
-
-    // --- Modal Open/Close Logic ---
-
-    // Open Modal
-    editProfileBtn.addEventListener('click', () => {
-        // Load current data into the form
-        nameInput.value = userNameElement.textContent;
-        handleInput.value = userHandleElement.textContent;
-        
-        // --- FIX 4: Load the saved phone number from localStorage into the modal ---
-        phoneInput.value = localStorage.getItem('profilePhone') || ''; 
-        
-        editProfileModal.classList.add('show');
-    });
-
-    // Close Modal (Button)
-    closeModalBtn.addEventListener('click', () => {
-        editProfileModal.classList.remove('show');
-    });
-
-    // Close Modal (Clicking overlay)
-    editProfileModal.addEventListener('click', (event) => {
-        if (event.target === editProfileModal) {
-            editProfileModal.classList.remove('show');
-        }
-    });
-
-
-    // --- Form Submission Logic (Save Locally + Send to Email) ---
-    profileForm.addEventListener('submit', (event) => {
-        event.preventDefault(); // Roko form ko reload hone se
-
-        // 1. Get new values from form
-        const newName = nameInput.value;
-        const newHandle = handleInput.value;
-        // --- FIX 5: Get the value from the phone input ---
-        const newPhone = phoneInput.value; 
-
-        // 2. Disable button to prevent multiple clicks
-        saveProfileBtn.disabled = true;
-        saveProfileBtn.textContent = 'Saving...';
-
-        // 3. Update the UI (on the main page)
-        userNameElement.textContent = newName;
-        userHandleElement.textContent = newHandle;
-
-        // 4. Save to LocalStorage
-        localStorage.setItem('profileName', newName);
-        localStorage.setItem('profileHandle', newHandle);
-        // --- FIX 6: Save the phone number to localStorage ---
-        localStorage.setItem('profilePhone', newPhone); 
-
-        // 5. Send data to Formspree (Aapki Email ke liye)
-        const formData = new FormData(profileForm);
-        
-        fetch(profileForm.action, {
-            method: 'POST',
-            body: formData,
-            headers: {
-                'Accept': 'application/json'
             }
-        })
-        .then(response => {
-            if (response.ok) {
-                console.log('Profile data submitted to email.');
-            } else {
-                console.error('Formspree submission failed.');
+            
+            const savedName = localStorage.getItem('profileName');
+            if (savedName) {
+                userNameElement.textContent = savedName;
             }
-        })
-        .catch(error => {
-            console.error('Error submitting form:', error);
-        })
-        .finally(() => {
-            // 6. Re-enable button and close modal
-            saveProfileBtn.disabled = false;
-            // --- FIX 7: Changed text back to "Save" to match the original button ---
-            saveProfileBtn.textContent = 'Save'; 
+
+            const savedHandle = localStorage.getItem('profileHandle');
+            if (savedHandle) {
+                userHandleElement.textContent = savedHandle;
+            }
+        }
+        
+        loadProfileData();
+
+        // --- Profile Picture Upload Logic ---
+        profileUpload.addEventListener('change', (event) => {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const imageUrl = e.target.result;
+                    avatarDisplay.style.backgroundImage = `url(${imageUrl})`;
+                    avatarDisplay.classList.add('has-image');
+                    localStorage.setItem('profileImage', imageUrl);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // --- Modal Open/Close Logic ---
+        editProfileBtn.addEventListener('click', () => {
+            nameInput.value = userNameElement.textContent;
+            handleInput.value = userHandleElement.textContent;
+            phoneInput.value = localStorage.getItem('profilePhone') || ''; 
+            editProfileModal.classList.add('show');
+        });
+
+        closeModalBtn.addEventListener('click', () => {
             editProfileModal.classList.remove('show');
         });
-    });
 
-});
-</script>
+        editProfileModal.addEventListener('click', (event) => {
+            if (event.target === editProfileModal) {
+                editProfileModal.classList.remove('show');
+            }
+        });
+
+        // --- Form Submission Logic ---
+        profileForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const newName = nameInput.value;
+            const newHandle = handleInput.value;
+            const newPhone = phoneInput.value; 
+
+            saveProfileBtn.disabled = true;
+            saveProfileBtn.textContent = 'Saving...';
+
+            userNameElement.textContent = newName;
+            userHandleElement.textContent = newHandle;
+
+            localStorage.setItem('profileName', newName);
+            localStorage.setItem('profileHandle', newHandle);
+            localStorage.setItem('profilePhone', newPhone); 
+
+            const formData = new FormData(profileForm);
+            
+            fetch(profileForm.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                if (response.ok) {
+                    console.log('Profile data submitted to email.');
+                } else {
+                    console.error('Formspree submission failed.');
+                }
+            })
+            .catch(error => {
+                console.error('Error submitting form:', error);
+            })
+            .finally(() => {
+                saveProfileBtn.disabled = false;
+                saveProfileBtn.textContent = 'Save'; 
+                editProfileModal.classList.remove('show');
+            });
+        });
+
+    });
+    </script>
 </body>
 </html>
-
-
-
-
-
