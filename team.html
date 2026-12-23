@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team – Future Top India</title>
+
+    <meta name="title" content="Our Team – Future Top India">
+    <meta name="description" content="Meet the leadership, directors, developers, and global support team behind Future Top India. Building a better digital future together.">
+    <meta name="author" content="Future Top India">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://futuretopindia.com/team" />
+    <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png" />
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://futuretopindia.com/team">
+    <meta property="og:title" content="Our Team – Future Top India">
+    <meta property="og:description" content="Great people. Shared vision. Building a better digital future together.">
+    <meta property="og:image" content="https://futuretopindia.com/image/og-home-banner.jpg">
+    <meta property="og:site_name" content="Future Top India">
+
+    <!-- Tailwind CSS & Font Awesome (Matching index.html) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding-bottom: 70px;
+            background-color: #f9fafb;
+        }
+        @media (min-width: 1024px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        /* Brand Gradients & Header/Footer Styles from index.html */
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+        }
+        #main-nav {
+            background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        #main-nav.scrolled {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        .desktop-nav-link {
+            position: relative;
+            text-decoration: none;
+            padding-bottom: 8px;
+        }
+        .desktop-nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #ffffff;
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.3s ease-out;
+        }
+        .desktop-nav-link:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+        .group .group-hover\:block {
+            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+            opacity: 0;
+            transform: scale(0.95);
+            pointer-events: none;
+        }
+        .group:hover .group-hover\:block {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: auto;
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 50;
+            animation: pulse 2s infinite;
+        }
+        @media (max-width: 1023px) {
+            .floating-button {
+                bottom: 85px;
+                right: 16px;
+            }
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+
+        /* Mobile Bottom Bar Styles */
+        .mobile-nav-item:hover {
+            transform: translateY(-4px);
+            color: #2563eb;
+        }
+        .mobile-nav-middle-btn {
+            transform: translateY(-1rem);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .mobile-nav-middle-btn:hover {
+            transform: translateY(-1.25rem) scale(1.1);
+            background-color: #1d4ed8;
+        }
+
+        /* Team Page Premium Animations & Cards */
+        .team-card {
+            transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .team-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px -10px rgba(37, 99, 235, 0.16);
+            border-color: #bfdbfe;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.6s ease-out forwards;
+        }
+
+        /* Back to top button */
+        #backToTop {
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+        }
+        #backToTop.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* Hide scrollbar on filter pills */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- Floating WhatsApp Button (Matching index.html) -->
+    <a href="https://wa.me/919864551558" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="floating-button bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to top" class="fixed bottom-24 lg:bottom-8 left-4 lg:left-8 z-40 w-11 h-11 rounded-full bg-blue-700 hover:bg-blue-800 text-white shadow-lg flex items-center justify-center transition">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Header / Navbar (Exact match to index.html) -->
+    <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
+        <div class="container mx-auto px-5 py-3">
+            <div class="flex items-center justify-between">
+                <a href="https://futuretopindia.com/">
+                    <div class="flex items-center">
+                        <img src="image/logo.png" alt="Future Top India Company logo" class="h-12 mr-10">
+                    </div>
+                </a>
+
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="https://futuretopindia.com/" class="desktop-nav-link">Home</a>
+                    <a href="https://futuretopindia.com/portfolio" class="desktop-nav-link">Portfolio</a>
+                    <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
+                    <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
+                    <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
+
+                    <div class="relative group">
+                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2 font-medium">
+                            About ▾
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-44">
+                            <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
+                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 bg-blue-50 text-blue-700 font-semibold hover:bg-teal-100">Our Team</a>
+                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
+                            <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
+                            <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
+                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                            <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
+                            <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
+                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
+                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
+                        </div>
+                    </div>
+                    <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
+                        📞 Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 3. Hero Section -->
+        <section class="relative gradient-bg text-white pt-32 pb-24 px-4 overflow-hidden">
+            <div class="absolute inset-0 hero-pattern opacity-60"></div>
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+
+            <div class="container mx-auto max-w-5xl text-center relative z-10 animate-fade-up">
+                <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-blue-100 text-sm font-semibold mb-6">
+                    <i class="fas fa-users text-blue-300"></i> Future Top India Directory
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-5">
+                    Meet Our Team
+                </h1>
+                <p class="text-lg md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed mb-8">
+                    Great people. Shared vision. Building a better digital future together.
+                </p>
+
+                <!-- Quick Stats Bar -->
+                <div class="inline-flex flex-wrap justify-center gap-6 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-8 py-4 text-sm">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-globe-asia text-blue-300 text-lg"></i>
+                        <span><strong>Global</strong> Presence (India, Nigeria, Pakistan)</span>
+                    </div>
+                    <div class="hidden sm:block w-px bg-white/25"></div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-building text-blue-300 text-lg"></i>
+                        <span><strong>HQ:</strong> Guwahati, Assam</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Interactive Search & Filter Toolbar (Frontend Only) -->
+        <section class="sticky top-[72px] z-20 bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                    <!-- Search Input -->
+                    <div class="relative w-full lg:w-80">
+                        <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                        <input
+                            type="text"
+                            id="teamSearch"
+                            placeholder="Search team members by name..."
+                            class="w-full pl-11 pr-4 py-2.5 rounded-full border border-gray-300 bg-gray-50 focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"
+                        >
+                    </div>
+
+                    <!-- Department Dropdown -->
+                    <div class="flex items-center gap-2">
+                        <label for="departmentFilter" class="text-sm font-medium text-gray-600 whitespace-nowrap">
+                            <i class="fas fa-filter text-blue-600 mr-1"></i> Dept:
+                        </label>
+                        <select id="departmentFilter" class="px-4 py-2.5 rounded-full border border-gray-300 bg-gray-50 text-sm focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none cursor-pointer">
+                            <option value="All">All Departments</option>
+                            <option value="Software Development">Software Development</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="App Development">App Development</option>
+                            <option value="UI/UX & Graphic Design">UI/UX & Graphic Design</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="Human Resources">Human Resources</option>
+                            <option value="Business Development">Business Development</option>
+                            <option value="Customer Support">Customer Support</option>
+                            <option value="Operations">Operations</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div class="flex items-center gap-2 mt-4 overflow-x-auto no-scrollbar pb-1" id="categoryFilters">
+                    <!-- Buttons injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Search Results Banner (Shown when filtering/searching) -->
+        <section id="searchResultsSection" class="hidden py-12 px-4 bg-white border-b border-gray-100">
+            <div class="container mx-auto max-w-6xl">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold text-gray-900">
+                        Filtered Results <span id="resultsCount" class="text-blue-600 text-lg font-medium ml-2"></span>
+                    </h2>
+                    <button onclick="resetFilters()" class="text-sm font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1">
+                        <i class="fas fa-rotate-left"></i> Reset Filters
+                    </button>
+                </div>
+                <div id="searchResultsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- 4. Founder & CEO Section (Highest Visual Priority) -->
+        <section id="section-leadership" class="py-16 px-4 bg-white" data-section="Leadership">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-12">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Executive Leadership</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Founder & Chief Executive Officer</h2>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="founderContainer"></div>
+            </div>
+        </section>
+
+        <!-- 5. Board of Directors -->
+        <section id="section-directors" class="py-16 px-4 bg-gray-50 border-t border-gray-100" data-section="Directors">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-12">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Governance</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Board of Directors</h2>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="directorsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+            </div>
+        </section>
+
+        <!-- 6. Management & Leadership -->
+        <section id="section-management" class="py-16 px-4 bg-white border-t border-gray-100" data-section="Management">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-12">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Leadership Roles</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Management & Leadership</h2>
+                    <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Guiding operations, projects, and technical excellence across Future Top India.</p>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="managementContainer"></div>
+            </div>
+        </section>
+
+        <!-- 7. Employees & Departments -->
+        <section id="section-employees" class="py-16 px-4 bg-gray-50 border-t border-gray-100" data-section="Employees">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-12">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Core Teams</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Employees & Departments</h2>
+                    <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Our specialized department-wise teams working together to deliver scalable digital solutions.</p>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="departmentsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- 8. Global Support Team -->
+        <section id="section-support" class="py-20 px-4 gradient-bg text-white relative overflow-hidden" data-section="Support Associates">
+            <div class="absolute inset-0 hero-pattern opacity-30"></div>
+            <div class="container mx-auto max-w-6xl relative z-10">
+                <div class="text-center mb-14">
+                    <span class="inline-block py-1 px-3 rounded-full bg-white/15 border border-white/25 text-blue-100 text-xs font-bold uppercase tracking-wider mb-3">
+                        <i class="fas fa-earth-americas mr-1"></i> International Network
+                    </span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-1">Global Support Team</h2>
+                    <p class="text-blue-100 text-lg mt-3 max-w-2xl mx-auto">Connecting people and supporting innovation across borders.</p>
+                    <div class="w-24 h-1 bg-white/60 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="globalSupportGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- 9. Freelancers & Interns -->
+        <section id="section-freelancers" class="py-16 px-4 bg-white border-t border-gray-100" data-section="Freelancers">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-10">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Extended Talent</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Freelancer Network</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Independent specialists collaborating with Future Top India on specialized projects.</p>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="freelancersContainer"></div>
+            </div>
+        </section>
+
+        <section id="section-interns" class="py-16 px-4 bg-gray-50 border-t border-gray-100" data-section="Interns">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-10">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Future Leaders</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Our Interns</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Emerging talent gaining hands-on industry experience across our departments.</p>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+                <div id="internsContainer"></div>
+            </div>
+        </section>
+
+        <!-- 11. Organizational Hierarchy -->
+        <section class="py-20 px-4 bg-white border-t border-gray-200">
+            <div class="container mx-auto max-w-4xl">
+                <div class="text-center mb-12">
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-xs">Structure</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-1">Organizational Hierarchy</h2>
+                    <p class="text-gray-600 mt-2">Clear leadership alignment supporting scalable execution worldwide.</p>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <!-- Level 1 -->
+                    <div class="w-full max-w-md bg-gradient-to-r from-blue-900 to-blue-700 text-white rounded-2xl p-5 shadow-lg text-center border border-blue-800">
+                        <i class="fas fa-crown text-yellow-300 text-xl mb-1"></i>
+                        <h3 class="font-bold text-lg">Founder & CEO</h3>
+                        <p class="text-blue-100 text-sm">Rakibur Islam</p>
+                    </div>
+                    <div class="h-8 w-0.5 bg-blue-300 flex items-center justify-center relative">
+                        <i class="fas fa-chevron-down text-blue-500 text-xs bg-white px-1 rounded-full"></i>
+                    </div>
+
+                    <!-- Level 2 -->
+                    <div class="w-full max-w-md bg-blue-50 text-blue-900 rounded-2xl p-5 shadow-sm text-center border border-blue-200">
+                        <i class="fas fa-landmark text-blue-600 text-lg mb-1"></i>
+                        <h3 class="font-bold text-lg">Board of Directors</h3>
+                        <p class="text-gray-600 text-sm">Habibur Rahman & Executive Board</p>
+                    </div>
+                    <div class="h-8 w-0.5 bg-blue-300 flex items-center justify-center">
+                        <i class="fas fa-chevron-down text-blue-500 text-xs bg-white px-1 rounded-full"></i>
+                    </div>
+
+                    <!-- Level 3 -->
+                    <div class="w-full max-w-lg bg-white text-gray-800 rounded-2xl p-5 shadow-sm text-center border border-gray-200">
+                        <i class="fas fa-sitemap text-blue-600 text-lg mb-1"></i>
+                        <h3 class="font-bold text-lg">Management & Leadership</h3>
+                        <p class="text-gray-500 text-sm">GM • Operations • Project Managers • Dept Heads • Tech Leads • HR</p>
+                    </div>
+                    <div class="h-8 w-0.5 bg-blue-300 flex items-center justify-center">
+                        <i class="fas fa-chevron-down text-blue-500 text-xs bg-white px-1 rounded-full"></i>
+                    </div>
+
+                    <!-- Level 4 -->
+                    <div class="w-full max-w-xl bg-white text-gray-800 rounded-2xl p-5 shadow-sm text-center border border-gray-200">
+                        <i class="fas fa-laptop-code text-blue-600 text-lg mb-1"></i>
+                        <h3 class="font-bold text-lg">Employees & Department Teams</h3>
+                        <p class="text-gray-500 text-sm">Software • Web • App • UI/UX • Marketing • HR • Business Dev • Support</p>
+                    </div>
+                    <div class="h-8 w-0.5 bg-blue-300 flex items-center justify-center">
+                        <i class="fas fa-chevron-down text-blue-500 text-xs bg-white px-1 rounded-full"></i>
+                    </div>
+
+                    <!-- Level 5 -->
+                    <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center">
+                            <i class="fas fa-headset text-blue-600 mb-1"></i>
+                            <h4 class="font-bold text-sm text-blue-900">Support Associates</h4>
+                            <p class="text-xs text-gray-600 mt-0.5">Global 24/7 Support</p>
+                        </div>
+                        <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center">
+                            <i class="fas fa-user-tie text-blue-600 mb-1"></i>
+                            <h4 class="font-bold text-sm text-blue-900">Freelancers</h4>
+                            <p class="text-xs text-gray-600 mt-0.5">Specialist Network</p>
+                        </div>
+                        <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center">
+                            <i class="fas fa-graduation-cap text-blue-600 mb-1"></i>
+                            <h4 class="font-bold text-sm text-blue-900">Interns</h4>
+                            <p class="text-xs text-gray-600 mt-0.5">Emerging Talent</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Careers CTA Banner -->
+        <section class="py-14 px-4 bg-gray-50 border-t border-gray-100">
+            <div class="container mx-auto max-w-5xl">
+                <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-2xl p-8 md:p-10 shadow-xl text-white flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-2">Want to Join Future Top India?</h3>
+                        <p class="text-blue-200 text-sm md:text-base">We are always looking for passionate developers, designers, and support specialists.</p>
+                    </div>
+                    <a href="https://futuretopindia.com/careers" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 px-8 rounded-xl shadow-lg transition transform hover:-translate-y-0.5 whitespace-nowrap">
+                        View Careers <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Exact match to index.html) -->
+    <hr style="height: 2px; background-color: #4B5563; border: none; width: 100%;">
+
+    <footer class="bg-gray-900 text-white py-8 px-4">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <a href="https://futuretopindia.com/"><img src="image/sublogo.png" alt="Future Top India Favicon logo" class="h-10 mr-3"></a>
+                        <a href="https://futuretopindia.com/"><i class="not-italic"><span class="font-bold text-xl">FTI • Pvt Ltd</span></i></a>
+                    </div>
+                    <i class="not-italic"><p class="text-gray-400">One-stop solution for Websites, mobile apps and digital marketing for your brand.</p></i>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://www.facebook.com/share/198qDFavKp/" class="text-gray-400 hover:text-white transition" aria-label="Facebook"><i class="fab fa-facebook-f text-xl"></i></a>
+                    <a href="https://x.com/futuretopindia?t=4NUCIRuch4mBFslfDozGeQ&s=09" class="text-gray-400 hover:text-white transition" aria-label="Twitter"><i class="fab fa-twitter text-xl"></i></a>
+                    <a href="https://www.instagram.com/future_top_india?igsh=eHIwOHJhNW9nZGNh" class="text-gray-400 hover:text-white transition" aria-label="Instagram"><i class="fab fa-instagram text-xl"></i></a>
+                    <a href="https://www.linkedin.com/in/futuretopindia?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-gray-400 hover:text-white transition" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-xl"></i></a>
+                </div>
+            </div>
+            <br>
+            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
+                <span class="font-bold text-xl">Quick Links:</span>
+                <div class="container mx-auto space-y-2 mt-4 mb-3">
+                    <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Home</a>
+                    <a href="https://futuretopindia.com/about" class="text-blue-500 hover:underline hover:text-blue-300 block">About Us</a>
+                    <a href="https://futuretopindia.com/service" class="text-blue-500 hover:underline hover:text-blue-300 block">Our Services</a>
+                    <a href="https://futuretopindia.com/team" class="text-blue-400 font-semibold hover:underline hover:text-blue-300 block">Our Team</a>
+                    <a href="https://futuretopindia.com/careers" class="text-blue-500 hover:underline hover:text-blue-300 block">Careers</a>
+                    <a href="https://futuretopindia.com/contact" class="text-blue-500 hover:underline hover:text-blue-300 block">Contact Us</a>
+                    <a href="https://blogs.futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Blogs</a>
+                    <a href="https://futuretopindia.com/rakiburislam" class="text-blue-500 hover:underline hover:text-blue-300 block">Founder & CEO</a>
+                    <a href="https://futuretopindia.com/habiburrahman" class="text-blue-500 hover:underline hover:text-blue-300 block">Director</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
+                <span class="font-bold text-xl">Important Links:</span>
+                <div class="container mx-auto space-y-2 mt-4">
+                    <a href="https://futuretopindia.com/FAQ" class="text-blue-500 hover:underline hover:text-blue-300 block">FAQs</a>
+                    <a href="https://futuretopindia.com/helps" class="text-blue-500 hover:underline hover:text-blue-300 block">Helps</a>
+                    <a href="https://futuretopindia.com/technologies" class="text-blue-500 hover:underline hover:text-blue-300 block">Technologies</a>
+                    <a href="https://futuretopindia.com/portfolio" class="text-blue-500 hover:underline hover:text-blue-300 block">Our Portfolio</a>
+                    <a href="https://futuretopindia.com/privacy" class="text-blue-500 hover:underline hover:text-blue-300 block">Privacy Policy</a>
+                    <a href="https://futuretopindia.com/termsandconditions" class="text-blue-500 hover:underline hover:text-blue-300 block">Terms and Conditions</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>©2022-27 by <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline">Future Top India</a> | All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation Bar (Exact match to index.html) -->
+    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40" style="box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);">
+        <div class="flex justify-around items-center h-16">
+            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-house text-xl"></i>
+                <span class="text-xs mt-1">Home</span>
+            </a>
+            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-briefcase text-xl"></i>
+                <span class="text-xs mt-1">Service</span>
+            </a>
+            <div style="flex: 1;" class="flex justify-center">
+                <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn">
+                    <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
+                </a>
+            </div>
+            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-phone-volume text-xl"></i>
+                <span class="text-xs mt-1">Call</span>
+            </a>
+            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-ellipsis text-xl"></i>
+                <span class="text-xs mt-1">More</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Profile Modal (Frontend Only) -->
+    <div id="profileModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/65 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalName">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full overflow-hidden relative animate-fade-up">
+            <button onclick="closeProfileModal()" aria-label="Close modal" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 hover:bg-gray-100 text-gray-700 flex items-center justify-center shadow transition">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript Data & Interactions (Strictly Frontend Only) -->
+    <script>
+        /**
+         * Centralized Team Data (Backend-Ready Structure)
+         * Add new members to this array to automatically populate sections, search, and filters.
+         */
+        const teamData = [
+            // Founder & CEO
+            {
+                id: "rakibur-islam",
+                name: "Rakibur Islam",
+                designation: "Founder & Chief Executive Officer",
+                category: "Leadership",
+                department: "Executive Leadership",
+                country: "India",
+                flag: "🇮🇳",
+                location: "Guwahati, Assam, India",
+                image: "image/rakib.jpg",
+                bio: "Rakibur Islam founded Future Top India on April 5, 2022, in Guwahati, Assam. Under his vision, the company delivers custom websites, mobile apps, software, and digital growth solutions for clients worldwide.",
+                linkedin: "https://www.linkedin.com/in/futuretopindia",
+                profileUrl: "https://futuretopindia.com/rakiburislam",
+                featured: true
+            },
+            // Board of Directors
+            {
+                id: "habibur-rahman",
+                name: "Habibur Rahman",
+                designation: "Director",
+                category: "Directors",
+                department: "Board of Directors",
+                country: "India",
+                flag: "🇮🇳",
+                location: "Guwahati, Assam, India",
+                image: "",
+                bio: "Director at Future Top India, guiding strategic growth, operational governance, and long-term business partnerships to strengthen the company's digital footprint.",
+                linkedin: "",
+                profileUrl: "https://futuretopindia.com/habiburrahman"
+            },
+            // Global Support Team (5 Initial Members - No phone numbers displayed)
+            {
+                id: "abalanne-nwadiuto",
+                name: "Abalanne Nwadiuto",
+                designation: "Support Associate",
+                category: "Support Associates",
+                department: "Customer Support",
+                country: "Nigeria",
+                flag: "🇳🇬",
+                location: "Nigeria",
+                image: "",
+                bio: "Dedicated Support Associate at Future Top India helping international clients and partners across Nigeria with responsive communication and coordination.",
+                linkedin: ""
+            },
+            {
+                id: "zohra",
+                name: "Zohra",
+                designation: "Support Associate",
+                category: "Support Associates",
+                department: "Customer Support",
+                country: "India",
+                flag: "🇮🇳",
+                location: "India",
+                image: "",
+                bio: "Support Associate at Future Top India focused on assisting clients, handling inquiries, and ensuring smooth project support workflows.",
+                linkedin: ""
+            },
+            {
+                id: "areeba",
+                name: "Areeba",
+                designation: "Support Associate",
+                category: "Support Associates",
+                department: "Customer Support",
+                country: "Pakistan",
+                flag: "🇵🇰",
+                location: "Pakistan",
+                image: "",
+                bio: "Support Associate at Future Top India contributing to cross-border client communication and timely issue resolution.",
+                linkedin: ""
+            },
+            {
+                id: "hammad",
+                name: "Hammad",
+                designation: "Support Associate",
+                category: "Support Associates",
+                department: "Customer Support",
+                country: "Pakistan",
+                flag: "🇵🇰",
+                location: "Pakistan",
+                image: "",
+                bio: "Support Associate at Future Top India assisting global operations and delivering dependable customer support.",
+                linkedin: ""
+            },
+            {
+                id: "saqib",
+                name: "Saqib",
+                designation: "Support Associate",
+                category: "Support Associates",
+                department: "Customer Support",
+                country: "Pakistan",
+                flag: "🇵🇰",
+                location: "Pakistan",
+                image: "",
+                bio: "Support Associate at Future Top India dedicated to maintaining seamless client relations and service quality.",
+                linkedin: ""
+            }
+        ];
+
+        const categories = [
+            "All",
+            "Leadership",
+            "Directors",
+            "Management",
+            "Employees",
+            "Support Associates",
+            "Freelancers",
+            "Interns"
+        ];
+
+        const departmentsList = [
+            { name: "Software Development", icon: "fa-laptop-code" },
+            { name: "Web Development", icon: "fa-globe" },
+            { name: "App Development", icon: "fa-mobile-alt" },
+            { name: "UI/UX & Graphic Design", icon: "fa-paint-brush" },
+            { name: "Digital Marketing", icon: "fa-bullhorn" },
+            { name: "Human Resources", icon: "fa-users-cog" },
+            { name: "Business Development", icon: "fa-chart-line" },
+            { name: "Customer Support", icon: "fa-headset" },
+            { name: "Operations", icon: "fa-cogs" }
+        ];
+
+        let activeCategory = "All";
+        let activeDepartment = "All";
+        let searchQuery = "";
+
+        // Helper: Generate initials for clean avatar placeholder
+        function getInitials(name) {
+            return name
+                .split(" ")
+                .map(n => n[0])
+                .join("")
+                .substring(0, 2)
+                .toUpperCase();
+        }
+
+        // Helper: Reusable Avatar HTML
+        function renderAvatar(member, sizeClass = "w-24 h-24 text-2xl") {
+            if (member.image) {
+                return `<img src="${member.image}" alt="${member.name}" loading="lazy" class="${sizeClass} rounded-full object-cover border-4 border-white shadow-md mx-auto">`;
+            }
+            return `<div class="${sizeClass} rounded-full bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-bold flex items-center justify-center border-4 border-white shadow-md mx-auto">${getInitials(member.name)}</div>`;
+        }
+
+        // Render Category Filter Buttons
+        function renderCategoryFilters() {
+            const container = document.getElementById("categoryFilters");
+            container.innerHTML = categories.map(cat => {
+                const isActive = activeCategory === cat;
+                return `
+                    <button
+                        onclick="setCategory('${cat}')"
+                        class="px-4 py-1.5 rounded-full text-sm font-semibold whitespace-nowrap transition border ${
+                            isActive
+                                ? "bg-blue-600 text-white border-blue-600 shadow-sm"
+                                : "bg-gray-50 text-gray-700 border-gray-200 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200"
+                        }"
+                    >
+                        ${cat}
+                    </button>
+                `;
+            }).join("");
+        }
+
+        // 4. Render Founder & CEO
+        function renderFounder() {
+            const founder = teamData.find(m => m.featured);
+            const container = document.getElementById("founderContainer");
+            if (!founder) return;
+
+            container.innerHTML = `
+                <div class="bg-gradient-to-br from-blue-50 via-white to-indigo-50 rounded-3xl p-8 md:p-12 border border-blue-100 shadow-lg flex flex-col md:flex-row items-center gap-10">
+                    <div class="w-full md:w-2/5 flex justify-center">
+                        <div class="relative">
+                            <div class="absolute -inset-2 bg-gradient-to-tr from-blue-600 to-indigo-500 rounded-2xl opacity-20 blur-md"></div>
+                            <img src="${founder.image}" alt="${founder.name}" class="relative w-72 h-72 md:w-80 md:h-80 object-cover rounded-2xl shadow-xl border-4 border-white">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-3/5 text-center md:text-left">
+                        <span class="inline-block bg-blue-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+                            Founder & CEO
+                        </span>
+                        <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">${founder.name}</h3>
+                        <p class="text-blue-700 font-semibold text-lg mb-4">${founder.designation}</p>
+                        <p class="text-gray-600 leading-relaxed mb-6">${founder.bio}</p>
+                        <div class="flex flex-wrap items-center justify-center md:justify-start gap-4">
+                            <button onclick="openProfileModal('${founder.id}')" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-full shadow-md transition flex items-center gap-2">
+                                <i class="fas fa-user"></i> View Profile
+                            </button>
+                            ${founder.linkedin ? `
+                                <a href="${founder.linkedin}" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full bg-white border border-blue-200 text-blue-700 hover:bg-blue-700 hover:text-white flex items-center justify-center shadow-sm transition" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in text-lg"></i>
+                                </a>
+                            ` : ""}
+                            <span class="text-sm text-gray-500 flex items-center gap-1.5">
+                                <i class="fas fa-map-marker-alt text-blue-600"></i> ${founder.location}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // 5. Render Board of Directors
+        function renderDirectors() {
+            const directors = teamData.filter(m => m.category === "Directors");
+            const grid = document.getElementById("directorsGrid");
+            grid.innerHTML = directors.map(d => `
+                <div class="team-card bg-white rounded-2xl p-8 border border-gray-200 shadow-sm text-center flex flex-col justify-between">
+                    <div>
+                        <div class="mb-5">${renderAvatar(d, "w-28 h-28 text-3xl")}</div>
+                        <h3 class="text-2xl font-bold text-gray-900">${d.name}</h3>
+                        <p class="text-blue-600 font-semibold text-sm uppercase tracking-wide mt-1 mb-4">${d.designation}</p>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">${d.bio}</p>
+                    </div>
+                    <button onclick="openProfileModal('${d.id}')" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white font-semibold text-sm transition">
+                        View Profile
+                    </button>
+                </div>
+            `).join("") + `
+                <div class="bg-white/60 rounded-2xl p-8 border-2 border-dashed border-blue-200 flex flex-col items-center justify-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-blue-50 text-blue-500 flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-700 mb-1">Additional Board Seats</h4>
+                    <p class="text-sm text-gray-500">This layout is ready to feature future directors as Future Top India expands.</p>
+                </div>
+            `;
+        }
+
+        // 6. Render Management & Leadership
+        function renderManagement() {
+            const members = teamData.filter(m => m.category === "Management");
+            const container = document.getElementById("managementContainer");
+
+            if (members.length === 0) {
+                container.innerHTML = `
+                    <div class="bg-gray-50 border border-dashed border-gray-300 rounded-2xl p-10 text-center">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-2xl mx-auto mb-4">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Management Profiles Updating Soon</h3>
+                        <p class="text-gray-600 max-w-xl mx-auto text-sm mb-5">
+                            Roles including General Manager, Operations Manager, Project Manager, Department Heads, Team Leaders, HR Manager, and Technical Lead will be listed here once profiles are verified.
+                        </p>
+                        <div class="flex flex-wrap justify-center gap-2 text-xs">
+                            ${["General Manager", "Operations Manager", "Project Manager", "Department Heads", "Team Leaders", "HR Manager", "Technical Lead"]
+                                .map(role => `<span class="px-3 py-1 rounded-full bg-white border border-gray-200 text-gray-600">${role}</span>`).join("")}
+                        </div>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">${members.map(renderStandardCard).join("")}</div>`;
+            }
+        }
+
+        // 7. Render Employees & Departments
+        function renderDepartments() {
+            const container = document.getElementById("departmentsContainer");
+            container.innerHTML = departmentsList.map(dept => {
+                const members = teamData.filter(m => m.department === dept.name && m.category === "Employees");
+                return `
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4 pb-3 border-b border-gray-100">
+                                <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg">
+                                    <i class="fas ${dept.icon}"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-900">${dept.name}</h3>
+                                    <span class="text-xs text-gray-500">${members.length} ${members.length === 1 ? "Member" : "Members"}</span>
+                                </div>
+                            </div>
+                            ${members.length > 0
+                                ? `<div class="space-y-3">${members.map(m => `
+                                    <div class="flex items-center justify-between p-2 rounded-lg hover:bg-gray-50 cursor-pointer" onclick="openProfileModal('${m.id}')">
+                                        <div>
+                                            <p class="font-semibold text-sm text-gray-800">${m.name}</p>
+                                            <p class="text-xs text-gray-500">${m.designation}</p>
+                                        </div>
+                                        <span class="text-sm">${m.flag}</span>
+                                    </div>
+                                `).join("")}</div>`
+                                : `<p class="text-sm text-gray-400 italic py-4 text-center">No public member profiles listed yet.</p>`
+                            }
+                        </div>
+                        <a href="https://futuretopindia.com/careers" class="mt-4 text-xs font-semibold text-blue-600 hover:underline inline-flex items-center gap-1">
+                            Explore roles in ${dept.name} <i class="fas fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // 8. Render Global Support Team
+        function renderGlobalSupport() {
+            const members = teamData.filter(m => m.category === "Support Associates");
+            const grid = document.getElementById("globalSupportGrid");
+            grid.innerHTML = members.map(m => `
+                <div class="team-card bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 text-center flex flex-col justify-between">
+                    <div>
+                        <div class="mb-4">${renderAvatar(m, "w-20 h-20 text-xl")}</div>
+                        <h3 class="text-lg font-bold text-white">${m.name}</h3>
+                        <p class="text-blue-200 text-xs font-semibold uppercase tracking-wide mt-1">${m.designation}</p>
+                        <div class="inline-flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full text-sm mt-3">
+                            <span>${m.flag}</span>
+                            <span class="text-white font-medium">${m.country}</span>
+                        </div>
+                    </div>
+                    <button onclick="openProfileModal('${m.id}')" class="mt-5 w-full py-2 rounded-xl bg-white text-blue-800 hover:bg-blue-50 font-semibold text-xs transition">
+                        View Profile
+                    </button>
+                </div>
+            `).join("");
+        }
+
+        // 9. Render Freelancers & Interns
+        function renderFreelancersAndInterns() {
+            const freelancers = teamData.filter(m => m.category === "Freelancers");
+            const interns = teamData.filter(m => m.category === "Interns");
+
+            document.getElementById("freelancersContainer").innerHTML = freelancers.length
+                ? `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">${freelancers.map(renderStandardCard).join("")}</div>`
+                : `
+                    <div class="bg-blue-50/60 border border-dashed border-blue-200 rounded-2xl p-10 text-center">
+                        <i class="fas fa-user-tie text-3xl text-blue-500 mb-3"></i>
+                        <h3 class="text-lg font-bold text-gray-800 mb-1">No Public Freelancer Profiles Yet</h3>
+                        <p class="text-sm text-gray-600 max-w-md mx-auto">Our verified freelancer network directory is currently being updated. Interested in collaborating? Reach out via our Careers page.</p>
+                    </div>
+                `;
+
+            document.getElementById("internsContainer").innerHTML = interns.length
+                ? `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">${interns.map(renderStandardCard).join("")}</div>`
+                : `
+                    <div class="bg-white border border-dashed border-gray-300 rounded-2xl p-10 text-center">
+                        <i class="fas fa-graduation-cap text-3xl text-blue-500 mb-3"></i>
+                        <h3 class="text-lg font-bold text-gray-800 mb-1">No Active Intern Profiles Listed</h3>
+                        <p class="text-sm text-gray-600 max-w-md mx-auto">Upcoming internship cohorts will appear here. Check our Careers page for future opportunities.</p>
+                    </div>
+                `;
+        }
+
+        // Standard Card Template (for Search Results / Future Members)
+        function renderStandardCard(m) {
+            return `
+                <div class="team-card bg-white rounded-2xl p-6 border border-gray-200 shadow-sm text-center flex flex-col justify-between">
+                    <div>
+                        <div class="mb-4">${renderAvatar(m, "w-20 h-20 text-xl")}</div>
+                        <h3 class="text-lg font-bold text-gray-900">${m.name}</h3>
+                        <p class="text-blue-600 text-xs font-semibold uppercase tracking-wide mt-1">${m.designation}</p>
+                        <p class="text-gray-500 text-xs mt-1">${m.department}</p>
+                        <div class="inline-flex items-center gap-1.5 bg-gray-100 px-3 py-1 rounded-full text-xs text-gray-700 mt-3">
+                            <span>${m.flag}</span>
+                            <span>${m.country}</span>
+                        </div>
+                    </div>
+                    <button onclick="openProfileModal('${m.id}')" class="mt-5 w-full py-2 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white font-semibold text-xs transition">
+                        View Profile
+                    </button>
+                </div>
+            `;
+        }
+
+        // Filtering & Search Logic
+        function setCategory(cat) {
+            activeCategory = cat;
+            renderCategoryFilters();
+            applyFilters();
+        }
+
+        function resetFilters() {
+            activeCategory = "All";
+            activeDepartment = "All";
+            searchQuery = "";
+            document.getElementById("teamSearch").value = "";
+            document.getElementById("departmentFilter").value = "All";
+            renderCategoryFilters();
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const isFiltering = activeCategory !== "All" || activeDepartment !== "All" || searchQuery.trim() !== "";
+            const resultsSection = document.getElementById("searchResultsSection");
+            const resultsGrid = document.getElementById("searchResultsGrid");
+            const resultsCount = document.getElementById("resultsCount");
+
+            if (!isFiltering) {
+                resultsSection.classList.add("hidden");
+                return;
+            }
+
+            const q = searchQuery.toLowerCase().trim();
+            const filtered = teamData.filter(m => {
+                const matchCat = activeCategory === "All" || m.category === activeCategory;
+                const matchDept = activeDepartment === "All" || m.department === activeDepartment;
+                const matchName = !q || m.name.toLowerCase().includes(q) || m.designation.toLowerCase().includes(q) || m.country.toLowerCase().includes(q);
+                return matchCat && matchDept && matchName;
+            });
+
+            resultsSection.classList.remove("hidden");
+            resultsCount.textContent = `(${filtered.length})`;
+
+            if (filtered.length === 0) {
+                resultsGrid.innerHTML = `
+                    <div class="col-span-full bg-gray-50 rounded-2xl border border-dashed border-gray-300 p-10 text-center">
+                        <i class="fas fa-search text-3xl text-gray-400 mb-3"></i>
+                        <h3 class="font-bold text-gray-700">No matching team members found</h3>
+                        <p class="text-sm text-gray-500 mt-1">Try adjusting your search query, category, or department filter.</p>
+                    </div>
+                `;
+            } else {
+                resultsGrid.innerHTML = filtered.map(renderStandardCard).join("");
+            }
+
+            resultsSection.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        // Modal Functions
+        function openProfileModal(memberId) {
+            const m = teamData.find(x => x.id === memberId);
+            if (!m) return;
+
+            const modal = document.getElementById("profileModal");
+            const content = document.getElementById("modalContent");
+
+            content.innerHTML = `
+                <div class="gradient-bg h-24 w-full"></div>
+                <div class="px-6 pb-8 -mt-12 text-center">
+                    ${renderAvatar(m, "w-24 h-24 text-2xl")}
+                    <h3 id="modalName" class="text-2xl font-bold text-gray-900 mt-4">${m.name}</h3>
+                    <p class="text-blue-600 font-semibold text-sm uppercase tracking-wide mt-1">${m.designation}</p>
+                    <div class="flex flex-wrap justify-center gap-2 mt-3 text-xs">
+                        <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-medium">${m.department}</span>
+                        <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">${m.flag} ${m.location || m.country}</span>
+                        ${m.employeeId ? `<span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">ID: ${m.employeeId}</span>` : ""}
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-5 mb-6">${m.bio}</p>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        ${m.profileUrl ? `
+                            <a href="${m.profileUrl}" class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full transition">
+                                Full Bio Page <i class="fas fa-external-link-alt ml-1 text-xs"></i>
+                            </a>
+                        ` : ""}
+                        ${m.linkedin ? `
+                            <a href="${m.linkedin}" target="_blank" rel="noopener noreferrer" class="bg-white border border-blue-200 text-blue-700 hover:bg-blue-50 text-sm font-semibold px-5 py-2.5 rounded-full transition">
+                                <i class="fab fa-linkedin-in mr-1"></i> LinkedIn
+                            </a>
+                        ` : ""}
+                        <button onclick="closeProfileModal()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 text-sm font-semibold px-6 py-2.5 rounded-full transition">
+                            Close
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.classList.add("modal-open");
+        }
+
+        function closeProfileModal() {
+            const modal = document.getElementById("profileModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.classList.remove("modal-open");
+        }
+
+        // Event Listeners
+        document.addEventListener("DOMContentLoaded", () => {
+            renderCategoryFilters();
+            renderFounder();
+            renderDirectors();
+            renderManagement();
+            renderDepartments();
+            renderGlobalSupport();
+            renderFreelancersAndInterns();
+
+            document.getElementById("teamSearch").addEventListener("input", e => {
+                searchQuery = e.target.value;
+                applyFilters();
+            });
+
+            document.getElementById("departmentFilter").addEventListener("change", e => {
+                activeDepartment = e.target.value;
+                applyFilters();
+            });
+
+            // Close modal on backdrop click or Escape key
+            document.getElementById("profileModal").addEventListener("click", e => {
+                if (e.target.id === "profileModal") closeProfileModal();
+            });
+            document.addEventListener("keydown", e => {
+                if (e.key === "Escape") closeProfileModal();
+            });
+
+            // Navbar shadow & Back-to-top visibility on scroll
+            const nav = document.getElementById("main-nav");
+            const backToTop = document.getElementById("backToTop");
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 50) nav.classList.add("scrolled");
+                else nav.classList.remove("scrolled");
+
+                if (window.scrollY > 400) backToTop.classList.add("visible");
+                else backToTop.classList.remove("visible");
+            });
+        });
+    </script>
+</body>
+</html>
