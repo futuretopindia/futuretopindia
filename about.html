@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -12,7 +12,6 @@
     <meta name="author" content="Mr. Rakibur Islam CEO of Future Top India, Future Top India">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://futuretopindia.com/about"/>
-
     <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png">
 
     <meta property="og:type" content="website">
@@ -42,7 +41,7 @@
         "image": "https://futuretopindia.com/image/CEO.jpg",
         "url": "https://futuretopindia.com/about.html",
         "sameAs": [
-          "https://www.linkedin.com/in/rakibur-islam", 
+          "https://www.linkedin.com/in/rakibur-islam",
           "https://futuretopindia.com"
         ],
         "address": {
@@ -55,11 +54,13 @@
       }
     }
     </script>
-    
+
+    <!-- Tailwind CSS & Font Awesome -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8504669589149742" crossorigin="anonymous"></script>
 
+    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CT8VGCPZDH"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -69,251 +70,41 @@
     </script>
 
     <style>
-        .profile-pic {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid #2563eb;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        html, body {
+            overflow-x: hidden;
+            max-width: 100vw;
         }
-        
-        .desktop-nav-link img:hover, 
-#main-nav img:hover {
-    transform: none !important;
-}
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding-bottom: 84px;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        @media (min-width: 1024px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
 
+        /* Brand Gradients & Navigation */
         .gradient-bg {
             background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
         }
-        
-        .floating-button {
-            position: fixed;
-            bottom: 110px;
-            right: 30px;
-            z-index: 50;
-            animation: pulse 2s infinite;
-        }
-        
-        @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.1); }
-            100% { transform: scale(1); }
-        }
-        
-        .contact-input:focus {
-            border-color: #2563eb;
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
-        }
-
-				
-		/* ==== Video Section Animation ==== */
-.video-animate {
-    animation: fadeInUp 1s ease-out forwards;
-    opacity: 0;
-    transform: translateY(30px);
-}
-
-@keyframes fadeInUp {
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.video-glow:hover {
-    box-shadow: 0 0 25px rgba(37, 99, 235, 0.5); /* Blue glow on hover */
-}
-
-
-/* ==== Stylish Story Button ==== */
-.story-btn-container {
-    display: flex;
-    justify-content: center;
-    margin-top: 35px; /* Thoda aur space diya upar se */
-    margin-bottom: 20px;
-}
-
-.story-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 15px; /* Logo aur text ke beech ka gap badhaya */
-    
-    /* BACKGROUND & COLORS (Default State Updated) */
-    background: #ffffff;
-    color: #2563eb; /* Text ab shuru se hi BLUE rahega */
-    border: 2px solid #2563eb; /* Border bhi shuru se BLUE aur mota (2px) */
-    
-    /* SIZE (Bada kar diya) */
-    padding: 8px 30px; /* Padding badha di taaki button bada dikhe */
-    border-radius: 60px; /* Fully Rounded */
-    
-    /* TEXT STYLE */
-    font-weight: 800; /* Font aur mota kiya */
-    font-size: 18px; /* Text size 14px se 18px kar diya */
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    text-decoration: none;
-    
-    /* SHADOW & GLOW (Default Glow) */
-    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3); /* Blue shadow default mein bhi dikhegi */
-    
-    cursor: pointer;
-    position: relative;
-    overflow: hidden;
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-}
-
-/* Hover Animation - Mouse le jane par background Blue ho jayega */
-.story-btn:hover {
-    background: #2563eb; /* Hover pe background Blue */
-    color: #ffffff; /* Text White */
-    transform: translateY(-5px) scale(1.05); /* Thoda aur bada hoga */
-    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.5); /* Glow badh jayega */
-}
-
-/* Logo Animation inside button */
-.story-btn img {
-    height: 32px; /* Logo ka size bhi bada kiya (24px se 32px) */
-    width: auto;
-    transition: transform 0.5s ease;
-}
-
-.story-btn:hover img {
-    transform: rotate(360deg) scale(1.1);
-    filter: brightness(0) invert(1); /* Hover pe logo white ho jayega */
-}
-
-/* Shine Effect Animation */
-.story-btn::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
-    transition: 0.6s;
-}
-
-.story-btn:hover::after {
-    left: 100%;
-}
-
-
-
-
-/* ==== CEO Profile Layer Animation ==== */
-.profile-wrapper {
-    position: relative;
-    width: 180px; /* Photo se thoda bada */
-    height: 180px;
-    margin: 0 auto; /* Center karne ke liye */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-/* Ye wo Blue Layer hai jo ghoomega */
-.profile-wrapper::before {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    border: 4px solid transparent; /* Baaki hissa transparent */
-    border-top-color: #2563eb; /* Sirf upar ka hissa Blue (Layer) */
-    border-right-color: #2563eb; /* Thoda aur Blue */
-    animation: spin-slow 3s linear infinite; /* Animation speed */
-    box-shadow: 0 0 15px rgba(37, 99, 235, 0.5); /* Glow Effect */
-    z-index: 1;
-}
-
-/* Ye ek aur patli layer hai styling ke liye */
-.profile-wrapper::after {
-    content: "";
-    position: absolute;
-    width: 90%;
-    height: 90%;
-    border-radius: 50%;
-    border: 2px dashed #cbd5e1; /* Gray dashed line */
-    animation: spin-reverse 6s linear infinite;
-    z-index: 0;
-}
-
-/* Photo ki styling adjust karein */
-.profile-pic {
-    width: 150px; /* Photo size */
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid white; /* Photo ka border */
-    position: relative;
-    z-index: 2; /* Layer ke upar dikhe */
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
-}
-
-/* Ghumne wala Animation */
-@keyframes spin-slow {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
-}
-
-@keyframes spin-reverse {
-    0% { transform: rotate(360deg); }
-    100% { transform: rotate(0deg); }
-}
-
-
-
-/* ==== CEO Card ==== */
-.ceo-card {
-    position: relative;
-    background: #ffffff;
-    border-radius: 20px; /* Thoda gol kinara */
-    border: 2px solid rgba(37, 99, 235, 0.1); /* Halka border shuru mein */
-    transition: all 0.3s ease;
-    
-    /* Animation add kar rahe hain */
-    animation: card-glow 3s infinite alternate; 
-}
-
-/* Ye Animation box ko Blue Glow karega */
-@keyframes card-glow {
-    0% {
-        border-color: rgba(37, 99, 235, 0.3); /* Light Blue Border */
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Halka Shadow */
-    }
-    100% {
-        border-color: #2563eb; /* Dark Blue Border */
-        box-shadow: 0 0 25px rgba(37, 99, 235, 0.6), /* Blue Glow bahar */
-                    inset 0 0 10px rgba(37, 99, 235, 0.1); /* Blue Glow andar */
-    }
-}
-
-/* Hover karne par aur tez chamkega */
-.ceo-card:hover {
-    transform: translateY(-5px); /* Thoda upar uthega */
-    animation-duration: 1.5s; /* Tez animation */
-}
-
-    </style>
-	
-	<style>
-	
-        /* Navigation Styles */
         #main-nav {
-            background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%); 
-            border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+            background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(10px);
         }
         #main-nav.scrolled {
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+            box-shadow: 0 10px 25px -5px rgba(24, 44, 110, 0.35);
         }
         .desktop-nav-link {
             position: relative;
             text-decoration: none;
-            padding-bottom: 8px;
+            padding-bottom: 6px;
+            font-weight: 500;
+            font-size: 0.95rem;
         }
         .desktop-nav-link::after {
             content: '';
@@ -325,55 +116,223 @@
             background-color: #ffffff;
             transform: scaleX(0);
             transform-origin: bottom right;
-            transition: transform 0.3s ease-out;
+            transition: transform 0.25s ease-out;
         }
         .desktop-nav-link:hover::after {
             transform: scaleX(1);
             transform-origin: bottom left;
         }
         .group .group-hover\:block {
-            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+            transition: opacity 0.2s ease, transform 0.2s ease;
             opacity: 0;
-            transform: scale(0.95);
+            transform: translateY(6px) scale(0.98);
             pointer-events: none;
         }
         .group:hover .group-hover\:block {
             opacity: 1;
-            transform: scale(1);
+            transform: translateY(0) scale(1);
             pointer-events: auto;
         }
-        #menu-overlay {
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
-        }
-        body.menu-active #menu-overlay {
-            opacity: 1;
-            visibility: visible;
-        }
-		body {
-        padding-bottom: 60px;
-    }
 
-    @media (max-width: 768px) {
-        .container {
-            padding-left: 15px;
-            padding-right: 15px;
+        /* Hero Subtle Grid + Dot Pattern */
+        .hero-pattern {
+            background-image:
+                radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 28px 28px, 56px 56px, 56px 56px;
         }
-		
-		
-		
-        
+
+        /* Floating WhatsApp Button */
+        .floating-button {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 50;
+            animation: pulse 2.2s infinite;
+        }
+        @media (max-width: 1023px) {
+            .floating-button {
+                bottom: 84px;
+                right: 16px;
+                padding: 13px;
+            }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.07); }
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-nav-item:hover {
+            transform: translateY(-3px);
+            color: #2563eb;
+        }
+        .mobile-nav-middle-btn {
+            transform: translateY(-1rem);
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .mobile-nav-middle-btn:hover {
+            transform: translateY(-1.2rem) scale(1.08);
+            background-color: #1d4ed8;
+        }
+
+        /* Horizontal Core Values Track on Mobile */
+        .values-track {
+            display: flex;
+            flex-direction: row;
+            gap: 1rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 4px 2px 10px;
+        }
+        .values-track::-webkit-scrollbar {
+            display: none;
+        }
+        .values-card {
+            flex: 0 0 84%;
+            max-width: 340px;
+            scroll-snap-align: center;
+        }
+        @media (min-width: 768px) {
+            .values-track {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 1.75rem;
+                overflow-x: visible;
+                scroll-snap-type: none;
+                padding: 0;
+            }
+            .values-card {
+                flex: initial;
+                max-width: none;
+            }
+        }
+
+        /* Leader Profile Animated Ring */
+        .profile-wrapper {
+            position: relative;
+            width: 148px;
+            height: 148px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @media (min-width: 768px) {
+            .profile-wrapper {
+                width: 172px;
+                height: 172px;
+            }
+        }
+        .profile-wrapper::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            border-top-color: #2563eb;
+            border-right-color: #1e3a8a;
+            animation: spin-slow 4.5s linear infinite;
+            z-index: 1;
+        }
+        .profile-wrapper::after {
+            content: "";
+            position: absolute;
+            width: 90%;
+            height: 90%;
+            border-radius: 50%;
+            border: 2px dashed #cbd5e1;
+            animation: spin-reverse 9s linear infinite;
+            z-index: 0;
+        }
+        .profile-pic {
+            width: 122px;
+            height: 122px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.16);
+        }
+        @media (min-width: 768px) {
+            .profile-pic {
+                width: 142px;
+                height: 142px;
+            }
+        }
+        @keyframes spin-slow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        @keyframes spin-reverse {
+            0% { transform: rotate(360deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        /* Card Lift Transition */
+        .lift-card {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .lift-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -12px rgba(30, 58, 138, 0.16);
+            border-color: #bfdbfe;
+        }
+
+        /* Story Button */
+        .story-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #ffffff;
+            color: #2563eb;
+            border: 2px solid #2563eb;
+            padding: 11px 26px;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.18);
+            transition: all 0.3s ease;
+        }
+        .story-btn:hover {
+            background: #2563eb;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px rgba(37, 99, 235, 0.32);
+        }
+        .story-btn img {
+            height: 24px;
+            width: auto;
+            transition: transform 0.45s ease;
+        }
+        .story-btn:hover img {
+            transform: rotate(360deg);
+            filter: brightness(0) invert(1);
+        }
+
+        .contact-input:focus {
+            border-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25);
+        }
     </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
-<body class="font-sans bg-gray-50">
-    
-    <a href="https://wa.me/919864551558" target="_blank" class="floating-button bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition" rel="noopener noreferrer">
+<body class="font-sans bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919864551558" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="floating-button bg-green-500 text-white p-4 rounded-full shadow-xl hover:bg-green-600 transition flex items-center justify-center">
         <i class="fab fa-whatsapp text-2xl"></i>
     </a>
 
-     <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
+    <!-- Header / Navigation -->
+    <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
         <div class="container mx-auto px-5 py-3">
             <div class="flex items-center justify-between">
                 <a href="https://futuretopindia.com/">
@@ -414,324 +373,432 @@
         </div>
     </nav>
 
+    <main>
+        <!-- Hero Section -->
+        <section class=" relative gradient-bg text-white pt-28 pb-20 sm:pt-36 sm:pb-24 px-4 overflow-hidden">
+            <div class="absolute inset-0 hero-pattern opacity-80"></div>
+            <div class="absolute -top-24 -right-24 w-80 h-80 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+            <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
 
-<center>
-
-  <h1 class="text-4xl pt-28 font-bold mb-2">About - Future Top India</h1>
-  <p class="text-gray-600 text-lg"><i>🚀 Software Development Company</i></p>	
-
-</center>
-
-  <section class="max-w-5xl mx-auto  px-6 py-10 flex flex-col md:flex-row gap-8 items-center">
-    <div class="md:w-1/2">
-        <img src="image/company.png" alt="A graphic representing the Future Top India company" class="w-full rounded-lg shadow-xl">
-    </div>
-    <div class="md:w-1/2">
-      <p class="text-lg leading-relaxed">
-        <strong class="inline bg-yellow-100">Future Top India</strong> is a premier IT and digital solutions company, founded on April 5, 2022, by <strong class="inline bg-yellow-100"> Mr. Rakibur Islam.</strong> Headquartered in <strong class="inline bg-yellow-100"> Guwahati, Assam, india </strong> we are dedicated to helping businesses across India and around the world grow through the power of modern technology and creative innovation. <br><br>
-
-
-We specialize in <strong class="inline bg-yellow-100"> Website Development, Mobile App Development, Software Solutions, Digital Marketing, and E-commerce Services </strong>— offering complete digital transformation support under one roof. <br><br>
-
-
-<strong class="inline bg-yellow-100">At Future Top India, our mission is simple:</strong>
-👉 To empower every business to succeed in the digital world through customized, high-quality, and timely solutions that deliver real results.
-
-
-We believe in three core values —  <strong class="inline bg-yellow-100">Quality, Commitment, and Affordability. </strong>
-
-Every project we take on is driven by our goal to provide exceptional work, meet deadlines, and offer fair pricing.
-From startups to established enterprises, our expert team combines creativity and technical expertise to turn ideas into impactful digital experiences. <br><br>
-
-
-
-<strong class="inline bg-yellow-100">🚀 Future Top India — Empowering your digital success.</strong>
-	  </p>
-    </div>
-  </section>
-
-
-
-
-
-	
-  
-  <section class="max-w-4xl mx-auto px-6 pb-10 video-animate" style="animation-delay: 0.3s;">
-    <div class="relative w-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white video-glow transition-all duration-300 transform hover:scale-[1.02]">
-        
-        <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-            <iframe 
-                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-                src="https://www.youtube.com/embed/EAKd_geXxbY?rel=0&autoplay=0" 
-                title="Future Top India Intro" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                allowfullscreen>
-            </iframe>
-        </div>
-
-    </div>
-    
-    <div class="story-btn-container">
-    <a href="javascript:void(0)" class="story-btn">
-        <img src="image/sublogo.png" alt="FTI Logo">
-        <span>Watch Our Story</span>
-    </a>
-</div>
-  </section>
-  
-  
- <section class="max-w-6xl mx-auto px-4 py-8 mt-8">
-    <div class="flex flex-col md:flex-row justify-center gap-8">
-        
-        <div class="bg-white rounded-lg shadow-md p-8 text-center ceo-card w-full md:w-1/2">
-            <div class="profile-wrapper mb-4">
-    <img src="image/CEO.jpg" alt="Future Top India CEO, Mr. Rakibur Islam" class="profile-pic">
-</div>
-    <h2 class="text-2xl font-bold text-blue-700">Mr. Rakibur Islam</h2>
-    <p class="text-md text-gray-600 mb-4">CEO & Founder, Future Top India</p>
-	
-	
-	<div class="flex items-start text-left gap-3 px-2 border-t pt-4 border-gray-50">
-                <i class="fas fa-share text-red-600 mt-1 flex-shrink-0"></i>
-                <p class="text-[14px] text-gray-600 leading-relaxed">
-                    An innovative tech leader with a vision to revolutionize the digital landscape. Mr. Rakibur Islam founded Future Top India to empower businesses with cutting-edge software and creative solutions.
+            <div class="container mx-auto max-w-5xl text-center relative z-10">
+                <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-blue-100 text-xs sm:text-sm font-semibold mb-5">
+                    <i class="fas fa-rocket text-blue-200"></i> Software Development Company
+                </span>
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight mb-5">
+                    About Future Top India
+                </h1>
+                <p class="text-base sm:text-lg md:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed mb-8">
+                    Empowering businesses across India and around the world with modern software, mobile apps, websites, and digital growth solutions since April 5, 2022.
                 </p>
+                <div class="d-none d-md-block flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
+                    <a href="https://futuretopindia.com/team" class="bg-white text-blue-800 hover:bg-blue-50 font-bold px-8 py-3.5 rounded-full shadow-lg transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                        Meet Our Team <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                    <a href="#contact" class="border border-white/60 bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-blue-800 font-bold px-8 py-3.5 rounded-full transition text-sm sm:text-base">
+                        Contact Us
+                    </a>
+                </div>
             </div>
-            
-        </div>
+        </section>
 
-        <div class="bg-white rounded-lg shadow-md p-8 text-center ceo-card w-full md:w-1/2">
-<div class="profile-wrapper mb-4">
-                <img src="image/director.png" alt="Future Top India Director, Mr. Habibur Rahman" class="profile-pic">
+        <!-- Overlapping Highlights Card -->
+        <section class="relative z-20 -mt-10 sm:-mt-12 px-4">
+            <div class="container mx-auto max-w-4xl">
+                <div class="bg-white rounded-2xl shadow-xl border border-slate-100 grid grid-cols-3 divide-x divide-slate-100 py-5 sm:py-6 px-2 sm:px-6 text-center">
+                    <div class="flex flex-col items-center px-1">
+                        <span class="text-sm sm:text-2xl font-extrabold text-blue-700">Apr 5, 2022</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-500 mt-1 font-semibold">Founded</span>
+                    </div>
+                    <div class="flex flex-col items-center px-1">
+                        <span class="text-sm sm:text-2xl font-extrabold text-blue-700">Guwahati</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-500 mt-1 font-semibold">HQ, Assam</span>
+                    </div>
+                    <div class="flex flex-col items-center px-1">
+                        <span class="text-sm sm:text-2xl font-extrabold text-blue-700">24/7</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-500 mt-1 font-semibold">Support</span>
+                    </div>
+                </div>
             </div>
-            <h2 class="text-2xl font-bold text-blue-700">Mr. Habibur Rahman</h2>
-    <p class="text-md text-gray-600 mb-4">Director, Future Top India</p>
-	
-	
-	
-	<div class="flex items-start text-left gap-3 px-2 border-t pt-4 border-gray-50">
-                <i class="fas fa-share text-red-600 mt-1 flex-shrink-0"></i>
-                <p class="text-[14px] text-gray-600 leading-relaxed">
-                    A strategic expert focused on operational growth and excellence. Mr. Habibur Rahman plays a pivotal role in managing company operations and building strong partnerships to ensure project success.
-                </p>
-            </div>
-			
-        </div>
+        </section>
 
-    </div>
-</section>
- 
-  <section class="max-w-4xl mx-auto px-6 py-10">
-    <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-500">
-        <h3 class="text-2xl font-bold mb-4 text-blue-800">Why Choose Us?</h3>
-        <ul class="space-y-3">
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Highly customizable development</span>
-            </li>
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Free Domain & Hosting for 1 Year</span>
-            </li>
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Support for any problems, even after project completion</span>
-            </li>
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Transparent project planning</span>
-            </li>
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Latest technology implementation</span>
-            </li>
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Dedicated 24/7 support team</span>
-            </li>
-            <li class="flex items-start">
-                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
-                <span>Affordable pricing without compromising quality</span>
-            </li>
-        </ul>
-    </div>
-  </section>
-
-
-
-	
-
-
-<section>
- <div class="container mx-auto max-w-5xl mt-16 pb-10 mb-12 px-4">
-    <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-2xl p-8 shadow-2xl border border-gray-700 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 group">
-        
-        <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-500 rounded-full filter blur-[80px] opacity-20 group-hover:opacity-30 transition duration-700"></div>
-
-        <div class="relative z-10 text-center md:text-left">
-            <h3 class="text-2xl md:text-3xl font-bold text-white mb-2">
-                Don't see your role?
-            </h3>
-            <p class="text-blue-200 text-sm md:text-base">
-                Drop your CV for a <span class="text-white font-semibold underline decoration-blue-500">General Application</span>. We are always hiring talent!
-            </p>
-        </div>
-
-        <div class="relative z-10 flex flex-col sm:flex-row gap-4 w-full md:w-auto">
-            
-            <div class="flex items-center justify-center bg-gray-700 bg-opacity-50 text-gray-300 px-6 py-3 rounded-xl border border-gray-600 backdrop-blur-sm">
-                <i class="fas fa-user-tag mr-2 text-blue-400"></i> Any Role
-            </div>
-
-            <button onclick="window.location.href='https://wa.me/919864551558?text=Hello%20Future%20Top%20India%2C%20I%20want%20to%20apply%20for%20a%20job.';" 
-              class="flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all transform hover:-translate-y-1">
-               Apply Now <i class="fas fa-paper-plane ml-2"></i>
-             </button>
-        </div>
-    </div>
-</div>
-</section>
-
-
-
-    <section id="contact" class="py-16 px-4 gradient-bg text-white">
-        <div class="container mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-2">Contact Us - Future Top India</h2>
-            <div class="w-28 h-1 bg-red-500 mx-auto mb-12"></div>
-            <div class="flex flex-col md:flex-row">
-                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
-                    <h3 class="text-2xl font-semibold mb-6">Let's Build Something Great Together</h3>
-                    <p class="mb-6">Ready to start your project or have questions? Reach out to our team in Guwahati, Assam.</p>
-                    <div class="space-y-4">
-                        <div class="flex items-start">
-                            <i class="fas fa-phone-alt mt-1 mr-4"></i>
-                            <div>
-                                <h4 class="font-bold">Call Us:</h4>
-                                <a href="tel:+919864551558" class="hover:underline">+91 98645 51558</a>
-                            </div>
+        <!-- Company Story & Mission -->
+        <section class="py-14 sm:py-20 px-4">
+            <div class="container mx-auto max-w-6xl">
+                <div class="flex flex-col lg:flex-row gap-10 lg:gap-14 items-center">
+                    <div class="w-full lg:w-1/2">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-white p-2 sm:p-3">
+                            <img src="image/company.png" alt="A graphic representing the Future Top India company" class="w-full h-auto object-cover rounded-2xl">
                         </div>
-                        <div class="flex items-start">
-                            <i class="fas fa-envelope mt-1 mr-4"></i>
-                            <div>
-                                <h4 class="font-bold">Email Us:</h4>
-                                <a href="mailto:futuretopindia@gmail.com" class="hover:underline">futuretopindia@gmail.com</a>
-                            </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 space-y-5">
+                        <span class="inline-block text-blue-600 font-bold uppercase tracking-widest text-xs bg-blue-50 px-3 py-1 rounded-full">Who We Are</span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">Empowering Your Digital Success</h2>
+                        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                            <strong class="text-slate-900">Future Top India</strong> is a premier IT and digital solutions company, founded on April 5, 2022, by <strong class="text-slate-900">Mr. Rakibur Islam</strong>. Headquartered in <strong class="text-slate-900">Guwahati, Assam, India</strong>, we are dedicated to helping businesses across India and around the world grow through modern technology and creative innovation.
+                        </p>
+
+                        <!-- Service Chips -->
+                        <div class="flex flex-wrap gap-2 pt-1">
+                            <span class="text-xs font-semibold bg-white border border-blue-100 text-blue-700 px-3 py-1.5 rounded-full shadow-sm">Website Development</span>
+                            <span class="text-xs font-semibold bg-white border border-blue-100 text-blue-700 px-3 py-1.5 rounded-full shadow-sm">Mobile Apps</span>
+                            <span class="text-xs font-semibold bg-white border border-blue-100 text-blue-700 px-3 py-1.5 rounded-full shadow-sm">Software Solutions</span>
+                            <span class="text-xs font-semibold bg-white border border-blue-100 text-blue-700 px-3 py-1.5 rounded-full shadow-sm">Digital Marketing</span>
+                            <span class="text-xs font-semibold bg-white border border-blue-100 text-blue-700 px-3 py-1.5 rounded-full shadow-sm">E-commerce</span>
                         </div>
-                        <div class="flex items-start">
-                            <i class="fas fa-map-marker-alt mt-1 mr-4"></i>
-                            <div>
-                                <h4 class="font-bold">Visit Us:</h4>
-                                <p>Royal Path, Opp. Balaji Temple,<br>Ahom Gaon, Guwahati,<br>Assam – 781035</p>
-                            </div>
+
+                        <div class="bg-blue-50/80 border-l-4 border-blue-600 p-5 rounded-r-2xl shadow-sm">
+                            <h3 class="font-bold text-blue-900 mb-1.5 flex items-center gap-2 text-sm sm:text-base">
+                                <i class="fas fa-bullseye text-blue-600"></i> Our Mission
+                            </h3>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                To empower every business to succeed in the digital world through customized, high-quality, and timely solutions that deliver real results.
+                            </p>
                         </div>
-                        <div class="pt-4">
-                            <a href="https://wa.me/919864551558" target="_blank" class="inline-flex items-center bg-green-500 hover:bg-green-600 px-6 py-3 rounded-lg font-bold transition">
-                                <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat on WhatsApp
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values (Horizontal Swipe on Mobile, 3-Column Grid on Desktop) -->
+        <section class="py-14 sm:py-20 px-4 bg-white border-y border-slate-100">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-10 sm:mb-14">
+                    <span class="inline-block text-blue-600 font-bold uppercase tracking-widest text-xs bg-blue-50 px-3 py-1 rounded-full">What Drives Us</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Our Three Core Values</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                    <p class="md:hidden text-xs text-slate-500 mt-3 flex items-center justify-center gap-1.5">
+                        <span>Swipe horizontally</span>
+                        <i class="fas fa-arrow-right text-blue-600"></i>
+                    </p>
+                </div>
+
+                <div class="values-track">
+                    <div class="values-card lift-card bg-slate-50/70 p-7 sm:p-8 rounded-3xl border border-slate-200/80 text-center">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mx-auto mb-5 shadow-lg shadow-blue-600/20">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Quality</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            From startups to established enterprises, every project is crafted to deliver exceptional work and impactful digital experiences.
+                        </p>
+                    </div>
+                    <div class="values-card lift-card bg-slate-50/70 p-7 sm:p-8 rounded-3xl border border-slate-200/80 text-center">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mx-auto mb-5 shadow-lg shadow-blue-600/20">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Commitment</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Transparent planning, reliable communication, and meeting deadlines — backed by support even after project completion.
+                        </p>
+                    </div>
+                    <div class="values-card lift-card bg-slate-50/70 p-7 sm:p-8 rounded-3xl border border-slate-200/80 text-center">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mx-auto mb-5 shadow-lg shadow-blue-600/20">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Affordability</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Fair, transparent pricing designed so businesses of all sizes can access modern technology without compromising quality.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Watch Our Story Video Section -->
+        <section id="story-video" class="py-14 sm:py-20 px-4">
+            <div class="container mx-auto max-w-4xl text-center">
+                <span class="inline-block text-blue-600 font-bold uppercase tracking-widest text-xs bg-blue-50 px-3 py-1 rounded-full">Company Introduction</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3 mb-8">Watch Our Story</h2>
+
+                <div class="relative w-full rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-black ring-1 ring-slate-200">
+                    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+                        <iframe
+                            id="story-iframe"
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                            src="https://www.youtube.com/embed/EAKd_geXxbY?rel=0&autoplay=0"
+                            title="Future Top India Intro"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="mt-8">
+                    <button type="button" onclick="playStoryVideo()" class="story-btn">
+                        <img src="image/sublogo.png" alt="FTI Logo">
+                        <span>Watch Our Story</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Section (Founder & Director) -->
+        <section class="py-14 sm:py-20 px-4 bg-white border-y border-slate-100">
+            <div class="container mx-auto max-w-5xl">
+                <div class="text-center mb-10 sm:mb-14">
+                    <span class="inline-block text-blue-600 font-bold uppercase tracking-widest text-xs bg-blue-50 px-3 py-1 rounded-full">Leadership</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Meet Our Leaders</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-8">
+                    <!-- Founder & CEO -->
+                    <div class="lift-card relative overflow-hidden bg-slate-50/60 rounded-3xl shadow-sm border border-slate-200/80 p-7 sm:p-10 text-center flex flex-col justify-between">
+                        <div class="absolute top-0 left-0 right-0 h-1.5 gradient-bg"></div>
+                        <div>
+                            <div class="profile-wrapper mb-6">
+                                <img src="image/CEO.jpg" alt="Future Top India CEO, Mr. Rakibur Islam" class="profile-pic">
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-slate-900">Mr. Rakibur Islam</h3>
+                            <p class="text-blue-600 font-semibold text-xs sm:text-sm uppercase tracking-wide mt-1 mb-5">CEO & Founder, Future Top India</p>
+                            <p class="text-slate-600 text-sm leading-relaxed border-t border-slate-200/70 pt-5">
+                                An innovative tech leader with a vision to revolutionize the digital landscape. Mr. Rakibur Islam founded Future Top India to empower businesses with cutting-edge software and creative solutions.
+                            </p>
+                        </div>
+                        <div class="mt-7">
+                            <a href="https://futuretopindia.com/rakiburislam" class="inline-flex items-center gap-2 bg-white border border-blue-200 hover:bg-blue-600 text-blue-700 hover:text-white hover:border-blue-600 font-semibold text-sm px-6 py-2.5 rounded-full shadow-sm transition">
+                                View Profile <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Director -->
+                    <div class="lift-card relative overflow-hidden bg-slate-50/60 rounded-3xl shadow-sm border border-slate-200/80 p-7 sm:p-10 text-center flex flex-col justify-between">
+                        <div class="absolute top-0 left-0 right-0 h-1.5 gradient-bg"></div>
+                        <div>
+                            <div class="profile-wrapper mb-6">
+                                <img src="image/director.png" alt="Future Top India Director, Mr. Habibur Rahman" class="profile-pic">
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-slate-900">Mr. Habibur Rahman</h3>
+                            <p class="text-blue-600 font-semibold text-xs sm:text-sm uppercase tracking-wide mt-1 mb-5">Director, Future Top India</p>
+                            <p class="text-slate-600 text-sm leading-relaxed border-t border-slate-200/70 pt-5">
+                                A strategic expert focused on operational growth and excellence. Mr. Habibur Rahman plays a pivotal role in managing company operations and building strong partnerships to ensure project success.
+                            </p>
+                        </div>
+                        <div class="mt-7">
+                            <a href="https://futuretopindia.com/habiburrahman" class="inline-flex items-center gap-2 bg-white border border-blue-200 hover:bg-blue-600 text-blue-700 hover:text-white hover:border-blue-600 font-semibold text-sm px-6 py-2.5 rounded-full shadow-sm transition">
+                                View Profile <i class="fas fa-arrow-right text-xs"></i>
                             </a>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="md:w-1/2">
-                     <form id="contact-form" action="https://formspree.io/f/xnnbynog" method="POST" class="bg-white/10 p-8 rounded-lg backdrop-blur-sm border border-white/20">
-                        <div class="mb-4">
-                            <label for="name" class="block mb-2 font-medium">Your Name:</label>
-                            <input type="text" name="name" id="name" required class="contact-input w-full px-4 py-2 rounded bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:bg-opacity-30" placeholder="Enter your name">
+        <!-- Why Choose Us -->
+        <section class="py-14 sm:py-20 px-4">
+            <div class="container mx-auto max-w-5xl">
+                <div class="text-center mb-10 sm:mb-14">
+                    <span class="inline-block text-blue-600 font-bold uppercase tracking-widest text-xs bg-blue-50 px-3 py-1 rounded-full">Our Advantage</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Why Choose Us?</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
                         </div>
-                        <div class="mb-4">
-                            <label for="company_name" class="block mb-2 font-medium">Company Name:</label>
-                            <input type="text" name="company_name" id="company_name" required class="contact-input w-full px-4 py-2 rounded bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:bg-opacity-30" placeholder="Enter your company name">
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Highly customizable development</span>
+                    </div>
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
                         </div>
-                        <div class="mb-4">
-                            <label for="email" class="block mb-2 font-medium">Email Address:</label>
-                            <input type="email" name="email" id="email" required class="contact-input w-full px-4 py-2 rounded bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:bg-opacity-30" placeholder="Enter your email">
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Free Domain & Hosting for 1 Year</span>
+                    </div>
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
                         </div>
-                        <div class="mb-4">
-                            <label for="phone" class="block mb-2 font-medium">Phone Number:</label>
-                            <input type="tel" name="phone" id="phone" required class="contact-input w-full px-4 py-2 rounded bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:bg-opacity-30" placeholder="Enter your phone number">
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Support for any problems, even after project completion</span>
+                    </div>
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
                         </div>
-                        <div class="mb-4">
-                            <label for="message" class="block mb-2 font-medium">Your idea💡 Message:</label>
-                            <textarea name="message" id="message" rows="4" required class="contact-input w-full px-4 py-2 rounded bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:bg-opacity-30" placeholder="Tell us about your project"></textarea>
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Transparent project planning</span>
+                    </div>
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
                         </div>
-                        <input type="hidden" name="_subject" value="New message from Future Top India Website">
-                        <p class="text-sm text-green-300 mt-2">You'll get a confirmation email after submitting.</p>
-                        <button type="submit" class="w-full bg-white text-blue-800 py-3 rounded-lg font-bold hover:bg-opacity-90 transition">Send Message</button>
-                    </form>
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Latest technology implementation</span>
+                    </div>
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
+                        </div>
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Dedicated 24/7 support team</span>
+                    </div>
+                    <div class="lift-card flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm sm:col-span-2">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check-circle text-green-500 text-lg"></i>
+                        </div>
+                        <span class="font-semibold text-sm sm:text-base text-slate-800">Affordable pricing without compromising quality</span>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-   
+        <!-- Careers CTA Banner -->
+        <section class="py-6 sm:py-10 px-4">
+            <div class="container mx-auto max-w-5xl">
+                <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-3xl p-7 sm:p-11 shadow-2xl border border-gray-700/80 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 group">
+                    <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-500 rounded-full filter blur-[80px] opacity-25 group-hover:opacity-35 transition duration-700"></div>
 
-              
-            
+                    <div class="relative z-10 text-center md:text-left">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-blue-300 bg-white/10 px-3 py-1 rounded-full mb-3">We're Hiring</span>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2">Don't see your role?</h3>
+                        <p class="text-blue-200 text-sm sm:text-base">
+                            Drop your CV for a <span class="text-white font-semibold underline decoration-blue-400">General Application</span>. We are always hiring talent!
+                        </p>
+                    </div>
 
-                   <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40" style="box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);">
-             <div class="flex justify-around items-center h-16">
-            
-            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-              <i class="fa-solid fa-house text-xl"></i>
-                <span class="text-xs mt-1">Home</span>
+                    <div class="relative z-10 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                        <div class="flex items-center justify-center bg-white/10 text-gray-100 px-5 py-3 rounded-xl border border-white/15 backdrop-blur-sm text-sm font-medium">
+                            <i class="fas fa-user-tag mr-2 text-blue-300"></i> Any Role
+                        </div>
+                        <button onclick="window.location.href='https://wa.me/919864551558?text=Hello%20Future%20Top%20India%2C%20I%20want%20to%20apply%20for%20a%20job.';"
+                            class="flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-blue-500/40 transition-all transform hover:-translate-y-0.5 text-sm sm:text-base">
+                            Apply Now <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-14 sm:py-20 px-4 gradient-bg text-white mt-8">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl sm:text-4xl font-extrabold mb-3">Contact Us - Future Top India</h2>
+                    <div class="w-20 h-1 bg-red-500 mx-auto rounded-full"></div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-10 items-start">
+                    <div class="md:w-1/2 space-y-6">
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold mb-3">Let's Build Something Great Together</h3>
+                            <p class="text-blue-100 text-sm sm:text-base leading-relaxed">Ready to start your project or have questions? Reach out to our team in Guwahati, Assam.</p>
+                        </div>
+                        <div class="space-y-4 text-sm sm:text-base">
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                                <div class="w-11 h-11 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Call Us</h4>
+                                    <a href="tel:+919864551558" class="hover:underline text-blue-100">+91 98645 51558</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                                <div class="w-11 h-11 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Email Us</h4>
+                                    <a href="mailto:futuretopindia@gmail.com" class="hover:underline text-blue-100 break-all">futuretopindia@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                                <div class="w-11 h-11 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Visit Us</h4>
+                                    <p class="text-blue-100 leading-relaxed">Royal Path, Opp. Balaji Temple,<br>Ahom Gaon, Guwahati,<br>Assam – 781035</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-2">
+                            <a href="https://wa.me/919864551558" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-green-500 hover:bg-green-600 px-6 py-3.5 rounded-xl font-bold shadow-lg transition text-sm sm:text-base">
+                                <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="md:w-1/2 w-full">
+                        <form id="contact-form" action="https://formspree.io/f/xnnbynog" method="POST" class="bg-white/10 p-6 sm:p-8 rounded-3xl backdrop-blur-md border border-white/20 shadow-2xl space-y-4">
+                            <div>
+                                <label for="name" class="block mb-1.5 text-sm font-medium text-blue-50">Your Name</label>
+                                <input type="text" name="name" id="name" required class="contact-input w-full px-4 py-3 rounded-xl bg-white/15 border border-white/25 placeholder-blue-200 focus:outline-none text-sm text-white" placeholder="Enter your name">
+                            </div>
+                            <div>
+                                <label for="company_name" class="block mb-1.5 text-sm font-medium text-blue-50">Company Name</label>
+                                <input type="text" name="company_name" id="company_name" required class="contact-input w-full px-4 py-3 rounded-xl bg-white/15 border border-white/25 placeholder-blue-200 focus:outline-none text-sm text-white" placeholder="Enter your company name">
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="email" class="block mb-1.5 text-sm font-medium text-blue-50">Email Address</label>
+                                    <input type="email" name="email" id="email" required class="contact-input w-full px-4 py-3 rounded-xl bg-white/15 border border-white/25 placeholder-blue-200 focus:outline-none text-sm text-white" placeholder="Enter your email">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block mb-1.5 text-sm font-medium text-blue-50">Phone Number</label>
+                                    <input type="tel" name="phone" id="phone" required class="contact-input w-full px-4 py-3 rounded-xl bg-white/15 border border-white/25 placeholder-blue-200 focus:outline-none text-sm text-white" placeholder="Enter your phone">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="message" class="block mb-1.5 text-sm font-medium text-blue-50">Your idea Message</label>
+                                <textarea name="message" id="message" rows="4" required class="contact-input w-full px-4 py-3 rounded-xl bg-white/15 border border-white/25 placeholder-blue-200 focus:outline-none text-sm text-white" placeholder="Tell us about your project"></textarea>
+                            </div>
+                            <input type="hidden" name="_subject" value="New message from Future Top India Website">
+                            <p class="text-xs text-green-300">You'll get a confirmation email after submitting.</p>
+                            <button type="submit" class="w-full bg-white text-blue-800 py-3.5 rounded-xl font-bold hover:bg-blue-50 transition shadow-lg text-sm sm:text-base">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md z-40 border-t border-slate-100" style="box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);">
+        <div class="flex justify-around items-center h-16">
+            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-house text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Home</span>
             </a>
-            
-            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-                <i class="fa-solid fa-briefcase text-xl"></i>
-                <span class="text-xs mt-1">Service</span>
+            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-briefcase text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Service</span>
             </a>
-            
-<div style="flex: 1;" class="flex justify-center">
-    <a href="https://futuretopindia.com/contact" target="_blank"
-       class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-xl mobile-nav-middle-btn transform -translate-y-6">
-        <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
-    </a>
-</div>
-
-
-            
-            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-                <i class="fa-solid fa-phone-volume text-xl"></i>
-                <span class="text-xs mt-1">Call</span>
+            <div style="flex: 1;" class="flex justify-center">
+                <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn ring-4 ring-white">
+                    <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
+                </a>
+            </div>
+            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-phone-volume text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Call</span>
             </a>
-            
-            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-                <i class="fa-solid fa-ellipsis text-xl"></i>
-                <span class="text-xs mt-1">More</span>
+            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-ellipsis text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">More</span>
             </a>
-            
         </div>
     </div>
 
-
-
-
-
-
-<iframe
-    id="fti-footer-frame"
-    src="/footer.html"
-    title="Future Top India Footer"
-    scrolling="no"
-    class="w-full block border-0 overflow-hidden bg-slate-950"
-    style="height: 460px;">
-</iframe>
-<script>
-    window.addEventListener('message', function (event) {
-        const frame = document.getElementById('fti-footer-frame');
-        if (frame && event.data && event.data.type === 'FTI_FOOTER_HEIGHT' && event.data.height) {
-            frame.style.height = event.data.height + 'px';
-        }
-    });
-</script>
-
-
+    <iframe
+        id="fti-footer-frame"
+        src="/footer.html"
+        title="Future Top India Footer"
+        scrolling="no"
+        class="w-full block border-0 overflow-hidden bg-slate-950"
+        style="height: 460px;">
+    </iframe>
+    <script>
+        window.addEventListener('message', function (event) {
+            const frame = document.getElementById('fti-footer-frame');
+            if (frame && event.data && event.data.type === 'FTI_FOOTER_HEIGHT' && event.data.height) {
+                frame.style.height = event.data.height + 'px';
+            }
+        });
+    </script>
 
     <script>
-
-
-        // --- Navbar Scroll Logic ---
         const nav = document.getElementById('main-nav');
         window.addEventListener('scroll', () => {
             if (window.scrollY > 50) {
@@ -741,54 +808,24 @@ From startups to established enterprises, our expert team combines creativity an
             }
         });
 
-        // --- Mobile Menu Logic ---
-        const menuBtn = document.getElementById('menu-btn');
-        const closeMenuBtn = document.getElementById('close-menu-btn');
-        const menuOverlay = document.getElementById('menu-overlay');
-        function toggleMenu() {
-            document.body.classList.toggle('menu-active');
-        }
-        menuBtn.addEventListener('click', toggleMenu);
-        closeMenuBtn.addEventListener('click', toggleMenu);
-        menuOverlay.addEventListener('click', toggleMenu);
-
-        // --- Smooth Scrolling for Anchor Links ---
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetElement = document.querySelector(this.getAttribute('href'));
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-
-
-     // --- Form submission alert ---
-            const contactForm = document.getElementById('contact-form');
-            if (contactForm) {
-                contactForm.addEventListener('submit', function (e) {
-                    setTimeout(() => {
-                        alert('Thank you for your message! We will contact you shortly.');
-                        this.reset();
-                    }, 500);
-                });
+        function playStoryVideo() {
+            const iframe = document.getElementById('story-iframe');
+            if (iframe) {
+                iframe.src = 'https://www.youtube.com/embed/EAKd_geXxbY?rel=0&autoplay=1';
+                document.getElementById('story-video').scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
-        });
+        }
 
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function () {
+                setTimeout(() => {
+                    alert('Thank you for your message! We will contact you shortly.');
+                    this.reset();
+                }, 500);
+            });
+        }
     </script>
-
-
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
-
-
-	
-
-
-
-
-
-
-
