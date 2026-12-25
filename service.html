@@ -13,7 +13,6 @@
     <meta name="geo.position" content="26.1158;91.7086" />
     <meta name="ICBM" content="26.1158, 91.7086" />
 
-
     <meta name="author" content="Future Top India">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://futuretopindia.com/service" />
@@ -41,7 +40,7 @@
         body {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
             margin: 0;
-            padding-bottom: 70px; /* Space for Mobile Bottom Nav */
+            padding-bottom: 64px; 
             background-color: #f8f9fa;
         }
         @media (min-width: 1024px) { 
@@ -61,20 +60,21 @@
         /* Floating Whatsapp */
         .floating-button {
             position: fixed;
-            bottom: 30px;
-            right: 30px;
+            bottom: 28px;
+            right: 28px;
             z-index: 50;
-            animation: pulse 2s infinite;
+            animation: pulse 2.2s infinite;
         }
         @media (max-width: 1023px) {
             .floating-button {
-                bottom: 85px; 
+                bottom: 74px;
+                right: 16px;
+                padding: 13px;
             }
         }
         @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.1); }
-            100% { transform: scale(1); }
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.07); }
         }
 
         /* ==== Navigation Styles ==== */
@@ -107,8 +107,6 @@
             transform-origin: bottom left;
         }
         
-
-        
         /* ==== Mobile Bottom Bar Animation ==== */
         .mobile-nav-item:hover {
             transform: translateY(-4px); 
@@ -123,8 +121,6 @@
             background-color: #1d4ed8; 
         }
 
-       
-
         /* Hero Animation */
         .fade-in-up {
             animation: fadeInUp 0.8s ease-out forwards;
@@ -138,150 +134,140 @@
             }
         }
 		
-		
-		
-		
-		
-		
 		/* ==== START: Amazing CTA Card Styles  ==== */
-.cta-card {
-    position: relative;
-    background: #ffffff;
-    border-radius: 20px;
-    border: 2px solid rgba(37, 99, 235, 0.1);
-    transition: all 0.3s ease;
-    animation: card-glow 3s infinite alternate; /* Blue Glow Animation */
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 3rem 2rem;
-    overflow: hidden;
-}
+        .cta-card {
+            position: relative;
+            background: #ffffff;
+            border-radius: 20px;
+            border: 2px solid rgba(37, 99, 235, 0.1);
+            transition: all 0.3s ease;
+            animation: card-glow 3s infinite alternate; /* Blue Glow Animation */
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            overflow: hidden;
+        }
 
-/* Hover Effect */
-.cta-card:hover {
-    transform: translateY(-5px);
-    animation-duration: 1.5s; /* Glow gets faster on hover */
-}
+        /* Hover Effect */
+        .cta-card:hover {
+            transform: translateY(-5px);
+            animation-duration: 1.5s; /* Glow gets faster on hover */
+        }
 
-/* Blue Glow Keyframes  */
-@keyframes card-glow {
-    0% {
-        border-color: rgba(37, 99, 235, 0.3);
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-    }
-    100% {
-        border-color: #2563eb;
-        box-shadow: 0 0 25px rgba(37, 99, 235, 0.6),
-                    inset 0 0 10px rgba(37, 99, 235, 0.1);
-    }
-}
+        /* Blue Glow Keyframes  */
+        @keyframes card-glow {
+            0% {
+                border-color: rgba(37, 99, 235, 0.3);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            }
+            100% {
+                border-color: #2563eb;
+                box-shadow: 0 0 25px rgba(37, 99, 235, 0.6),
+                            inset 0 0 10px rgba(37, 99, 235, 0.1);
+            }
+        }
 
-/* Icon Animation Wrapper  */
-.cta-icon-wrapper {
-    position: relative;
-    width: 100px;
-    height: 100px;
-    margin: 0 auto 1.5rem auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #eff6ff; 
-    border-radius: 50%;
-    z-index: 10;
-}
+        /* Icon Animation Wrapper  */
+        .cta-icon-wrapper {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 1.5rem auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #eff6ff; 
+            border-radius: 50%;
+            z-index: 10;
+        }
 
-/* Spinning Blue Border */
-.cta-icon-wrapper::before {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    border: 3px solid transparent;
-    border-top-color: #2563eb;
-    border-right-color: #2563eb;
-    animation: spin-slow 3s linear infinite;
-    box-shadow: 0 0 15px rgba(37, 99, 235, 0.5);
-}
+        /* Spinning Blue Border */
+        .cta-icon-wrapper::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            border-top-color: #2563eb;
+            border-right-color: #2563eb;
+            animation: spin-slow 3s linear infinite;
+            box-shadow: 0 0 15px rgba(37, 99, 235, 0.5);
+        }
 
-/* Reverse Spinning Inner Border */
-.cta-icon-wrapper::after {
-    content: "";
-    position: absolute;
-    width: 85%;
-    height: 85%;
-    border-radius: 50%;
-    border: 2px dashed #cbd5e1;
-    animation: spin-reverse 6s linear infinite;
-}
+        /* Reverse Spinning Inner Border */
+        .cta-icon-wrapper::after {
+            content: "";
+            position: absolute;
+            width: 85%;
+            height: 85%;
+            border-radius: 50%;
+            border: 2px dashed #cbd5e1;
+            animation: spin-reverse 6s linear infinite;
+        }
 
-@keyframes spin-slow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-@keyframes spin-reverse { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
-/* ==== END: Amazing CTA Card Styles ==== */
+        @keyframes spin-slow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        @keyframes spin-reverse { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
+        /* ==== END: Amazing CTA Card Styles ==== */
     </style>
-	
-	
-	
-	
-	<Style>
-	
-/* Floating Hero Container Animation */
-.hero-float-container {
-    animation: float-hero 6s ease-in-out infinite;
-}
-@keyframes float-hero {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-20px); }
-}
 
-/* Background Bubbles Animation */
-.hero-bubble {
-    position: absolute;
-    bottom: -100px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    animation: rise-up 15s infinite ease-in;
-    z-index: 0;
-}
-@keyframes rise-up {
-    0% { transform: translateY(0) scale(1); opacity: 0; }
-    50% { opacity: 0.4; }
-    100% { transform: translateY(-120vh) scale(1.5); opacity: 0; }
-}
+    <style>
+        /* Floating Hero Container Animation */
+        .hero-float-container {
+            animation: float-hero 6s ease-in-out infinite;
+        }
+        @keyframes float-hero {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
 
-/* Glassmorphism Card for Icon */
-.glass-icon-box {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
-}
+        /* Background Bubbles Animation */
+        .hero-bubble {
+            position: absolute;
+            bottom: -100px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: rise-up 15s infinite ease-in;
+            z-index: 0;
+        }
+        @keyframes rise-up {
+            0% { transform: translateY(0) scale(1); opacity: 0; }
+            50% { opacity: 0.4; }
+            100% { transform: translateY(-120vh) scale(1.5); opacity: 0; }
+        }
 
-/* Orbiting Icons Badge */
-.orbit-badge {
-    position: absolute;
-    background: white;
-    padding: 12px;
-    border-radius: 12px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.2rem;
-    animation: pulse-badge 3s infinite;
-}
-@keyframes pulse-badge {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.1); }
-    100% { transform: scale(1); }
-}
-/* ==== END: Amazing Hero Header Animations ==== */
+        /* Glassmorphism Card for Icon */
+        .glass-icon-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
+        }
 
-</Style>
+        /* Orbiting Icons Badge */
+        .orbit-badge {
+            position: absolute;
+            background: white;
+            padding: 12px;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            animation: pulse-badge 3s infinite;
+        }
+        @keyframes pulse-badge {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        /* ==== END: Amazing Hero Header Animations ==== */
+    </style>
 
-<Style>
-/* ==== SERVICE CARD STYLES ==== */
+    <style>
+        /* ==== SERVICE CARD STYLES ==== */
         .service-card-modern {
             position: relative;
             background: #fff;
@@ -360,150 +346,128 @@
             color: white;
             transform: rotate(5deg);
         }
+        /* ==== END: Amazing Service Card Styles ==== */
+    </style>
 
-/* ==== END: Amazing Service Card Styles ==== */
-</Style>
+    <style>
+        .dynamic-login-btn{
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+        .dynamic-login-btn:hover{
+            background: linear-gradient(135deg, #1e40af, #2563eb);
+            transform: translateY(-2px);
+        }
+    </style>
 
-
-		<style>
-.dynamic-login-btn{
-    background: linear-gradient(135deg, #2563eb, #1e40af);
-    color: #ffffff;
-    transition: all 0.3s ease;
-}
-.dynamic-login-btn:hover{
-    background: linear-gradient(135deg, #1e40af, #2563eb);
-    transform: translateY(-2px);
-}
-</style>
-
-
-	
-
-
-
-
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Future Top India",
-  "image": "https://futuretopindia.com/image/logo.png",
-  "@id": "https://futuretopindia.com",
-  "url": "https://futuretopindia.com/service",
-  "telephone": "+919864551558",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Royal Path, Opp. Balaji Temple, Ahom Gaon",
-    "addressLocality": "Guwahati",
-    "addressRegion": "Assam",
-    "postalCode": "781035",
-    "addressCountry": "IN"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 26.1158,
-    "longitude": 91.7086
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday"
-    ],
-    "opens": "09:00",
-    "closes": "20:00"
-  },
-  "sameAs": [
-    "https://www.facebook.com/futuretopindia",
-    "https://twitter.com/futuretopindia",
-    "https://www.instagram.com/future_top_india",
-    "https://www.linkedin.com/company/futuretopindia"
-  ],
-  "priceRange": "$$"
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "itemListElement": [
+    <script type="application/ld+json">
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Web Development",
-      "description": "Custom websites, e-commerce stores, and landing pages."
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Mobile App Development",
-      "description": "Android and iOS applications using Flutter and React Native."
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "SEO Optimization",
-      "description": "Rank higher on Google with our SEO strategies."
-    },
-	{
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Desktop Software",
-      "description": "Robust custom desktop applications for Windows, macOS, and Linux platforms."
-    },
-	{
-      "@type": "ListItem",
-      "position": 3,
-      "name": "SaaS Platforms",
-      "description": "Scalable Software-as-a-Service solutions with subscription management and cloud integration."
-    },
-	{
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Admin Panels",
-      "description": "Powerful custom dashboards to manage your business data, users, and analytics efficiently."
-    },
-	{
-      "@type": "ListItem",
-      "position": 3,
-      "name": "SMM Panels",
-      "description": "Automated Social Media Marketing tools and platforms designed for agencies and resellers."
-    },
-	{
-      "@type": "ListItem",
-      "position": 3,
-      "name": "ERP / CRM",
-      "description": "Streamline operations with custom Enterprise Resource Planning and CRM systems."
-    },
-	{
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Design Services",
-      "description": "Creative UI/UX design, graphics, logo branding, and marketing materials that stand out."
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Future Top India",
+      "image": "https://futuretopindia.com/image/logo.png",
+      "@id": "https://futuretopindia.com",
+      "url": "https://futuretopindia.com/service",
+      "telephone": "+919864551558",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Royal Path, Opp. Balaji Temple, Ahom Gaon",
+        "addressLocality": "Guwahati",
+        "addressRegion": "Assam",
+        "postalCode": "781035",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 26.1158,
+        "longitude": 91.7086
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/futuretopindia",
+        "https://twitter.com/futuretopindia",
+        "https://www.instagram.com/future_top_india",
+        "https://www.linkedin.com/company/futuretopindia"
+      ],
+      "priceRange": "$$"
     }
-  ]
-}
-</script>
+    </script>
 
-
-
-
-
-
-
-
-
-
-
-
-
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Web Development",
+          "description": "Custom websites, e-commerce stores, and landing pages."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mobile App Development",
+          "description": "Android and iOS applications using Flutter and React Native."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SEO Optimization",
+          "description": "Rank higher on Google with our SEO strategies."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Desktop Software",
+          "description": "Robust custom desktop applications for Windows, macOS, and Linux platforms."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SaaS Platforms",
+          "description": "Scalable Software-as-a-Service solutions with subscription management and cloud integration."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Admin Panels",
+          "description": "Powerful custom dashboards to manage your business data, users, and analytics efficiently."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SMM Panels",
+          "description": "Automated Social Media Marketing tools and platforms designed for agencies and resellers."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ERP / CRM",
+          "description": "Streamline operations with custom Enterprise Resource Planning and CRM systems."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Design Services",
+          "description": "Creative UI/UX design, graphics, logo branding, and marketing materials that stand out."
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body class="font-sans bg-gray-50">
@@ -527,40 +491,33 @@
                     <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
                     <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
                     <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
- 
+
                     <div class="relative group">
-                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2">
+                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2 font-medium">
                             About ▾
                         </button>
-                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-40">
+                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-44">
                             <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
-							<a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
+                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
+                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
                             <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
                             <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
-						    <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
                             <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
                             <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
+                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
+                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
                         </div>
                     </div>
                     <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
                         📞 Call Now
                     </a>
                 </div>
-                
             </div>
         </div>
     </nav>
 
-
-
-    
-	
-	
-	
-	
-	
-	
-	<header class="gradient-bg text-white pt-32 pb-24 px-4 relative overflow-hidden">
+    <header class="gradient-bg text-white pt-32 pb-24 px-4 relative overflow-hidden">
         
         <div class="hero-bubble w-20 h-20 left-[10%]" style="animation-duration: 12s; animation-delay: 0s;"></div>
         <div class="hero-bubble w-12 h-12 left-[30%]" style="animation-duration: 18s; animation-delay: 2s;"></div>
@@ -620,17 +577,9 @@
             </div>
         </div>
     </header>
-	
-	
 
-
-	
-	
-	
-	
-	
     <!-- Services Section -->
-     <section id="services" class="py-20 px-4 bg-gray-50">
+    <section id="services" class="py-20 px-4 bg-gray-50">
         <div class="container mx-auto">
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Our Premium Services</h2>
@@ -762,74 +711,108 @@
             </div>
         </div>
     </section>
-   
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   <!-- Our Approach Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="container mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-2">Our Development Process</h2>
-              <div class="w-28 h-1 bg-red-500 mx-auto mb-12"></div>
+    <!-- ==== REDESIGNED SECTION 1: Our Development Process ==== -->
+    <section class="py-20 px-4 bg-white border-t border-gray-100">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-14">
+                <span class="inline-block py-1 px-4 rounded-full bg-blue-50 text-blue-600 border border-blue-100 text-xs font-bold uppercase tracking-wider mb-3">
+                    <i class="fas fa-cogs mr-1"></i> How We Work
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3">Our Development Process</h2>
+                <div class="w-24 h-1 bg-red-500 mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto text-base md:text-lg">
+                    A structured, transparent approach to transform your idea into a scalable digital product.
+                </p>
+            </div>
 
             <div class="relative">
-                <!-- Timeline line -->
-                <div class="hidden md:block absolute left-1/2 h-full w-1 bg-blue-200 transform -translate-x-1/2"></div>
+                <!-- Center Vertical Line (Desktop) -->
+                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-blue-200 via-blue-400 to-blue-200 transform -translate-x-1/2 rounded-full"></div>
 
                 <!-- Step 1 -->
-                <div class="mb-16 relative">
-                    <div class="flex flex-col md:flex-row items-center">
-                        <div class="md:w-1/2 md:pr-16 mb-6 md:mb-0 md:text-right">
-                            <h3 class="text-xl font-bold mb-2">1. Client Discussion & Requirement Gathering</h3>
-                            <p>We thoroughly understand your business needs and project goals through detailed discussions.</p>
+                <div class="mb-12 md:mb-16 relative">
+                    <div class="flex flex-col md:flex-row items-center gap-6 md:gap-0">
+                        <div class="w-full md:w-1/2 md:pr-14 md:text-right">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-bold mb-3 shadow-sm">
+                                Step 01
+                            </span>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Client Discussion & Requirement Gathering</h3>
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                We thoroughly understand your business needs and project goals through detailed discussions.
+                            </p>
+                            <div class="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 bg-blue-50 px-4 py-2 rounded-xl border border-blue-100">
+                                <i class="fas fa-comments"></i> Deep discovery & vision alignment
+                            </div>
                         </div>
-                        <div class="md:w-1/2">
-                            <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-500">
-                                <img src="image/Technology Stack Selection.png" alt="Client requirement discussion" class="w-full rounded mb-4">
-                                <p>We document all requirements to ensure we're aligned with your vision before starting development.</p>
+
+                        <!-- Timeline Center Dot (Desktop) -->
+                        <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-blue-600 text-white font-extrabold items-center justify-center shadow-lg ring-4 ring-white z-10">
+                            01
+                        </div>
+
+                        <div class="w-full md:w-1/2 md:pl-14">
+                            <div class="bg-gray-50 p-4 sm:p-5 rounded-2xl shadow-md border border-gray-200 hover:shadow-xl hover:border-blue-200 transition-all duration-300 group">
+                                <div class="overflow-hidden rounded-xl mb-4 bg-white">
+                                    <img src="image/Technology Stack Selection.png" alt="Client requirement discussion" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                        <i class="fas fa-file-alt text-sm"></i>
+                                    </div>
+                                    <p class="text-gray-600 text-sm leading-relaxed">
+                                        We document all requirements to ensure we're aligned with your vision before starting development.
+                                    </p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Step 2 -->
-                <div class="mb-16 relative">
-                    <div class="flex flex-col md:flex-row items-center">
-                        <div class="md:w-1/2 order-last md:pl-16">
-                            <h3 class="text-xl font-bold mb-2">2. Technology Stack Selection</h3>
-                            <p>We choose the right technologies based on scalability, budget, and timeline requirements.</p>
+                <div class="relative">
+                    <div class="flex flex-col md:flex-row items-center gap-6 md:gap-0">
+                        <div class="w-full md:w-1/2 order-2 md:order-1 md:pr-14">
+                            <div class="bg-gray-50 p-4 sm:p-5 rounded-2xl shadow-md border border-gray-200 hover:shadow-xl hover:border-blue-200 transition-all duration-300 group">
+                                <div class="overflow-hidden rounded-xl mb-4 bg-white">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bb7ff2db-2b49-4443-ba59-bfc94bb05a8c.png" alt="Team evaluating technology options on whiteboard" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                        <i class="fas fa-layer-group text-sm"></i>
+                                    </div>
+                                    <p class="text-gray-600 text-sm leading-relaxed">
+                                        Our experts select optimal frameworks and tools for your specific project needs.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="md:w-1/2 mb-6 md:mb-0">
-                            <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-500">
-                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bb7ff2db-2b49-4443-ba59-bfc94bb05a8c.png" alt="Team evaluating technology options on whiteboard" class="w-full rounded mb-4">
-                                <p>Our experts select optimal frameworks and tools for your specific project needs.</p>
+
+                        <!-- Timeline Center Dot (Desktop) -->
+                        <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-blue-600 text-white font-extrabold items-center justify-center shadow-lg ring-4 ring-white z-10">
+                            02
+                        </div>
+
+                        <div class="w-full md:w-1/2 order-1 md:order-2 md:pl-14">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-bold mb-3 shadow-sm">
+                                Step 02
+                            </span>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Technology Stack Selection</h3>
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                We choose the right technologies based on scalability, budget, and timeline requirements.
+                            </p>
+                            <div class="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 bg-blue-50 px-4 py-2 rounded-xl border border-blue-100">
+                                <i class="fas fa-shield-alt"></i> Built for speed, security & growth
                             </div>
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-
-
-
-
-    <section class="py-16 px-4 bg-gray-50"> <div class="container mx-auto">
-            
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
             <div class="cta-card text-center relative">
                 <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 pointer-events-none"></div>
 
@@ -856,226 +839,273 @@
                     </a>
                 </div>
             </div>
-
         </div>
     </section>
-	
-	
-	
-	
-	<section class="py-20 px-4 bg-white">
-        <div class="container mx-auto max-w-5xl">
+
+    <!-- ==== REDESIGNED SECTION 2 & 3: Trusted Partner + FAQs (6 Questions) ==== -->
+    <section class="py-20 px-4 bg-white border-t border-gray-100">
+        <div class="container mx-auto max-w-6xl">
             
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                    India's Trusted <span class="text-blue-600">Software & App Development</span> Partner
-                </h2>
-                <div class="w-24 h-1 bg-yellow-400 mx-auto mb-8 rounded-full"></div>
-                
-                <div class="text-gray-600 text-lg leading-relaxed space-y-6 text-justify md:text-center">
-                    <p>
-                        Welcome to <strong>Future Top India</strong>, the premier <em>IT Solutions Company based in Guwahati, Assam</em>. We specialize in transforming business ideas into reality through innovative digital solutions. Whether you are looking for a custom <strong>Website Design</strong>, a scalable <strong>Mobile Application (Android & iOS)</strong>, or result-driven <strong>SEO Services</strong>, our expert team delivers excellence tailored to your specific needs.
-                    </p>
-                    <p>
-                        As a top-rated software firm, we help startups and enterprises across India streamline their operations with robust <strong>ERP/CRM systems</strong> and <strong>SaaS Platforms</strong>. Our data-driven approach ensures your brand ranks higher on search engines, engages more customers, and generates maximum ROI through cutting-edge technology.
-                    </p>
+            <!-- India's Trusted Software & App Development Partner -->
+            <div class="bg-gradient-to-br from-blue-50 via-white to-indigo-50 rounded-3xl p-6 sm:p-10 md:p-12 border border-blue-100 shadow-lg mb-20">
+                <div class="text-center mb-8">
+                    <span class="inline-flex items-center gap-2 py-1 px-4 rounded-full bg-blue-600/10 text-blue-700 text-xs font-bold uppercase tracking-wider mb-4">
+                        <i class="fas fa-award text-blue-600"></i> Why Businesses Trust Us
+                    </span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 leading-tight">
+                        India's Trusted <span class="text-blue-600">Software & App Development</span> Partner
+                    </h2>
+                    <div class="w-24 h-1 bg-yellow-400 mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5 text-gray-600 text-base md:text-lg leading-relaxed">
+                        <p>
+                            Welcome to <strong class="text-gray-900">Future Top India</strong>, the premier <em>IT Solutions Company based in Guwahati, Assam</em>. We specialize in transforming business ideas into reality through innovative digital solutions. Whether you are looking for a custom <strong class="text-blue-700">Website Design</strong>, a scalable <strong class="text-blue-700">Mobile Application (Android & iOS)</strong>, or result-driven <strong class="text-blue-700">SEO Services</strong>, our expert team delivers excellence tailored to your specific needs.
+                        </p>
+                        <p>
+                            As a top-rated software firm, we help startups and enterprises across India streamline their operations with robust <strong class="text-blue-700">ERP/CRM systems</strong> and <strong class="text-blue-700">SaaS Platforms</strong>. Our data-driven approach ensures your brand ranks higher on search engines, engages more customers, and generates maximum ROI through cutting-edge technology.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-2xl border border-blue-100 shadow-sm text-center hover:shadow-md transition">
+                            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-900 text-sm">Guwahati, Assam</h4>
+                            <p class="text-xs text-gray-500 mt-1">Serving Multiple Countries</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-blue-100 shadow-sm text-center hover:shadow-md transition">
+                            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-900 text-sm">24/7 Support</h4>
+                            <p class="text-xs text-gray-500 mt-1">Dedicated Assistance</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-blue-100 shadow-sm text-center hover:shadow-md transition">
+                            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-900 text-sm">Custom Tech</h4>
+                            <p class="text-xs text-gray-500 mt-1">Web, App & SaaS</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-blue-100 shadow-sm text-center hover:shadow-md transition">
+                            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-900 text-sm">High ROI</h4>
+                            <p class="text-xs text-gray-500 mt-1">SEO & Growth Focus</p>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <div class="mt-16">
-                <h3 class="text-2xl font-bold text-gray-900 mb-8 border-l-4 border-blue-600 pl-4">
-                    Frequently Asked Questions (FAQs)
-                </h3>
+            <!-- Frequently Asked Questions (FAQs) - 6 Questions -->
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <span class="inline-block py-1 px-4 rounded-full bg-blue-50 text-blue-600 border border-blue-100 text-xs font-bold uppercase tracking-wider mb-3">
+                        <i class="fas fa-circle-question mr-1"></i> Got Questions?
+                    </span>
+                    <h3 class="text-2xl md:text-4xl font-extrabold text-gray-900">
+                        Frequently Asked Questions (FAQs)
+                    </h3>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                </div>
                 
                 <div class="space-y-4">
-                    
-                    <details class="group bg-gray-50 p-5 rounded-xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50 open:border-blue-200">
-                        <summary class="flex justify-between items-center font-bold text-gray-800 list-none select-none">
-                            <span class="text-lg">How much does it cost to build a website or mobile app?</span>
-                            <span class="transition-transform duration-300 group-open:rotate-180">
-                                <i class="fas fa-chevron-down text-blue-500"></i>
+                    <!-- FAQ 1 -->
+                    <details class="group bg-gray-50 rounded-2xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50/70 open:border-blue-300 overflow-hidden">
+                        <summary class="flex justify-between items-center gap-4 p-5 sm:p-6 font-bold text-gray-800 list-none select-none">
+                            <span class="flex items-center gap-3 text-base sm:text-lg">
+                                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">01</span>
+                                How much does it cost to build a website or mobile app?
+                            </span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180 group-open:bg-blue-600 group-open:text-white group-open:border-blue-600">
+                                <i class="fas fa-chevron-down text-xs"></i>
                             </span>
                         </summary>
-                        <p class="text-gray-600 mt-4 text-sm leading-relaxed border-t border-gray-200 pt-3">
-                            The cost depends on the complexity and features of the project. At Future Top India, we offer <strong>affordable web and app development packages</strong> tailored to your budget, starting from basic startup plans to premium enterprise solutions. Contact us for a free quote!
-                        </p>
+                        <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <div class="border-t border-blue-100 pt-4 pl-0 sm:pl-11">
+                                The cost depends on the complexity and features of the project. At Future Top India, we offer <strong>affordable web and app development packages</strong> tailored to your budget, starting from basic startup plans to premium enterprise solutions. Contact us for a free quote!
+                            </div>
+                        </div>
                     </details>
 
-                    <details class="group bg-gray-50 p-5 rounded-xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50 open:border-blue-200">
-                        <summary class="flex justify-between items-center font-bold text-gray-800 list-none select-none">
-                            <span class="text-lg">Do you provide SEO services to rank my website on Google?</span>
-                            <span class="transition-transform duration-300 group-open:rotate-180">
-                                <i class="fas fa-chevron-down text-blue-500"></i>
+                    <!-- FAQ 2 -->
+                    <details class="group bg-gray-50 rounded-2xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50/70 open:border-blue-300 overflow-hidden">
+                        <summary class="flex justify-between items-center gap-4 p-5 sm:p-6 font-bold text-gray-800 list-none select-none">
+                            <span class="flex items-center gap-3 text-base sm:text-lg">
+                                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">02</span>
+                                Do you provide SEO services to rank my website on Google?
+                            </span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180 group-open:bg-blue-600 group-open:text-white group-open:border-blue-600">
+                                <i class="fas fa-chevron-down text-xs"></i>
                             </span>
                         </summary>
-                        <p class="text-gray-600 mt-4 text-sm leading-relaxed border-t border-gray-200 pt-3">
-                            Yes! We are experts in <strong>Search Engine Optimization (SEO)</strong>. We use advanced white-hat strategies to optimize your website, ensuring it ranks on the first page of Google to drive organic traffic and high-quality leads to your business.
-                        </p>
+                        <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <div class="border-t border-blue-100 pt-4 pl-0 sm:pl-11">
+                                Yes! We are experts in <strong>Search Engine Optimization (SEO)</strong>. We use advanced white-hat strategies to optimize your website, ensuring it ranks on the first page of Google to drive organic traffic and high-quality leads to your business.
+                            </div>
+                        </div>
                     </details>
 
-                    <details class="group bg-gray-50 p-5 rounded-xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50 open:border-blue-200">
-                        <summary class="flex justify-between items-center font-bold text-gray-800 list-none select-none">
-                            <span class="text-lg">Why choose Future Top India over other IT companies?</span>
-                            <span class="transition-transform duration-300 group-open:rotate-180">
-                                <i class="fas fa-chevron-down text-blue-500"></i>
+                    <!-- FAQ 3 -->
+                    <details class="group bg-gray-50 rounded-2xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50/70 open:border-blue-300 overflow-hidden">
+                        <summary class="flex justify-between items-center gap-4 p-5 sm:p-6 font-bold text-gray-800 list-none select-none">
+                            <span class="flex items-center gap-3 text-base sm:text-lg">
+                                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">03</span>
+                                Why choose Future Top India over other IT companies?
+                            </span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180 group-open:bg-blue-600 group-open:text-white group-open:border-blue-600">
+                                <i class="fas fa-chevron-down text-xs"></i>
                             </span>
                         </summary>
-                        <p class="text-gray-600 mt-4 text-sm leading-relaxed border-t border-gray-200 pt-3">
-                            We provide <strong>24/7 dedicated support</strong>, free 1-year domain & hosting, and highly customizable code. Our team in <strong>Guwahati, Assam</strong> is committed to delivering projects on time with 100% client satisfaction and transparency.
-                        </p>
+                        <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <div class="border-t border-blue-100 pt-4 pl-0 sm:pl-11">
+                                We provide <strong>24/7 dedicated support</strong>, free 1-year domain & hosting, and highly customizable code. Our team in <strong>Guwahati, Assam</strong> is committed to delivering projects on time with 100% client satisfaction and transparency.
+                            </div>
+                        </div>
                     </details>
 
-                     <details class="group bg-gray-50 p-5 rounded-xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50 open:border-blue-200">
-                        <summary class="flex justify-between items-center font-bold text-gray-800 list-none select-none">
-                            <span class="text-lg">What technologies do you use for development?</span>
-                            <span class="transition-transform duration-300 group-open:rotate-180">
-                                <i class="fas fa-chevron-down text-blue-500"></i>
+                    <!-- FAQ 4 -->
+                    <details class="group bg-gray-50 rounded-2xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50/70 open:border-blue-300 overflow-hidden">
+                        <summary class="flex justify-between items-center gap-4 p-5 sm:p-6 font-bold text-gray-800 list-none select-none">
+                            <span class="flex items-center gap-3 text-base sm:text-lg">
+                                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">04</span>
+                                What technologies do you use for development?
+                            </span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180 group-open:bg-blue-600 group-open:text-white group-open:border-blue-600">
+                                <i class="fas fa-chevron-down text-xs"></i>
                             </span>
                         </summary>
-                        <p class="text-gray-600 mt-4 text-sm leading-relaxed border-t border-gray-200 pt-3">
-                            We use the latest technologies including <strong>React, Node.js, PHP/Laravel, Python</strong> for web, and <strong>Flutter, React Native, Swift, Kotlin</strong> for mobile apps to ensure your product is fast, secure, and scalable.
-                        </p>
+                        <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <div class="border-t border-blue-100 pt-4 pl-0 sm:pl-11">
+                                We use the latest technologies including <strong>React, Node.js, PHP/Laravel, Python</strong> for web, and <strong>Flutter, React Native, Swift, Kotlin</strong> for mobile apps to ensure your product is fast, secure, and scalable.
+                            </div>
+                        </div>
                     </details>
 
+                    <!-- FAQ 5 (New) -->
+                    <details class="group bg-gray-50 rounded-2xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50/70 open:border-blue-300 overflow-hidden">
+                        <summary class="flex justify-between items-center gap-4 p-5 sm:p-6 font-bold text-gray-800 list-none select-none">
+                            <span class="flex items-center gap-3 text-base sm:text-lg">
+                                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">05</span>
+                                How long does it take to complete a website or mobile app?
+                            </span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180 group-open:bg-blue-600 group-open:text-white group-open:border-blue-600">
+                                <i class="fas fa-chevron-down text-xs"></i>
+                            </span>
+                        </summary>
+                        <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <div class="border-t border-blue-100 pt-4 pl-0 sm:pl-11">
+                                Timelines vary based on project scope. A standard business website typically takes <strong>1 to 2 weeks</strong>, while custom web portals, ERP/CRM systems, or full-featured mobile applications generally take <strong>4 to 8 weeks</strong> with regular progress updates at every milestone.
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 6 (New) -->
+                    <details class="group bg-gray-50 rounded-2xl border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-md open:bg-blue-50/70 open:border-blue-300 overflow-hidden">
+                        <summary class="flex justify-between items-center gap-4 p-5 sm:p-6 font-bold text-gray-800 list-none select-none">
+                            <span class="flex items-center gap-3 text-base sm:text-lg">
+                                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">06</span>
+                                Do you offer post-launch support and maintenance?
+                            </span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180 group-open:bg-blue-600 group-open:text-white group-open:border-blue-600">
+                                <i class="fas fa-chevron-down text-xs"></i>
+                            </span>
+                        </summary>
+                        <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <div class="border-t border-blue-100 pt-4 pl-0 sm:pl-11">
+                                Yes, absolutely! Our relationship doesn't end at launch. We provide ongoing <strong>technical support, security updates, bug fixes, and feature upgrades</strong> to ensure your website or app runs smoothly as your business grows.
+                            </div>
+                        </div>
+                    </details>
                 </div>
             </div>
+
         </div>
     </section>
-	
 
-
-	
-	
-	
-	
-	
-	
-	
-<div id="jobPopup" class="fixed inset-0 z-50 flex items-center justify-center hidden bg-black bg-opacity-60 px-4">
-    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden transform transition-all relative">
-        
-        <div class="absolute top-0 left-0 bg-red-500 text-white text-[15px] font-bold px-3 py-1 rounded-br-lg shadow-sm">
-            AD
-        </div>
-
-        <button onclick="closePopup()" class="absolute top-3 right-3 text-gray-900 hover:text-red-500 transition-colors">
-            <i class="fa-solid fa-circle-xmark text-2xl"></i>
-        </button>
-        
-        <div class="p-8 text-center">
-            <div class="bg-blue-50 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 border-4 border-white shadow-md">
-                <i class="fa-solid fa-briefcase text-3xl text-blue-600"></i>
+    <div id="jobPopup" class="fixed inset-0 z-50 flex items-center justify-center hidden bg-black bg-opacity-60 px-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden transform transition-all relative">
+            
+            <div class="absolute top-0 left-0 bg-red-500 text-white text-[15px] font-bold px-3 py-1 rounded-br-lg shadow-sm">
+                AD
             </div>
-            
-            <h2 class="text-2xl font-bold text-gray-800 mb-2">We Are Hiring! 🚀</h2>
-            <p class="text-gray-900 mb-6 leading-relaxed">
-                Hamari team join karein. Nayi job vacancies ab open hain <strong>Future Top India</strong> mein.
-            </p>
-            
-            <a href="https://futuretopindia.com/careers" class="dynamic-login-btn w-full text-center py-3 rounded-xl font-bold block shadow-lg">
-                Check Vacancies
-            </a>
-            
-            <button onclick="closePopup()" class="mt-5 text-sm text-gray-400 hover:text-gray-600 transition">
-                No thanks
+
+            <button onclick="closePopup()" class="absolute top-3 right-3 text-gray-900 hover:text-red-500 transition-colors">
+                <i class="fa-solid fa-circle-xmark text-2xl"></i>
             </button>
+            
+            <div class="p-8 text-center">
+                <div class="bg-blue-50 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 border-4 border-white shadow-md">
+                    <i class="fa-solid fa-briefcase text-3xl text-blue-600"></i>
+                </div>
+                
+                <h2 class="text-2xl font-bold text-gray-800 mb-2">We Are Hiring! 🚀</h2>
+                <p class="text-gray-900 mb-6 leading-relaxed">
+                    Hamari team join karein. Nayi job vacancies ab open hain <strong>Future Top India</strong> mein.
+                </p>
+                
+                <a href="https://futuretopindia.com/careers" class="dynamic-login-btn w-full text-center py-3 rounded-xl font-bold block shadow-lg">
+                    Check Vacancies
+                </a>
+                
+                <button onclick="closePopup()" class="mt-5 text-sm text-gray-400 hover:text-gray-600 transition">
+                    No thanks
+                </button>
+            </div>
         </div>
     </div>
-</div>
-	
-	
-	
-	
-	
-	
-	
-	
-
-
-
-		
 
     <hr style="height: 2px; background-color: #4B5563; border: none; width: 100%;">
 
-    <footer class="bg-gray-900 text-white py-8 px-4">
-        <div class="container mx-auto">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <div class="flex items-center mb-4">
-                        <a href="https://futuretopindia.com/"><img src="image/sublogo.png" alt="Future Top India Favicon logo" class="h-10 mr-3"></a>
-                        <a href="https://futuretopindia.com/"><i class="not-italic"><span class="font-bold text-xl">FTI • Pvt Ltd</span></i></a>
-                    </div>
-                    <i class="not-italic"><p class="text-gray-400">One-stop solution for Websites, mobile apps and digital marketing for your brand.</p></i>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="https://www.facebook.com/share/198qDFavKp/" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f text-xl"></i></a>
-                    <a href="https://x.com/futuretopindia?t=4NUCIRuch4mBFslfDozGeQ&s=09" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter text-xl"></i></a>
-                    <a href="https://www.instagram.com/future_top_india?igsh=eHIwOHJhNW9nZGNh" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
-                    <a href="https://www.linkedin.com/in/futuretopindia?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in text-xl"></i></a>
-                </div>
-            </div>
-            <br>
-            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
-                <span class="font-bold text-xl">Quick Links:</span>
-                <div class="container mx-auto space-y-2 mt-4 mb-3">
-                    <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Home</a>
-                    <a href="https://futuretopindia.com/about" class="text-blue-500 hover:underline hover:text-blue-300 block">About</a>
-                    <a href="https://futuretopindia.com/contact" class="text-blue-500 hover:underline hover:text-blue-300 block">Contact Us</a>
-                    <a href="https://blogs.futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Blogs</a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
-                <span class="font-bold text-xl">Important Links:</span>
-                <div class="container mx-auto space-y-2 mt-4">
-                    <a href="https://futuretopindia.com/FAQ" class="text-blue-500 hover:underline hover:text-blue-300 block">FAQs</a>
-                    <a href="https://futuretopindia.com/helps" class="text-blue-500 hover:underline hover:text-blue-300 block">Helps</a>
-                    <a href="https://futuretopindia.com/technologies" class="text-blue-500 hover:underline hover:text-blue-300 block">Technologies</a>
-                    <a href="https://futuretopindia.com/portfolio" class="text-blue-500 hover:underline hover:text-blue-300 block">Our Portfolio</a>
-                    <a href="https://futuretopindia.com/privacy" class="text-blue-500 hover:underline hover:text-blue-300 block">Privacy Policy</a>
-                    <a href="https://futuretopindia.com/termsandconditions" class="text-blue-500 hover:underline hover:text-blue-300 block">Terms and Conditions</a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-                <p>©2022-27 by <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline">Future Top India</a> | All Rights Reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <iframe
+        id="fti-footer-frame"
+        src="/footer.html"
+        title="Future Top India Footer"
+        scrolling="no"
+        class="w-full block border-0 overflow-hidden bg-slate-950"
+        style="height: 460px;">
+    </iframe>
+    <script>
+        window.addEventListener('message', function (event) {
+            const frame = document.getElementById('fti-footer-frame');
+            if (frame && event.data && event.data.type === 'FTI_FOOTER_HEIGHT' && event.data.height) {
+                frame.style.height = event.data.height + 'px';
+            }
+        });
+    </script>
 
     <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40" style="box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);">
-         <div class="flex justify-around items-center h-16">
-        
-        <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-          <i class="fa-solid fa-house text-xl"></i>
-            <span class="text-xs mt-1">Home</span>
-        </a>
-        
-        <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-blue-600 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-briefcase text-xl"></i>
-            <span class="text-xs mt-1 font-bold">Service</span>
-        </a>
-        
-        <div style="flex: 1;" class="flex justify-center"> 
-            <a href="https://futuretopindia.com/contact" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn">
-                <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
+        <div class="flex justify-around items-center h-16">
+            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-house text-xl"></i>
+                <span class="text-xs mt-1">Home</span>
             </a>
-        </div>
-        
-        <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-phone-volume text-xl"></i>
-            <span class="text-xs mt-1">Call</span>
-        </a>
-        
-        <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-            <i class="fa-solid fa-ellipsis text-xl"></i>
-            <span class="text-xs mt-1">More</span>
-        </a>
-        
+            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-blue-600 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-briefcase text-xl"></i>
+                <span class="text-xs mt-1 font-bold">Service</span>
+            </a>
+            <div style="flex: 1;" class="flex justify-center"> 
+                <a href="https://futuretopindia.com/contact" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn">
+                    <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
+                </a>
+            </div>
+            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-phone-volume text-xl"></i>
+                <span class="text-xs mt-1">Call</span>
+            </a>
+            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-ellipsis text-xl"></i>
+                <span class="text-xs mt-1">More</span>
+            </a>
         </div>
     </div>
 
     <script>
     document.addEventListener('DOMContentLoaded', () => {
-
         // --- Navbar Scroll Logic ---
         const nav = document.getElementById('main-nav');
         window.addEventListener('scroll', () => {
@@ -1115,41 +1145,26 @@
     });
     </script>
 
-	<script>
-	// Function to show the popup after 4 seconds
-window.addEventListener('load', function() {
-    setTimeout(function() {
+    <script>
+    // Function to show the popup after 4 seconds
+    window.addEventListener('load', function() {
+        setTimeout(function() {
+            const popup = document.getElementById('jobPopup');
+            if (popup) {
+                popup.classList.remove('hidden');
+                popup.querySelector('.bg-white').classList.add('animate-bounce-short');
+            }
+        }, 4000);
+    });
+
+    // Function to close the popup
+    function closePopup() {
         const popup = document.getElementById('jobPopup');
         if (popup) {
-            popup.classList.remove('hidden');
-            // Optional: Chota sa entry animation
-            popup.querySelector('.bg-white').classList.add('animate-bounce-short');
+            popup.classList.add('hidden');
         }
-    }, 4000); // 4000ms = 4 seconds
-});
-
-// Function to close the popup
-function closePopup() {
-    const popup = document.getElementById('jobPopup');
-    if (popup) {
-        popup.classList.add('hidden');
     }
-}
-</script>
-
-		
+    </script>
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
