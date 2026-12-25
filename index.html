@@ -135,13 +135,7 @@
             border-color: #0056b3;
             transform: translateY(1px);
         }
-        .floating-button {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            z-index: 50;
-            animation: pulse 2s infinite;
-        }
+        
 
 
 
@@ -204,18 +198,29 @@
 
 		
         
-       
-        @media (max-width: 1023px) { 
+       /* Floating WhatsApp Button */
+        .floating-button {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 50;
+            animation: pulse 2.2s infinite;
+        }
+        @media (max-width: 1023px) {
             .floating-button {
-                bottom: 74px; 
+                bottom: 74px;
+                right: 16px;
+                padding: 13px;
             }
         }
-
         @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.1); }
-            100% { transform: scale(1); }
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.07); }
         }
+
+
+
+		
         .contact-input:focus {
             border-color: #2563eb;
             box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
