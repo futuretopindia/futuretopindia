@@ -244,26 +244,26 @@
 
         <!-- 10. Interactive Search & Filter Toolbar (Frontend Only) -->
         <section class="sticky top-[72px] z-20 bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm">
-            <div class="container mx-auto px-4 py-4">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div class="container mx-auto px-4 py-3 lg:py-4">
+                <div class="flex flex-row items-center justify-between gap-2 lg:gap-4">
                     <!-- Search Input -->
-                    <div class="relative w-full lg:w-80">
-                        <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                    <div class="relative flex-1 lg:flex-none lg:w-80 min-w-0">
+                        <i class="fas fa-search absolute left-3.5 lg:left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xs lg:text-sm"></i>
                         <input
                             type="text"
                             id="teamSearch"
-                            placeholder="Search team members by name..."
-                            class="w-full pl-11 pr-4 py-2.5 rounded-full border border-gray-300 bg-gray-50 focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"
+                            placeholder="Search team members..."
+                            class="w-full pl-9 lg:pl-11 pr-3 lg:pr-4 py-2 lg:py-2.5 rounded-full border border-gray-300 bg-gray-50 focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none text-xs lg:text-sm transition"
                         >
                     </div>
 
                     <!-- Department Dropdown -->
-                    <div class="flex items-center gap-2">
-                        <label for="departmentFilter" class="text-sm font-medium text-gray-600 whitespace-nowrap">
+                    <div class="flex items-center gap-2 shrink-0">
+                        <label for="departmentFilter" class="hidden lg:inline-block text-sm font-medium text-gray-600 whitespace-nowrap">
                             <i class="fas fa-filter text-blue-600 mr-1"></i> Dept:
                         </label>
-                        <select id="departmentFilter" class="px-4 py-2.5 rounded-full border border-gray-300 bg-gray-50 text-sm focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none cursor-pointer">
-                            <option value="All">All Departments</option>
+                        <select id="departmentFilter" class="w-28 sm:w-auto px-3 lg:px-4 py-2 lg:py-2.5 rounded-full border border-gray-300 bg-gray-50 text-xs lg:text-sm focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none cursor-pointer">
+                            <option value="All">All Dept</option>
                             <option value="Software Development">Software Development</option>
                             <option value="Web Development">Web Development</option>
                             <option value="App Development">App Development</option>
@@ -278,7 +278,7 @@
                 </div>
 
                 <!-- Category Filter Pills -->
-                <div class="flex items-center gap-2 mt-4 overflow-x-auto no-scrollbar pb-1" id="categoryFilters">
+                <div class="flex items-center gap-2 mt-3 lg:mt-4 overflow-x-auto no-scrollbar pb-1" id="categoryFilters">
                     <!-- Buttons injected by JS -->
                 </div>
             </div>
