@@ -14,6 +14,7 @@
 
         :root {
             --brand-blue: #2563EB;
+            --brand-indigo: #4338ca;
             --brand-blue-dark: #1d4ed8;
             --brand-blue-light: #eff6ff;
             --brand-red: #ef4444;
@@ -30,7 +31,7 @@
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: #e2e8f0;
+            background: radial-gradient(circle at top, #dbeafe 0%, #e2e8f0 55%, #cbd5e1 100%);
             margin: 0;
             padding: 0;
             display: flex;
@@ -39,38 +40,39 @@
             color: var(--text-primary);
         }
 
-        /* Mobile App Shell Wrapper */
+        /* Mobile App Shell */
         .app-shell {
             width: 100%;
             max-width: 430px;
-            background-color: var(--app-bg);
+            background-color: #f8fafc;
             min-height: 100vh;
             position: relative;
-            padding-bottom: 105px;
-            box-shadow: 0 0 40px rgba(37, 99, 235, 0.12);
+            padding-bottom: 110px;
+            box-shadow: 0 20px 60px rgba(15, 23, 42, 0.16);
             overflow-x: hidden;
         }
 
-        /* Brand #2563EB Top App Header */
+        /* Unique Mesh Gradient Top Header */
         .app-header-bg {
-            background: linear-gradient(135deg, #1d4ed8 0%, #2563EB 55%, #3b82f6 100%);
-            padding: 20px 20px 76px 20px;
-            border-bottom-left-radius: 32px;
-            border-bottom-right-radius: 32px;
+            background:
+                radial-gradient(circle at 12% 20%, rgba(96, 165, 250, 0.45) 0%, transparent 45%),
+                radial-gradient(circle at 90% 10%, rgba(129, 140, 248, 0.55) 0%, transparent 42%),
+                linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #2563EB 100%);
+            padding: 20px 20px 84px 20px;
+            border-bottom-left-radius: 34px;
+            border-bottom-right-radius: 34px;
             position: relative;
             overflow: hidden;
             color: #ffffff;
         }
 
-        .app-header-bg::before {
-            content: '';
+        .header-grid-overlay {
             position: absolute;
-            top: -40px;
-            right: -40px;
-            width: 170px;
-            height: 170px;
-            background: radial-gradient(circle, rgba(255, 255, 255, 0.22) 0%, transparent 70%);
-            border-radius: 50%;
+            inset: 0;
+            background-image:
+                linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 26px 26px;
             pointer-events: none;
         }
 
@@ -83,44 +85,65 @@
         }
 
         .top-bar-title {
-            font-size: 22px;
+            font-size: 23px;
             font-weight: 800;
-            letter-spacing: -0.4px;
+            letter-spacing: -0.5px;
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 9px;
         }
 
         .brand-pill {
-            background: rgba(255, 255, 255, 0.2);
-            border: 1px solid rgba(255, 255, 255, 0.35);
+            background: rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
             color: #ffffff;
-            font-size: 11px;
+            font-size: 10px;
             font-weight: 700;
             padding: 3px 9px;
             border-radius: 999px;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.7px;
             text-transform: uppercase;
         }
 
-        /* Main Content Container Overlapping Header */
+        .header-icon-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 13px;
+            background: rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 14px;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+        .header-icon-btn:active {
+            transform: scale(0.92);
+            background: rgba(255, 255, 255, 0.24);
+        }
+
+        /* Overlapping Main Content */
         .app-content {
             padding: 0 16px;
-            margin-top: -54px;
+            margin-top: -62px;
             position: relative;
             z-index: 5;
         }
 
-        /* Profile Card */
+        /* Glass Profile Card */
         .profile-card {
-            background: var(--card-bg);
-            border-radius: 24px;
-            padding: 18px;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(12px);
+            border-radius: 26px;
+            padding: 16px;
             display: flex;
             align-items: center;
-            box-shadow: 0 12px 30px -8px rgba(37, 99, 235, 0.16);
+            box-shadow: 0 16px 36px -12px rgba(30, 58, 138, 0.22);
             border: 1px solid rgba(255, 255, 255, 0.95);
-            margin-bottom: 18px;
+            margin-bottom: 14px;
             position: relative;
         }
 
@@ -132,58 +155,56 @@
             flex-shrink: 0;
         }
 
+        .avatar-ring {
+            padding: 3px;
+            border-radius: 22px;
+            background: linear-gradient(135deg, #3b82f6, #6366f1, #06b6d4);
+        }
+
         .avatar {
-            width: 62px;
-            height: 62px;
-            background: linear-gradient(135deg, #2563EB, #1d4ed8);
+            width: 58px;
+            height: 58px;
+            background: linear-gradient(135deg, #1e3a8a, #2563EB);
             color: #ffffff;
-            border-radius: 20px;
+            border-radius: 19px;
             display: flex;
             justify-content: center;
             align-items: center;
-            font-size: 24px;
+            font-size: 22px;
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
-            border: 2.5px solid #ffffff;
+            border: 2px solid #ffffff;
         }
 
         .avatar-edit-icon {
             position: absolute;
-            bottom: -4px;
-            right: -4px;
+            bottom: -3px;
+            right: -3px;
             width: 24px;
             height: 24px;
-            background-color: var(--brand-blue);
+            background: #0f172a;
             color: #ffffff;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 10px;
+            font-size: 9px;
             border: 2px solid #ffffff;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
-            transition: transform 0.2s ease;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.22);
         }
 
-        .avatar-label:active .avatar-edit-icon {
-            transform: scale(0.92);
-        }
-
-        .avatar.has-image #avatarIcon {
-            display: none;
-        }
+        .avatar.has-image #avatarIcon { display: none; }
 
         .user-info {
             flex-grow: 1;
             min-width: 0;
-            padding-right: 34px;
+            padding-right: 40px;
         }
 
         .user-info h2 {
-            font-size: 17px;
-            font-weight: 700;
+            font-size: 16.5px;
+            font-weight: 800;
             color: var(--text-primary);
             margin: 0 0 2px 0;
             white-space: nowrap;
@@ -192,10 +213,14 @@
         }
 
         .user-info span {
-            display: block;
-            font-size: 13px;
-            font-weight: 500;
-            color: var(--text-secondary);
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 600;
+            color: #2563EB;
+            background: #eff6ff;
+            padding: 2px 8px;
+            border-radius: 999px;
+            max-width: 100%;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
@@ -204,11 +229,11 @@
         #editProfileBtn {
             position: absolute;
             top: 50%;
-            right: 16px;
+            right: 14px;
             transform: translateY(-50%);
-            background-color: var(--brand-blue-light);
-            border: 1px solid #dbeafe;
-            color: var(--brand-blue);
+            background-color: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            color: #0f172a;
             cursor: pointer;
             font-size: 13px;
             width: 36px;
@@ -219,70 +244,145 @@
             justify-content: center;
             transition: all 0.2s ease;
         }
-
-        #editProfileBtn:hover, #editProfileBtn:active {
+        #editProfileBtn:active, #editProfileBtn:hover {
             background-color: var(--brand-blue);
             color: #ffffff;
+            border-color: var(--brand-blue);
         }
+
+        /* Quick Filter Search Bar */
+        .quick-search-box {
+            position: relative;
+            margin-bottom: 14px;
+        }
+        .quick-search-input {
+            width: 100%;
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 11px 38px 11px 40px;
+            font-size: 13.5px;
+            font-weight: 500;
+            color: #0f172a;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+            transition: all 0.2s ease;
+        }
+        .quick-search-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.14);
+        }
+        .quick-search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
 
         /* Featured FTI AI Card */
         .ai-highlight-card {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            background: linear-gradient(135deg, #2563EB 0%, #1d4ed8 100%);
+            background: linear-gradient(125deg, #0f172a 0%, #1d4ed8 55%, #4f46e5 100%);
             color: #ffffff;
-            padding: 15px 18px;
-            border-radius: 20px;
+            padding: 15px 16px;
+            border-radius: 22px;
             text-decoration: none;
-            margin-bottom: 18px;
-            box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.38);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin-bottom: 16px;
+            box-shadow: 0 12px 28px -8px rgba(37, 99, 235, 0.45);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s ease;
         }
-
-        .ai-highlight-card:active {
-            transform: scale(0.98);
+        .ai-highlight-card::after {
+            content: '';
+            position: absolute;
+            right: -24px;
+            top: -24px;
+            width: 110px;
+            height: 110px;
+            background: radial-gradient(circle, rgba(255,255,255,0.22) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
         }
-
-        .ai-left {
-            display: flex;
-            align-items: center;
-            gap: 13px;
-        }
+        .ai-highlight-card:active { transform: scale(0.98); }
 
         .ai-icon-box {
-            width: 42px;
-            height: 42px;
-            border-radius: 13px;
-            background: rgba(255, 255, 255, 0.18);
-            border: 1px solid rgba(255, 255, 255, 0.3);
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 18px;
-            color: #ffffff;
+            font-size: 19px;
+            color: #93c5fd;
         }
 
-        .ai-text strong {
-            display: block;
-            font-size: 15px;
+        /* Section Label */
+        .section-label {
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #64748b;
+            margin: 14px 4px 8px 4px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* Bento 2x2 Quick Actions Grid */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .bento-tile {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 14px;
+            text-decoration: none;
+            color: #0f172a;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.035);
+            transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+        }
+        .bento-tile:active, .bento-tile:hover {
+            transform: translateY(-2px);
+            border-color: #93c5fd;
+            box-shadow: 0 10px 20px -8px rgba(37, 99, 235, 0.18);
+        }
+        .bento-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+        .bento-title {
+            font-size: 13.5px;
             font-weight: 700;
-            letter-spacing: 0.2px;
+            line-height: 1.2;
+        }
+        .bento-sub {
+            font-size: 11px;
+            color: #64748b;
+            font-weight: 500;
+            margin-top: 2px;
         }
 
-        .ai-text small {
-            font-size: 12px;
-            color: #dbeafe;
-        }
-
-        /* Unified Single Menu Card for All Relevant Links */
+        /* Grouped Menu Cards */
         .menu-card {
             background: var(--card-bg);
             border-radius: 22px;
             padding: 6px;
-            box-shadow: 0 4px 18px rgba(15, 23, 42, 0.045);
-            border: 1px solid rgba(226, 232, 240, 0.85);
-            margin-bottom: 16px;
+            box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+            border: 1px solid #e2e8f0;
+            margin-bottom: 12px;
         }
 
         .menu-group {
@@ -291,16 +391,15 @@
             margin: 0;
         }
 
-        .menu-group li {
-            position: relative;
-        }
+        .menu-group li { position: relative; }
+        .menu-group li.hidden-item { display: none !important; }
 
         .menu-group li:not(:last-child)::after {
             content: '';
             position: absolute;
             bottom: 0;
-            left: 58px;
-            right: 14px;
+            left: 56px;
+            right: 12px;
             height: 1px;
             background-color: #f1f5f9;
         }
@@ -308,37 +407,32 @@
         .menu-group a {
             display: flex;
             align-items: center;
-            padding: 12px 12px;
+            padding: 11px 10px;
             text-decoration: none;
             color: var(--text-primary);
-            border-radius: 16px;
-            transition: background-color 0.18s ease, transform 0.15s ease;
+            border-radius: 15px;
+            transition: background-color 0.16s ease, transform 0.14s ease;
         }
-
-        .menu-group a:hover {
-            background-color: #f8fafc;
-        }
-
+        .menu-group a:hover { background-color: #f8fafc; }
         .menu-group a:active {
-            background-color: var(--brand-blue-light);
+            background-color: #eff6ff;
             transform: scale(0.985);
         }
 
         .icon-badge {
-            width: 36px;
-            height: 36px;
+            width: 35px;
+            height: 35px;
             border-radius: 11px;
-            background-color: var(--brand-blue-light);
+            background-color: #eff6ff;
             color: var(--brand-blue);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 15px;
-            margin-right: 13px;
+            font-size: 14px;
+            margin-right: 12px;
             flex-shrink: 0;
             transition: all 0.2s ease;
         }
-
         .menu-group a:hover .icon-badge {
             background-color: var(--brand-blue);
             color: #ffffff;
@@ -346,101 +440,87 @@
 
         .menu-group a span {
             flex-grow: 1;
-            font-size: 14.5px;
+            font-size: 14px;
             font-weight: 600;
             color: #1e293b;
         }
 
         .menu-group .arrow {
             font-size: 11px;
-            color: #94a3b8;
+            color: #cbd5e1;
             padding-right: 4px;
             transition: transform 0.2s ease, color 0.2s ease;
         }
-
         .menu-group a:hover .arrow {
             color: var(--brand-blue);
             transform: translateX(2px);
         }
 
-        /* Log Out Button Styling */
+        /* Logout */
         .menu-group a.logout .icon-badge {
             background-color: #fef2f2;
             color: var(--brand-red);
         }
-
-        .menu-group a.logout span {
-            color: var(--brand-red);
-        }
-
-        .menu-group a.logout:hover {
-            background-color: #fef2f2;
-        }
-
+        .menu-group a.logout span { color: var(--brand-red); }
+        .menu-group a.logout:hover { background-color: #fef2f2; }
         .menu-group a.logout:hover .icon-badge {
             background-color: var(--brand-red);
             color: #ffffff;
         }
+        .menu-group a.logout .arrow { color: #fca5a5; }
 
-        .menu-group a.logout .arrow {
-            color: #fca5a5;
-        }
-
-        /* Floating App Bottom Navigation Bar */
+        /* Floating Pill Bottom Nav */
         .bottom-nav-wrapper {
             position: fixed;
-            bottom: 0;
+            bottom: 10px;
             left: 50%;
             transform: translateX(-50%);
-            width: 100%;
-            max-width: 430px;
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-top: 1px solid rgba(226, 232, 240, 0.9);
-            box-shadow: 0 -6px 24px rgba(37, 99, 235, 0.08);
+            width: calc(100% - 20px);
+            max-width: 406px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.95);
+            border-radius: 26px;
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
             z-index: 40;
-            padding-bottom: env(safe-area-inset-bottom, 4px);
+            padding: 0 4px;
         }
 
         .mobile-nav-item {
             color: #64748b;
             transition: all 0.2s ease;
         }
-
         .mobile-nav-item:hover, .mobile-nav-item.active {
             color: var(--brand-blue);
         }
-
         .mobile-nav-middle-btn {
-            transform: translateY(-1.1rem);
-            background: linear-gradient(135deg, #2563EB 0%, #1d4ed8 100%);
+            transform: translateY(-0.95rem);
+            background: linear-gradient(135deg, #2563EB 0%, #4f46e5 100%);
             border: 4px solid #ffffff;
-            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.38);
+            box-shadow: 0 10px 22px rgba(37, 99, 235, 0.42);
             transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
         }
-
         .mobile-nav-middle-btn:hover {
-            transform: translateY(-1.25rem) scale(1.06);
+            transform: translateY(-1.1rem) scale(1.06);
         }
 
         /* Entry Stagger Animation */
         .anim-item {
             opacity: 0;
-            transform: translateY(16px);
-            transition: opacity 0.38s ease-out, transform 0.38s ease-out;
+            transform: translateY(14px);
+            transition: opacity 0.35s ease-out, transform 0.35s ease-out;
         }
-
         .anim-item.show {
             opacity: 1;
             transform: translateY(0);
         }
 
-        /* Bottom Sheet / App Modal Styling */
+        /* Bottom Sheet Modal */
         .modal-overlay {
             position: fixed;
             inset: 0;
-            background-color: rgba(15, 23, 42, 0.6);
+            background-color: rgba(15, 23, 42, 0.62);
             backdrop-filter: blur(4px);
             display: flex;
             justify-content: center;
@@ -448,32 +528,26 @@
             z-index: 1000;
             opacity: 0;
             visibility: hidden;
-            transition: opacity 0.28s ease, visibility 0.28s ease;
+            transition: opacity 0.25s ease, visibility 0.25s ease;
         }
-
         @media (min-width: 480px) {
-            .modal-overlay {
-                align-items: center;
-            }
+            .modal-overlay { align-items: center; }
         }
-
         .modal-overlay.show {
             opacity: 1;
             visibility: visible;
         }
-
         .modal-content {
             background-color: var(--card-bg);
-            padding: 24px 20px 28px 20px;
+            padding: 22px 20px 28px 20px;
             border-top-left-radius: 28px;
             border-top-right-radius: 28px;
-            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.18);
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
             width: 100%;
             max-width: 430px;
             transform: translateY(100%);
-            transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
         }
-
         @media (min-width: 480px) {
             .modal-content {
                 border-radius: 24px;
@@ -482,33 +556,28 @@
                 transform: scale(0.92);
             }
         }
-
         .modal-overlay.show .modal-content {
             transform: translateY(0) scale(1);
         }
-
         .sheet-handle {
-            width: 40px;
+            width: 42px;
             height: 4px;
             background-color: #cbd5e1;
             border-radius: 99px;
             margin: 0 auto 16px auto;
         }
-
         .modal-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 18px;
+            margin-bottom: 16px;
         }
-
         .modal-header h3 {
             font-size: 18px;
             font-weight: 800;
             color: var(--brand-blue);
             margin: 0;
         }
-
         #closeModalBtn {
             background: #f1f5f9;
             border: none;
@@ -521,45 +590,39 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            transition: all 0.2s ease;
         }
-
         #closeModalBtn:hover {
             background: #fee2e2;
             color: var(--brand-red);
         }
-
         #profileForm label {
             display: block;
-            font-size: 12.5px;
+            font-size: 12px;
             font-weight: 700;
             color: #334155;
-            margin-bottom: 6px;
+            margin-bottom: 5px;
         }
-
         #profileForm input[type="text"] {
             width: 100%;
             padding: 12px 14px;
             background-color: #f8fafc;
             border: 1.5px solid #e2e8f0;
             border-radius: 12px;
-            font-size: 14.5px;
+            font-size: 14px;
             font-family: inherit;
             color: var(--text-primary);
-            margin-bottom: 14px;
+            margin-bottom: 13px;
             transition: all 0.2s ease;
         }
-
         #profileForm input[type="text"]:focus {
             outline: none;
             background-color: #ffffff;
             border-color: var(--brand-blue);
             box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
         }
-
         #saveProfileBtn {
             width: 100%;
-            background: linear-gradient(135deg, #2563EB 0%, #1d4ed8 100%);
+            background: linear-gradient(135deg, #2563EB 0%, #4f46e5 100%);
             color: #ffffff;
             padding: 13px;
             border: none;
@@ -569,17 +632,7 @@
             cursor: pointer;
             margin-top: 4px;
             box-shadow: 0 6px 18px rgba(37, 99, 235, 0.28);
-            transition: all 0.2s ease;
         }
-
-        #saveProfileBtn:hover {
-            opacity: 0.95;
-        }
-
-        #saveProfileBtn:active {
-            transform: scale(0.98);
-        }
-
         #saveProfileBtn:disabled {
             background: #93c5fd;
             box-shadow: none;
@@ -591,26 +644,34 @@
     <input type="file" id="profileUpload" accept="image/*" style="display: none;">
 
     <div class="app-shell">
-        <!-- Brand #2563EB App Header -->
+        <!-- Mesh Gradient Top Header -->
         <header class="app-header-bg">
+            <div class="header-grid-overlay"></div>
             <div class="top-bar">
                 <div class="top-bar-title">
                     <span>More</span>
-                    <span class="brand-pill">FTI App</span>
+                    <span class="brand-pill">FTI Hub</span>
                 </div>
-                <a href="https://futuretopindia.com/contact" class="w-9 h-9 rounded-full bg-white/15 border border-white/25 flex items-center justify-center text-white text-sm hover:bg-white/25 transition" title="Support">
-                    <i class="fa-solid fa-headset"></i>
-                </a>
+                <div class="flex items-center gap-2">
+                    <a href="tel:9864551558" class="header-icon-btn" title="Call Us">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                    <a href="https://futuretopindia.com/contact" class="header-icon-btn" title="Support">
+                        <i class="fa-solid fa-headset"></i>
+                    </a>
+                </div>
             </div>
         </header>
 
-        <!-- Main App Body -->
+        <!-- Main Content -->
         <main class="app-content">
             <!-- Profile Card -->
             <div class="profile-card anim-item">
-                <label for="profileUpload" class="avatar-label">
-                    <div class="avatar" id="avatarDisplay">
-                        <i class="fa-solid fa-user" id="avatarIcon"></i>
+                <label for="profileUpload" class="avatar-label" title="Change profile photo">
+                    <div class="avatar-ring">
+                        <div class="avatar" id="avatarDisplay">
+                            <i class="fa-solid fa-user" id="avatarIcon"></i>
+                        </div>
                     </div>
                     <div class="avatar-edit-icon">
                         <i class="fa-solid fa-camera"></i>
@@ -625,129 +686,167 @@
                 </button>
             </div>
 
+            <!-- Quick Instant Menu Search -->
+            <div class="quick-search-box anim-item">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                <input type="search" id="menuSearchInput" placeholder="Quick find... e.g., CEO, FAQ, Careers" class="quick-search-input">
+                <button type="button" id="clearMenuSearch" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1">
+                    <i class="fa-solid fa-circle-xmark"></i>
+                </button>
+            </div>
+
             <!-- Featured FTI AI Card -->
-            <a href="https://futuretopindia.com/fti.ai" class="ai-highlight-card anim-item">
-                <div class="ai-left">
+            <a href="https://futuretopindia.com/fti.ai" class="ai-highlight-card anim-item searchable-item" data-keywords="fti ai assistant tools chat">
+                <div class="flex items-center gap-3.5 relative z-10">
                     <div class="ai-icon-box">
                         <i class="fa-solid fa-microchip"></i>
                     </div>
-                    <div class="ai-text">
-                        <strong>FTI ai <span class="text-[10px] bg-white/20 text-white px-2 py-0.5 rounded-full ml-1 font-semibold">NEW</span></strong>
-                        <small>Smart AI Assistant & Tools</small>
+                    <div>
+                        <strong class="block text-[15px] font-bold tracking-tight">
+                            FTI ai <span class="text-[9px] bg-white/20 text-white px-2 py-0.5 rounded-full ml-1 uppercase tracking-wider">New</span>
+                        </strong>
+                        <small class="text-[12px] text-blue-100">Smart AI Assistant &amp; Tools</small>
                     </div>
                 </div>
-                <i class="fa-solid fa-chevron-right text-blue-100 text-xs"></i>
+                <span class="relative z-10 w-8 h-8 rounded-full bg-white/15 flex items-center justify-center text-white text-xs">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
             </a>
 
-            <!-- All Relevant Links Combined in One Single App Card -->
-            <div class="menu-card anim-item">
+            <!-- Quick Explore Bento Grid -->
+            <div class="section-label anim-item" data-section="bento">
+                <span>Quick Explore</span>
+            </div>
+            <div class="bento-grid anim-item" id="bentoGrid">
+                <a href="https://futuretopindia.com/portfolio" class="bento-tile searchable-item" data-keywords="portfolio work projects">
+                    <div class="bento-icon bg-blue-50 text-blue-600"><i class="fa-solid fa-folder-open"></i></div>
+                    <div>
+                        <div class="bento-title">Portfolio</div>
+                        <div class="bento-sub">View our work</div>
+                    </div>
+                </a>
+                <a href="https://futuretopindia.com/service" class="bento-tile searchable-item" data-keywords="services web app seo">
+                    <div class="bento-icon bg-indigo-50 text-indigo-600"><i class="fa-solid fa-layer-group"></i></div>
+                    <div>
+                        <div class="bento-title">Services</div>
+                        <div class="bento-sub">Web, App &amp; AI</div>
+                    </div>
+                </a>
+                <a href="https://futuretopindia.com/technologies" class="bento-tile searchable-item" data-keywords="technology stack tools">
+                    <div class="bento-icon bg-cyan-50 text-cyan-600"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div>
+                        <div class="bento-title">Technology</div>
+                        <div class="bento-sub">Modern stack</div>
+                    </div>
+                </a>
+                <a href="https://blogs.futuretopindia.com" class="bento-tile searchable-item" data-keywords="blogs articles news">
+                    <div class="bento-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-blog"></i></div>
+                    <div>
+                        <div class="bento-title">Blogs</div>
+                        <div class="bento-sub">Latest insights</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Company & Leadership Card -->
+            <div class="section-label anim-item" data-section="company">
+                <span>Company &amp; Leadership</span>
+            </div>
+            <div class="menu-card anim-item" data-group="company">
                 <ul class="menu-group">
-                    <li>
-                        <a href="https://futuretopindia.com/helps">
-                            <div class="icon-badge"><i class="fa-solid fa-circle-question"></i></div>
-                            <span>Helps</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://blogs.futuretopindia.com">
-                            <div class="icon-badge"><i class="fa-solid fa-blog"></i></div>
-                            <span>Blogs</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://futuretopindia.com/portfolio">
-                            <div class="icon-badge"><i class="fa-solid fa-folder-open"></i></div>
-                            <span>Portfolio</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://futuretopindia.com/service">
-                            <div class="icon-badge"><i class="fa-solid fa-layer-group"></i></div>
-                            <span>Services</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://futuretopindia.com/technologies">
-                            <div class="icon-badge"><i class="fa-solid fa-laptop-code"></i></div>
-                            <span>Technology</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
+                    <li class="searchable-item" data-keywords="about us company">
                         <a href="https://futuretopindia.com/about">
                             <div class="icon-badge"><i class="fa-solid fa-circle-info"></i></div>
                             <span>About Us</span>
                             <i class="arrow fa-solid fa-chevron-right"></i>
                         </a>
                     </li>
-                    <li>
+                    <li class="searchable-item" data-keywords="careers jobs internship">
                         <a href="https://futuretopindia.com/careers">
                             <div class="icon-badge"><i class="fa-solid fa-user-tie"></i></div>
                             <span>Careers</span>
                             <i class="arrow fa-solid fa-chevron-right"></i>
                         </a>
                     </li>
-                    <li>
-                        <a href="https://futuretopindia.com/contact">
-                            <div class="icon-badge"><i class="fa-solid fa-envelope"></i></div>
-                            <span>Contact Us</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://futuretopindia.com/FAQ">
-                            <div class="icon-badge"><i class="fa-solid fa-question"></i></div>
-                            <span>FAQs</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
+                    <li class="searchable-item" data-keywords="founder ceo rakibur islam">
                         <a href="https://futuretopindia.com/rakiburislam">
                             <div class="icon-badge"><i class="fa-solid fa-crown"></i></div>
-                            <span>Founder & CEO</span>
+                            <span>Founder &amp; CEO</span>
                             <i class="arrow fa-solid fa-chevron-right"></i>
                         </a>
                     </li>
-                    <li>
+                    <li class="searchable-item" data-keywords="director habibur rahman">
                         <a href="https://futuretopindia.com/habiburrahman">
-                            <div class="icon-badge"><i class="fa-solid fa-crown"></i></div>
+                            <div class="icon-badge"><i class="fa-solid fa-user-shield"></i></div>
                             <span>Director</span>
                             <i class="arrow fa-solid fa-chevron-right"></i>
                         </a>
                     </li>
-                    <li>
+                    <li class="searchable-item" data-keywords="team members staff">
                         <a href="https://futuretopindia.com/team">
-                            <div class="icon-badge"><i class="fa-solid fa-crown"></i></div>
+                            <div class="icon-badge"><i class="fa-solid fa-users"></i></div>
                             <span>Our Team</span>
                             <i class="arrow fa-solid fa-chevron-right"></i>
                         </a>
                     </li>
-                    <li>
-                        <a href="https://futuretopindia.com/privacy">
-                            <div class="icon-badge"><i class="fa-solid fa-shield-halved"></i></div>
-                            <span>Privacy Policy</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://futuretopindia.com/termsandconditions">
-                            <div class="icon-badge"><i class="fa-solid fa-file-contract"></i></div>
-                            <span>Term & Condition</span>
-                            <i class="arrow fa-solid fa-chevron-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#">
+                    <li class="searchable-item" data-keywords="why choose us">
+                        <a href="https://futuretopindia.com/why-choose-us">
                             <div class="icon-badge"><i class="fa-solid fa-lightbulb"></i></div>
                             <span>Why Choose Us</span>
                             <i class="arrow fa-solid fa-chevron-right"></i>
                         </a>
                     </li>
                 </ul>
+            </div>
+
+            <!-- Support & Legal Card -->
+            <div class="section-label anim-item" data-section="support">
+                <span>Support &amp; Legal</span>
+            </div>
+            <div class="menu-card anim-item" data-group="support">
+                <ul class="menu-group">
+                    <li class="searchable-item" data-keywords="helps support center">
+                        <a href="https://futuretopindia.com/helps">
+                            <div class="icon-badge"><i class="fa-solid fa-circle-question"></i></div>
+                            <span>Helps</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li class="searchable-item" data-keywords="faq questions answers">
+                        <a href="https://futuretopindia.com/FAQ">
+                            <div class="icon-badge"><i class="fa-solid fa-question"></i></div>
+                            <span>FAQs</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li class="searchable-item" data-keywords="contact us phone email">
+                        <a href="https://futuretopindia.com/contact">
+                            <div class="icon-badge"><i class="fa-solid fa-envelope"></i></div>
+                            <span>Contact Us</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li class="searchable-item" data-keywords="privacy policy data">
+                        <a href="https://futuretopindia.com/privacy">
+                            <div class="icon-badge"><i class="fa-solid fa-shield-halved"></i></div>
+                            <span>Privacy Policy</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                    <li class="searchable-item" data-keywords="terms condition legal">
+                        <a href="https://futuretopindia.com/termsandconditions">
+                            <div class="icon-badge"><i class="fa-solid fa-file-contract"></i></div>
+                            <span>Term &amp; Condition</span>
+                            <i class="arrow fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- No Match Feedback -->
+            <div id="noMenuMatch" class="hidden text-center py-6 bg-white rounded-2xl border border-slate-200 mb-3">
+                <i class="fa-solid fa-face-meh text-slate-300 text-2xl mb-1.5"></i>
+                <p class="text-xs font-semibold text-slate-500">No menu item matched your search.</p>
             </div>
 
             <!-- Log Out Card -->
@@ -763,44 +862,42 @@
                 </ul>
             </div>
 
-            <p class="text-center text-[11px] text-slate-400 font-medium mt-4 mb-2">
-                Future Top India • Version 2.0
+            <p class="text-center text-[11px] text-slate-400 font-semibold mt-4 mb-2">
+                Future Top India • Version 2.5.4 • &copy; 2027
             </p>
         </main>
 
-        <!-- Bottom App Navigation Bar -->
-        <nav class="bottom-nav-wrapper">
-            <div class="flex justify-around items-center h-16 px-1">
-                <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center mobile-nav-item" style="flex: 1;">
-                    <i class="fa-solid fa-house text-lg"></i>
-                    <span class="text-[11px] font-semibold mt-1">Home</span>
-                </a>
-
-                <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center mobile-nav-item" style="flex: 1;">
-                    <i class="fa-solid fa-briefcase text-lg"></i>
-                    <span class="text-[11px] font-semibold mt-1">Service</span>
-                </a>
-
-                <div style="flex: 1;" class="flex justify-center">
-                    <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 text-white rounded-full mobile-nav-middle-btn">
-                        <i class="fa-solid fa-heart-circle-plus text-xl"></i>
-                    </a>
-                </div>
-
-                <a href="tel:9864551558" class="flex flex-col items-center justify-center mobile-nav-item" style="flex: 1;">
-                    <i class="fa-solid fa-phone-volume text-lg"></i>
-                    <span class="text-[11px] font-semibold mt-1">Call</span>
-                </a>
-
-                <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center mobile-nav-item active" style="flex: 1;">
-                    <i class="fa-solid fa-ellipsis text-lg"></i>
-                    <span class="text-[11px] font-bold mt-1">More</span>
-                </a>
-            </div>
-        </nav>
+       
     </div>
 
-    <!-- Edit Profile Modal (App Bottom-Sheet Style) -->
+     <!-- Mobile Bottom Navigation Bar -->
+    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md z-40 border-t border-slate-100" style="box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);">
+        <div class="flex justify-around items-center h-16">
+            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-house text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Home</span>
+            </a>
+            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-briefcase text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Service</span>
+            </a>
+            <div style="flex: 1;" class="flex justify-center">
+                <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn ">
+                    <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
+                </a>
+            </div>
+            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-phone-volume text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Call</span>
+            </a>
+            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-slate-800 transition-all duration-300 mobile-nav-item" style="flex: 1;">
+                <i class="fa-solid fa-ellipsis text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">More</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Edit Profile Modal (Bottom-Sheet Style) -->
     <div id="editProfileModal" class="modal-overlay">
         <div class="modal-content">
             <div class="sheet-handle"></div>
@@ -828,135 +925,164 @@
         </div>
     </div>
 
-    <!-- Exact Same Logic Script -->
     <script>
         document.addEventListener("DOMContentLoaded", () => {
         
-        // --- Card Animation ---
-        const itemsToAnimate = document.querySelectorAll('.anim-item');
-        itemsToAnimate.forEach((item, index) => {
-            setTimeout(() => {
-                item.classList.add('show');
-            }, index * 70); 
-        });
+            // --- Card Stagger Animation ---
+            const itemsToAnimate = document.querySelectorAll('.anim-item');
+            itemsToAnimate.forEach((item, index) => {
+                setTimeout(() => {
+                    item.classList.add('show');
+                }, index * 55);
+            });
 
-        // --- Profile Picture Elements ---
-        const profileUpload = document.getElementById('profileUpload');
-        const avatarDisplay = document.getElementById('avatarDisplay');
+            // --- Quick Instant Menu Search ---
+            const menuSearchInput = document.getElementById('menuSearchInput');
+            const clearMenuSearch = document.getElementById('clearMenuSearch');
+            const searchableItems = document.querySelectorAll('.searchable-item');
+            const noMenuMatch = document.getElementById('noMenuMatch');
 
-        // --- Profile Text & Modal Elements ---
-        const userNameElement = document.getElementById('userName');
-        const userHandleElement = document.getElementById('userHandle');
-        
-        const editProfileBtn = document.getElementById('editProfileBtn');
-        const editProfileModal = document.getElementById('editProfileModal');
-        const closeModalBtn = document.getElementById('closeModalBtn');
-        
-        const profileForm = document.getElementById('profileForm');
-        const nameInput = document.getElementById('nameInput');
-        const handleInput = document.getElementById('handleInput');
-        const saveProfileBtn = document.getElementById('saveProfileBtn');
-        const phoneInput = document.getElementById('phoneInput');
+            function filterMenu() {
+                const q = menuSearchInput.value.toLowerCase().trim();
+                clearMenuSearch.classList.toggle('hidden', q.length === 0);
+                let visibleCount = 0;
 
-        // --- Load Profile Data ---
-        function loadProfileData() {
-            const savedImage = localStorage.getItem('profileImage');
-            if (savedImage) {
-                avatarDisplay.style.backgroundImage = `url(${savedImage})`;
-                avatarDisplay.classList.add('has-image');
+                searchableItems.forEach(el => {
+                    const text = (el.textContent + ' ' + (el.dataset.keywords || '')).toLowerCase();
+                    const match = !q || text.includes(q);
+                    el.classList.toggle('hidden-item', !match);
+                    if (el.classList.contains('bento-tile') || el.classList.contains('ai-highlight-card')) {
+                        el.style.display = match ? '' : 'none';
+                    }
+                    if (match) visibleCount++;
+                });
+
+                // Hide empty group cards & labels
+                document.querySelectorAll('.menu-card[data-group]').forEach(card => {
+                    const hasVisible = card.querySelectorAll('li:not(.hidden-item)').length > 0;
+                    card.style.display = hasVisible ? '' : 'none';
+                    const lbl = document.querySelector(`.section-label[data-section="${card.dataset.group}"]`);
+                    if (lbl) lbl.style.display = hasVisible ? '' : 'none';
+                });
+
+                const bentoVisible = document.querySelectorAll('#bentoGrid .bento-tile:not(.hidden-item)').length > 0;
+                document.getElementById('bentoGrid').style.display = bentoVisible ? '' : 'none';
+                const bentoLbl = document.querySelector('.section-label[data-section="bento"]');
+                if (bentoLbl) bentoLbl.style.display = bentoVisible ? '' : 'none';
+
+                noMenuMatch.classList.toggle('hidden', visibleCount > 0);
             }
+
+            if (menuSearchInput) {
+                menuSearchInput.addEventListener('input', filterMenu);
+                clearMenuSearch.addEventListener('click', () => {
+                    menuSearchInput.value = '';
+                    filterMenu();
+                    menuSearchInput.focus();
+                });
+            }
+
+            // --- Profile Picture & Modal Elements ---
+            const profileUpload = document.getElementById('profileUpload');
+            const avatarDisplay = document.getElementById('avatarDisplay');
+            const userNameElement = document.getElementById('userName');
+            const userHandleElement = document.getElementById('userHandle');
             
-            const savedName = localStorage.getItem('profileName');
-            if (savedName) {
-                userNameElement.textContent = savedName;
-            }
+            const editProfileBtn = document.getElementById('editProfileBtn');
+            const editProfileModal = document.getElementById('editProfileModal');
+            const closeModalBtn = document.getElementById('closeModalBtn');
+            
+            const profileForm = document.getElementById('profileForm');
+            const nameInput = document.getElementById('nameInput');
+            const handleInput = document.getElementById('handleInput');
+            const saveProfileBtn = document.getElementById('saveProfileBtn');
+            const phoneInput = document.getElementById('phoneInput');
 
-            const savedHandle = localStorage.getItem('profileHandle');
-            if (savedHandle) {
-                userHandleElement.textContent = savedHandle;
-            }
-        }
-        
-        loadProfileData();
-
-        // --- Profile Picture Upload Logic ---
-        profileUpload.addEventListener('change', (event) => {
-            const file = event.target.files[0];
-            if (file) {
-                const reader = new FileReader();
-                reader.onload = (e) => {
-                    const imageUrl = e.target.result;
-                    avatarDisplay.style.backgroundImage = `url(${imageUrl})`;
+            // --- Load Profile Data ---
+            function loadProfileData() {
+                const savedImage = localStorage.getItem('profileImage');
+                if (savedImage) {
+                    avatarDisplay.style.backgroundImage = `url(${savedImage})`;
                     avatarDisplay.classList.add('has-image');
-                    localStorage.setItem('profileImage', imageUrl);
-                };
-                reader.readAsDataURL(file);
-            }
-        });
-
-        // --- Modal Open/Close Logic ---
-        editProfileBtn.addEventListener('click', () => {
-            nameInput.value = userNameElement.textContent;
-            handleInput.value = userHandleElement.textContent;
-            phoneInput.value = localStorage.getItem('profilePhone') || ''; 
-            editProfileModal.classList.add('show');
-        });
-
-        closeModalBtn.addEventListener('click', () => {
-            editProfileModal.classList.remove('show');
-        });
-
-        editProfileModal.addEventListener('click', (event) => {
-            if (event.target === editProfileModal) {
-                editProfileModal.classList.remove('show');
-            }
-        });
-
-        // --- Form Submission Logic ---
-        profileForm.addEventListener('submit', (event) => {
-            event.preventDefault();
-
-            const newName = nameInput.value;
-            const newHandle = handleInput.value;
-            const newPhone = phoneInput.value; 
-
-            saveProfileBtn.disabled = true;
-            saveProfileBtn.textContent = 'Saving...';
-
-            userNameElement.textContent = newName;
-            userHandleElement.textContent = newHandle;
-
-            localStorage.setItem('profileName', newName);
-            localStorage.setItem('profileHandle', newHandle);
-            localStorage.setItem('profilePhone', newPhone); 
-
-            const formData = new FormData(profileForm);
-            
-            fetch(profileForm.action, {
-                method: 'POST',
-                body: formData,
-                headers: {
-                    'Accept': 'application/json'
                 }
-            })
-            .then(response => {
-                if (response.ok) {
-                    console.log('Profile data submitted to email.');
-                } else {
-                    console.error('Formspree submission failed.');
+                const savedName = localStorage.getItem('profileName');
+                if (savedName) userNameElement.textContent = savedName;
+
+                const savedHandle = localStorage.getItem('profileHandle');
+                if (savedHandle) userHandleElement.textContent = savedHandle;
+            }
+            loadProfileData();
+
+            // --- Profile Picture Upload ---
+            profileUpload.addEventListener('change', (event) => {
+                const file = event.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        const imageUrl = e.target.result;
+                        avatarDisplay.style.backgroundImage = `url(${imageUrl})`;
+                        avatarDisplay.classList.add('has-image');
+                        localStorage.setItem('profileImage', imageUrl);
+                    };
+                    reader.readAsDataURL(file);
                 }
-            })
-            .catch(error => {
-                console.error('Error submitting form:', error);
-            })
-            .finally(() => {
-                saveProfileBtn.disabled = false;
-                saveProfileBtn.textContent = 'Save'; 
+            });
+
+            // --- Modal Open/Close ---
+            editProfileBtn.addEventListener('click', () => {
+                nameInput.value = userNameElement.textContent;
+                handleInput.value = userHandleElement.textContent;
+                phoneInput.value = localStorage.getItem('profilePhone') || '';
+                editProfileModal.classList.add('show');
+            });
+
+            closeModalBtn.addEventListener('click', () => {
                 editProfileModal.classList.remove('show');
             });
-        });
 
-    });
+            editProfileModal.addEventListener('click', (event) => {
+                if (event.target === editProfileModal) {
+                    editProfileModal.classList.remove('show');
+                }
+            });
+
+            // --- Form Submission ---
+            profileForm.addEventListener('submit', (event) => {
+                event.preventDefault();
+
+                const newName = nameInput.value;
+                const newHandle = handleInput.value;
+                const newPhone = phoneInput.value;
+
+                saveProfileBtn.disabled = true;
+                saveProfileBtn.textContent = 'Saving...';
+
+                userNameElement.textContent = newName;
+                userHandleElement.textContent = newHandle;
+
+                localStorage.setItem('profileName', newName);
+                localStorage.setItem('profileHandle', newHandle);
+                localStorage.setItem('profilePhone', newPhone);
+
+                const formData = new FormData(profileForm);
+                
+                fetch(profileForm.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                })
+                .then(response => {
+                    if (response.ok) console.log('Profile data submitted to email.');
+                    else console.error('Formspree submission failed.');
+                })
+                .catch(error => console.error('Error submitting form:', error))
+                .finally(() => {
+                    saveProfileBtn.disabled = false;
+                    saveProfileBtn.textContent = 'Save';
+                    editProfileModal.classList.remove('show');
+                });
+            });
+        });
     </script>
 </body>
 </html>
