@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Technologies We Use – Future Top India | Web, App, and Software Stack</title>
+    <title>Technologies We Use – Future Top India | Web, App, AI & Automation Stack</title>
 
-    <meta name="title" content="Technologies We Use – Future Top India | Web, App, and Software Stack">
-    <meta name="description" content="Explore the full tech stack used by Future Top India including frontend, backend, mobile, cloud, and DevOps tools.">
-    <meta name="keywords" content="technologies we use, Future Top India tech stack, frontend backend tools, app development technologies">
+    <meta name="title" content="Technologies We Use – Future Top India | Web, App, AI & Automation Stack">
+    <meta name="description" content="Explore the complete enterprise IT, AI, LLM, automation, web, mobile, cloud, database, and DevOps technology stack used by Future Top India.">
+    <meta name="keywords" content="technologies we use, Future Top India tech stack, AI automation stack, LangGraph, n8n, RAG, vector database, cloud DevOps, full stack development">
     <meta name="author" content="Future Top India">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://futuretopindia.com/technologies" />
@@ -16,14 +16,14 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://futuretopindia.com/technologies">
     <meta property="og:title" content="Technologies We Use – Future Top India">
-    <meta property="og:description" content="We use modern technologies like React, Laravel, Node.js, Flutter & more.">
+    <meta property="og:description" content="Full enterprise IT & AI Automation stack: React, Node.js, Laravel, Flutter, LangGraph, n8n, OpenAI, Gemini, AWS, Docker & more.">
     <meta property="og:image" content="https://futuretopindia.com/image/technologies-cover.jpg">
     <meta property="og:site_name" content="Future Top India">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://futuretopindia.com/technologies">
     <meta name="twitter:title" content="Technologies We Use – Future Top India">
-    <meta name="twitter:description" content="Explore our tech stack: frontend, backend, mobile, cloud & DevOps.">
+    <meta name="twitter:description" content="Explore our full stack: frontend, backend, mobile, AI agents, automation, databases, cloud & DevOps.">
     <meta name="twitter:image" content="https://futuretopindia.com/image/technologies-cover.jpg">
     <meta name="twitter:site" content="@futuretopindia">
 
@@ -33,7 +33,7 @@
       "@type": "WebPage",
       "name": "Technologies We Use",
       "url": "https://futuretopindia.com/technologies.html",
-      "description": "Discover the full list of technologies used by Future Top India.",
+      "description": "Discover the full list of IT, web, mobile, AI, automation, cloud, and DevOps technologies used by Future Top India.",
       "publisher": {
         "@type": "Organization",
         "name": "Future Top India",
@@ -49,7 +49,7 @@
     <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png">
     
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XZ5LCKXW9"></script>
     <script>
@@ -62,29 +62,39 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8504669589149742" crossorigin="anonymous"></script>
 
     <style>
-        /* Custom Animations & Overrides */
+        html, body {
+            overflow-x: hidden;
+            max-width: 100vw;
+        }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin: 0;
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding-bottom: 64px;
+        }
+        @media (min-width: 1024px) {
+            body { padding-bottom: 0; }
+        }
+
+        /* Brand Gradients & Navigation */
         .gradient-bg {
             background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
         }
-        
-        .tech-card {
-            transition: all 0.3s ease;
-        }
-        .tech-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
-            border-color: #3b82f6; /* Blue-500 */
-        }
-
-        /* Navigation Styles */
         #main-nav {
             background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(10px);
+        }
+        #main-nav.scrolled {
+            box-shadow: 0 10px 25px -5px rgba(24, 44, 110, 0.35);
         }
         .desktop-nav-link {
             position: relative;
             text-decoration: none;
-            padding-bottom: 8px;
+            padding-bottom: 6px;
+            font-weight: 500;
+            font-size: 0.95rem;
         }
         .desktop-nav-link::after {
             content: '';
@@ -96,23 +106,157 @@
             background-color: #ffffff;
             transform: scaleX(0);
             transform-origin: bottom right;
-            transition: transform 0.3s ease-out;
+            transition: transform 0.25s ease-out;
         }
         .desktop-nav-link:hover::after {
             transform: scaleX(1);
             transform-origin: bottom left;
         }
+        .group .group-hover\:block {
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            opacity: 0;
+            transform: translateY(6px) scale(0.98);
+            pointer-events: none;
+        }
+        .group:hover .group-hover\:block {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: auto;
+        }
+
+        /* Hero Pattern & Orbiting Animations */
+        .hero-pattern {
+            background-image:
+                radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px),
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 28px 28px, 56px 56px, 56px 56px;
+        }
+        .float-slow {
+            animation: floatY 5s ease-in-out infinite;
+        }
+        @keyframes floatY {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-14px); }
+        }
+        .orbit-ring {
+            position: relative;
+            width: 260px;
+            height: 260px;
+        }
+        @media (min-width: 768px) {
+            .orbit-ring { width: 320px; height: 320px; }
+        }
+        .orbit-track {
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            border: 1px dashed rgba(255, 255, 255, 0.35);
+            animation: spinSlow 24s linear infinite;
+        }
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .orbit-item {
+            position: absolute;
+            width: 48px;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.96);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+            animation: counterSpin 24s linear infinite;
+        }
+        @keyframes counterSpin {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+
+        /* Infinite Marquee */
+        .marquee-wrapper {
+            overflow: hidden;
+            mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+        }
+        .marquee-track {
+            display: flex;
+            gap: 1rem;
+            width: max-content;
+            animation: marqueeScroll 32s linear infinite;
+        }
+        .marquee-wrapper:hover .marquee-track {
+            animation-play-state: paused;
+        }
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Tech Cards with Hover Shimmer */
+        .tech-card {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .tech-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.08), transparent);
+            transition: left 0.55s ease;
+        }
+        .tech-card:hover::before {
+            left: 140%;
+        }
+        .tech-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 18px 30px -10px rgba(30, 58, 138, 0.16);
+            border-color: #60a5fa;
+        }
+        .tech-card img, .tech-icon-box {
+            transition: transform 0.35s ease;
+        }
+        .tech-card:hover img, .tech-card:hover .tech-icon-box {
+            transform: scale(1.12) rotate(3deg);
+        }
+
+        /* Reveal on Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Filter Pill Bar */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .filter-pill.active {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+        }
 
         /* CTA Card Glow Animation */
         .cta-card {
+            position: relative;
             background: #ffffff;
-            border-radius: 20px;
-            border: 2px solid rgba(37, 99, 235, 0.1);
-            transition: all 0.3s ease;
+            border-radius: 24px;
+            border: 2px solid rgba(37, 99, 235, 0.15);
+            transition: transform 0.35s ease;
             animation: card-glow 3s infinite alternate;
-            max-width: 900px;
+            max-width: 920px;
             margin: 0 auto;
-            padding: 3rem 2rem;
+            padding: 3rem 1.75rem;
             overflow: hidden;
         }
         .cta-card:hover {
@@ -121,20 +265,73 @@
         }
         @keyframes card-glow {
             0% {
-                border-color: rgba(37, 99, 235, 0.3);
-                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                border-color: rgba(37, 99, 235, 0.25);
+                box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
             }
             100% {
                 border-color: #2563eb;
-                box-shadow: 0 0 25px rgba(37, 99, 235, 0.6), inset 0 0 10px rgba(37, 99, 235, 0.1);
+                box-shadow: 0 0 28px rgba(37, 99, 235, 0.45), inset 0 0 12px rgba(37, 99, 235, 0.08);
             }
         }
+        .cta-icon-wrapper {
+            position: relative;
+            width: 88px;
+            height: 88px;
+            margin: 0 auto 1.5rem auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #eff6ff;
+            border-radius: 50%;
+        }
+        .cta-icon-wrapper::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            border-top-color: #2563eb;
+            border-right-color: #2563eb;
+            animation: spinSlow 3s linear infinite;
+        }
+        .cta-icon-wrapper::after {
+            content: "";
+            position: absolute;
+            inset: 8px;
+            border-radius: 50%;
+            border: 2px dashed #cbd5e1;
+            animation: counterSpin 6s linear infinite;
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-button {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 50;
+            animation: pulse 2.2s infinite;
+        }
+        @media (max-width: 1023px) {
+            .floating-button {
+                bottom: 74px;
+                right: 16px;
+                padding: 13px;
+            }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.07); }
+        }
+
     </style>
 </head>
 
-<body class="font-sans bg-gray-50 pb-20 lg:pb-0">
+<body class="font-sans bg-slate-50 text-slate-800 antialiased">
 
-    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919864551558" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="floating-button bg-green-500 text-white p-4 rounded-full shadow-xl hover:bg-green-600 transition flex items-center justify-center">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
 
    <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
         <div class="container mx-auto px-5 py-3">
@@ -151,151 +348,544 @@
                     <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
                     <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
                     <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
- 
+
                     <div class="relative group">
-                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2">
+                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2 font-medium">
                             About ▾
                         </button>
-                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-40">
+                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-44">
                             <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
-							<a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
+                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 bg-blue-50 text-blue-700 font-semibold hover:bg-teal-100">Our Team</a>
+                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
                             <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
                             <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
-						    <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
                             <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
                             <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
+                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
+                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
                         </div>
                     </div>
                     <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
                         📞 Call Now
                     </a>
                 </div>
-                
             </div>
         </div>
     </nav>
 
-    <div class="h-16"></div>
+    <!-- Animated Hero Section -->
+    <section class="relative gradient-bg text-white pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 overflow-hidden">
+        <div class="absolute inset-0 hero-pattern opacity-80"></div>
+        <div class="absolute -top-24 -right-24 w-80 h-80 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
 
-    <section id="technologies" class="py-10 px-4">
-        <div class="container mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-2">Technologies We Work With</h2>
-            <div class="w-28 h-1 bg-red-500 mx-auto mb-12"></div>
-
-            <div class="mb-12">
-                <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-3">
-                <i class="fas fa-code text-xl"></i>
-                 Frontend Technologies</h3>
-
-                <div class="flex flex-wrap gap-4">
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="image/html5.png" alt="HTML5" class="w-10 h-10 mr-3" loading="lazy"><span>HTML5</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="image/css3.png" alt="CSS3" class="w-10 h-10 mr-3" loading="lazy"><span>CSS3</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="image/js.png" alt="JavaScript" class="w-10 h-10 mr-3" loading="lazy"><span>JavaScript</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a3138bd6-ed32-423e-8a34-522e7dd9b6d3.png" alt="React" class="w-10 h-10 mr-3" loading="lazy"><span>React.js</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f024f084-44df-487e-8b1f-c60a482c507e.png" alt="Next.js" class="w-10 h-10 mr-3" loading="lazy"><span>Next.js</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/37b34f72-5f47-435f-a8f9-9f906015a239.png" alt="Vue.js" class="w-10 h-10 mr-3" loading="lazy"><span>Vue.js</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9cc4d8ea-4fb7-4fda-8df5-eec04ed9da23.png" alt="Angular" class="w-10 h-10 mr-3" loading="lazy"><span>Angular</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/55528df3-3f47-4258-87b1-c6a83f93f72d.png" alt="Tailwind CSS" class="w-10 h-10 mr-3" loading="lazy"><span>Tailwind CSS</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="image/Bootstrap.jpg" alt="Bootstrap" class="w-10 h-10 mr-3" loading="lazy"><span>Bootstrap</span>
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <div class="lg:w-3/5 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md border border-white/25 text-blue-100 py-1.5 px-4 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider mb-5">
+                        <i class="fas fa-robot text-yellow-300"></i> Enterprise IT & AI Automation Stack
+                    </span>
+                    <h1 class="text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight mb-5">
+                        Technologies We Work With
+                    </h1>
+                    <p class="text-base sm:text-lg text-blue-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                        Complete industry-grade architecture covering Full-Stack Web, Mobile Apps, Agentic AI, LLMs, Workflow Automation, Vector Databases, Cloud, DevOps & Security.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-3">
+                        <a href="#technologies" class="bg-white text-blue-800 hover:bg-blue-50 font-bold px-7 py-3 rounded-full shadow-lg transition hover:-translate-y-0.5 text-sm sm:text-base">
+                            Explore Full Stack <i class="fas fa-arrow-down ml-1.5 text-xs"></i>
+                        </a>
+                        <a href="https://futuretopindia.com/Book-a-Demo" class="border border-white/60 bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-blue-800 font-bold px-7 py-3 rounded-full transition text-sm sm:text-base">
+                            Discuss Your Project
+                        </a>
                     </div>
                 </div>
-            </div>
 
-            <div class="mb-12">
-                <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-3">
-				<i class="fas fa-server text-xl"></i>
-				Backend Technologies</h3>
-                <div class="flex flex-wrap gap-4">
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c2edc2f1-c254-44f1-a3ed-cd145bad949d.png" alt="Node.js" class="w-10 h-10 mr-3" loading="lazy"><span>Node.js</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3528cf81-8907-4b7a-a1bc-23951bae6be6.png" alt="Express.js" class="w-10 h-10 mr-3" loading="lazy"><span>Express.js</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f6cd45de-b265-40da-9cc0-ebd3d1f163c0.png" alt="PHP" class="w-10 h-10 mr-3" loading="lazy"><span>PHP</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cb744bc3-57ba-465c-80f0-66be2f8e6f67.png" alt="Laravel" class="w-10 h-10 mr-3" loading="lazy"><span>Laravel</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/afacc929-75ad-4e59-ad3f-e2a90caa9f21.png" alt="Python" class="w-10 h-10 mr-3" loading="lazy"><span>Python</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e46e6f83-7e66-41d0-b921-e8036a831a61.png" alt="Django" class="w-10 h-10 mr-3" loading="lazy"><span>Django</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/674c8af5-0cd5-4a70-997c-786fc3a994cd.png" alt="Java" class="w-10 h-10 mr-3" loading="lazy"><span>Java</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/07198f8e-d83f-4161-8d67-d3cd8dacd429.png" alt="Spring Boot" class="w-10 h-10 mr-3" loading="lazy"><span>Spring Boot</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mb-12">
-                <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-2 flex items-center gap-3">
-				<i class="fas fa-mobile-alt text-xl"></i>
-				Mobile Development</h3>
-                <div class="flex flex-wrap gap-4">
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/adf6c39f-6305-4982-8816-e2d27e331af9.png" alt="Flutter" class="w-10 h-10 mr-3" loading="lazy"><span>Flutter</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/55d13b75-c771-47c7-a470-1c03bcfa1ef3.png" alt="React Native" class="w-10 h-10 mr-3" loading="lazy"><span>React Native</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="image/Kotlin.jpg" alt="Kotlin" class="w-10 h-10 mr-3" loading="lazy"><span>Kotlin</span>
-                    </div>
-                    <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/12e85de7-f078-43cc-bd0c-b50fca43c394.png" alt="Swift" class="w-10 h-10 mr-3" loading="lazy"><span>Swift</span>
+                <!-- Orbiting Tech Graphic -->
+                <div class="lg:w-2/5 flex justify-center">
+                    <div class="orbit-ring flex items-center justify-center float-slow">
+                        <div class="orbit-track">
+                            <div class="orbit-item -top-6 left-1/2 -ml-6 text-blue-600"><i class="fab fa-react text-2xl"></i></div>
+                            <div class="orbit-item bottom-6 -left-3 text-purple-600"><i class="fas fa-brain text-2xl"></i></div>
+                            <div class="orbit-item bottom-6 -right-3 text-emerald-600"><i class="fas fa-diagram-project text-2xl"></i></div>
+                            <div class="orbit-item -bottom-6 left-1/2 -ml-6 text-sky-600"><i class="fab fa-docker text-2xl"></i></div>
+                        </div>
+                        <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-white/15 backdrop-blur-md border border-white/30 flex flex-col items-center justify-center shadow-2xl">
+                            <i class="fas fa-microchip text-4xl sm:text-5xl text-white mb-2"></i>
+                            <span class="text-xs font-bold uppercase tracking-widest text-blue-100">IT • AI • Cloud</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-16 px-4 bg-gray-50">
+    <!-- Smooth Auto-Scrolling Marquee -->
+    <div class="bg-white border-b border-slate-200 py-4">
+        <div class="marquee-wrapper container mx-auto max-w-7xl px-4">
+            <div class="marquee-track text-sm font-semibold text-slate-600">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-react text-sky-500"></i> React & Next.js</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-node-js text-green-600"></i> Node.js</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-brain text-purple-600"></i> LangGraph & CrewAI</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-bolt text-amber-500"></i> n8n & Zapier</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-database text-blue-600"></i> Pinecone & pgvector</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-aws text-orange-500"></i> AWS Bedrock</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-docker text-sky-600"></i> Docker & K8s</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-shield-halved text-emerald-600"></i> LLMOps & Security</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-react text-sky-500"></i> React & Next.js</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-node-js text-green-600"></i> Node.js</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-brain text-purple-600"></i> LangGraph & CrewAI</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-bolt text-amber-500"></i> n8n & Zapier</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-database text-blue-600"></i> Pinecone & pgvector</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-aws text-orange-500"></i> AWS Bedrock</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fab fa-docker text-sky-600"></i> Docker & K8s</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200"><i class="fas fa-shield-halved text-emerald-600"></i> LLMOps & Security</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="py-14 sm:py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mb-3">Our Enterprise Technology Stack</h2>
+                <div class="w-24 h-1 bg-red-500 mx-auto rounded-full mb-6"></div>
+
+                <!-- Interactive Filter Pills -->
+                <div class="flex items-center sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-2" id="techFilters">
+                    <button data-filter="all" class="filter-pill active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        All Stack
+                    </button>
+                    <button data-filter="frontend" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-code mr-1.5 text-blue-600"></i> Frontend
+                    </button>
+                    <button data-filter="backend" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-server mr-1.5 text-blue-600"></i> Backend
+                    </button>
+                    <button data-filter="mobile" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-mobile-alt mr-1.5 text-blue-600"></i> Mobile
+                    </button>
+                    <button data-filter="ai" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-brain mr-1.5 text-purple-600"></i> AI & Agents
+                    </button>
+                    <button data-filter="automation" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-diagram-project mr-1.5 text-emerald-600"></i> Automation
+                    </button>
+                    <button data-filter="database" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-database mr-1.5 text-indigo-600"></i> Databases & Vector DBs
+                    </button>
+                    <button data-filter="cloud" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-cloud mr-1.5 text-sky-600"></i> Cloud & DevOps
+                    </button>
+                    <button data-filter="security" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition whitespace-nowrap">
+                        <i class="fas fa-shield-halved mr-1.5 text-rose-600"></i> Testing & LLMOps
+                    </button>
+                </div>
+            </div>
+
+            <!-- 1. Frontend Technologies -->
+            <div class="tech-group mb-14 reveal" data-group="frontend">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-blue-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-md shadow-blue-600/20">
+                        <i class="fas fa-code text-base"></i>
+                    </span>
+                    Frontend Technologies
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="image/html5.png" alt="HTML5" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">HTML5</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="image/css3.png" alt="CSS3" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">CSS3</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="image/js.png" alt="JavaScript" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">JavaScript</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center font-extrabold text-xs shrink-0">TS</div>
+                        <span class="font-semibold text-slate-800 text-sm">TypeScript</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a3138bd6-ed32-423e-8a34-522e7dd9b6d3.png" alt="React" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">React.js</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f024f084-44df-487e-8b1f-c60a482c507e.png" alt="Next.js" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Next.js</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/37b34f72-5f47-435f-a8f9-9f906015a239.png" alt="Vue.js" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Vue.js</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9cc4d8ea-4fb7-4fda-8df5-eec04ed9da23.png" alt="Angular" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Angular</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/55528df3-3f47-4258-87b1-c6a83f93f72d.png" alt="Tailwind CSS" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Tailwind CSS</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="image/Bootstrap.jpg" alt="Bootstrap" class="w-9 h-9 object-contain shrink-0 rounded" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Backend & APIs -->
+            <div class="tech-group mb-14 reveal" data-group="backend">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-blue-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-md shadow-blue-600/20">
+                        <i class="fas fa-server text-base"></i>
+                    </span>
+                    Backend & API Technologies
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c2edc2f1-c254-44f1-a3ed-cd145bad949d.png" alt="Node.js" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Node.js</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3528cf81-8907-4b7a-a1bc-23951bae6be6.png" alt="Express.js" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Express.js</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f6cd45de-b265-40da-9cc0-ebd3d1f163c0.png" alt="PHP" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">PHP</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cb744bc3-57ba-465c-80f0-66be2f8e6f67.png" alt="Laravel" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Laravel</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/afacc929-75ad-4e59-ad3f-e2a90caa9f21.png" alt="Python" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Python</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center shrink-0"><i class="fas fa-bolt"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">FastAPI</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e46e6f83-7e66-41d0-b921-e8036a831a61.png" alt="Django" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Django</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/674c8af5-0cd5-4a70-997c-786fc3a994cd.png" alt="Java" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Java</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/07198f8e-d83f-4161-8d67-d3cd8dacd429.png" alt="Spring Boot" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Spring Boot</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center shrink-0"><i class="fas fa-circle-nodes"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">REST & GraphQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Mobile Development -->
+            <div class="tech-group mb-14 reveal" data-group="mobile">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-blue-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-md shadow-blue-600/20">
+                        <i class="fas fa-mobile-alt text-base"></i>
+                    </span>
+                    Mobile App Development
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/adf6c39f-6305-4982-8816-e2d27e331af9.png" alt="Flutter" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Flutter</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/55d13b75-c771-47c7-a470-1c03bcfa1ef3.png" alt="React Native" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">React Native</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="image/Kotlin.jpg" alt="Kotlin" class="w-9 h-9 object-contain shrink-0 rounded" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Kotlin (Android)</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/12e85de7-f078-43cc-bd0c-b50fca43c394.png" alt="Swift" class="w-9 h-9 object-contain shrink-0" loading="lazy">
+                        <span class="font-semibold text-slate-800 text-sm">Swift (iOS)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. AI, LLMs & Agentic Frameworks -->
+            <div class="tech-group mb-14 reveal" data-group="ai">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-purple-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-purple-600 text-white flex items-center justify-center shadow-md shadow-purple-600/20">
+                        <i class="fas fa-brain text-base"></i>
+                    </span>
+                    AI, LLMs & Agentic Frameworks
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0"><i class="fas fa-sparkles"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">OpenAI / GPT</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center shrink-0"><i class="fas fa-comment-dots"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Claude / Anthropic</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0"><i class="fas fa-gem"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Google Gemini</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0"><i class="fas fa-link"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">LangChain</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><i class="fas fa-project-diagram"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">LangGraph</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center shrink-0"><i class="fas fa-users-gear"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">CrewAI</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center shrink-0"><i class="fas fa-robot"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">AutoGen</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0"><i class="fas fa-book-open"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">LlamaIndex (RAG)</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0"><i class="fas fa-plug"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">MCP Protocol</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-cyan-50 text-cyan-700 flex items-center justify-center shrink-0"><i class="fas fa-microchip"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Semantic Kernel</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. AI Automation & Workflow Orchestration -->
+            <div class="tech-group mb-14 reveal" data-group="automation">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-emerald-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-md shadow-emerald-600/20">
+                        <i class="fas fa-diagram-project text-base"></i>
+                    </span>
+                    AI Automation & Workflow Tools
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center shrink-0"><i class="fas fa-share-nodes"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">n8n</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-orange-50 text-orange-500 flex items-center justify-center shrink-0"><i class="fas fa-bolt"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Zapier</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0"><i class="fas fa-infinity"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Make.com</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0"><i class="fab fa-microsoft"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Power Automate</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0"><i class="fab fa-aws"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Bedrock AgentCore</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center shrink-0"><i class="fab fa-google"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Vertex AI Agents</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0"><i class="fas fa-arrows-rotate"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Gumloop</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><i class="fas fa-layer-group"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Stack AI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Databases, Warehouses & Vector DBs -->
+            <div class="tech-group mb-14 reveal" data-group="database">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-indigo-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-md shadow-indigo-600/20">
+                        <i class="fas fa-database text-base"></i>
+                    </span>
+                    Databases & Vector DBs (RAG)
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center shrink-0"><i class="fas fa-database"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">PostgreSQL</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center shrink-0"><i class="fas fa-table"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">MySQL</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-green-50 text-green-600 flex items-center justify-center shrink-0"><i class="fas fa-leaf"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">MongoDB</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-red-50 text-red-600 flex items-center justify-center shrink-0"><i class="fas fa-bolt"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Redis</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center shrink-0"><i class="fas fa-snowflake"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Snowflake</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center shrink-0"><i class="fas fa-cubes"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Pinecone</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><i class="fas fa-vector-square"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Weaviate</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center shrink-0"><i class="fas fa-magnifying-glass"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Qdrant</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0"><i class="fas fa-palette"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">ChromaDB</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0"><i class="fas fa-code-branch"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">pgvector</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Cloud, DevOps & Infrastructure -->
+            <div class="tech-group mb-14 reveal" data-group="cloud">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-sky-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow-md shadow-sky-600/20">
+                        <i class="fas fa-cloud text-base"></i>
+                    </span>
+                    Cloud, DevOps & Infrastructure
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-orange-50 text-orange-500 flex items-center justify-center shrink-0"><i class="fab fa-aws text-lg"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">AWS Cloud</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0"><i class="fab fa-google"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Google Cloud</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center shrink-0"><i class="fab fa-microsoft"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Microsoft Azure</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-sky-50 text-sky-700 flex items-center justify-center shrink-0"><i class="fab fa-docker text-lg"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Docker</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><i class="fas fa-dharmachakra"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Kubernetes</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-slate-100 text-slate-800 flex items-center justify-center shrink-0"><i class="fab fa-github text-lg"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">GitHub Actions</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0"><i class="fas fa-cubes"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Terraform</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0"><i class="fas fa-network-wired"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Nginx</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0"><i class="fab fa-linux text-lg"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Linux Servers</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0"><i class="fas fa-gauge-high"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">vLLM / GPUs</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Testing, Security & LLMOps -->
+            <div class="tech-group reveal" data-group="security">
+                <h3 class="text-xl sm:text-2xl font-bold mb-6 text-blue-900 border-b-2 border-rose-100 pb-3 flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-rose-600 text-white flex items-center justify-center shadow-md shadow-rose-600/20">
+                        <i class="fas fa-shield-halved text-base"></i>
+                    </span>
+                    Testing, Security & LLMOps
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-green-50 text-green-600 flex items-center justify-center shrink-0"><i class="fas fa-vial-circle-check"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Playwright</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0"><i class="fas fa-flask"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Cypress</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-red-50 text-red-600 flex items-center justify-center shrink-0"><i class="fas fa-check-double"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Jest & Vitest</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-orange-50 text-orange-500 flex items-center justify-center shrink-0"><i class="fas fa-paper-plane"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Postman</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0"><i class="fas fa-chart-line"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">MLflow</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0"><i class="fas fa-magnifying-glass-chart"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">LangSmith</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><i class="fas fa-eye"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">Arize AI</span>
+                    </div>
+                    <div class="tech-card bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-3">
+                        <div class="tech-icon-box w-9 h-9 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center shrink-0"><i class="fas fa-lock"></i></div>
+                        <span class="font-semibold text-slate-800 text-sm">JWT / OAuth2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated CTA Section -->
+    <section class="py-12 sm:py-16 px-4 bg-slate-50 reveal">
         <div class="container mx-auto">
             <div class="cta-card text-center relative">
-                <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 pointer-events-none"></div>
-
-                <div class="cta-icon-wrapper mb-4">
-                    <i class="fas fa-rocket text-4xl text-blue-600 relative z-10"></i>
+                <div class="cta-icon-wrapper">
+                    <i class="fas fa-rocket text-3xl text-blue-600 relative z-10"></i>
                 </div>
 
-                <h2 class="text-3xl md:text-4xl font-bold mb-3 text-blue-900">Ready to Start Your Digital Journey?</h2>
-                <div class="w-24 h-1 bg-red-500 mx-auto mb-6"></div>
+                <h2 class="text-2xl sm:text-4xl font-extrabold mb-3 text-blue-900">Ready to Start Your Digital Journey?</h2>
+                <div class="w-24 h-1 bg-red-500 mx-auto mb-6 rounded-full"></div>
                 
-                <p class="mb-8 text-gray-600 text-lg max-w-2xl mx-auto">
+                <p class="mb-8 text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
                     Let's build something amazing together. Transform your business with our expert solutions tailored just for you.
                 </p>
 
-                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 relative z-10">
-                    <a href="https://futuretopindia.com/contact" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition shadow-lg transform hover:scale-105 hover:shadow-blue-500/50">
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-3.5 relative z-10">
+                    <a href="https://futuretopindia.com/contact" class="w-full sm:w-auto inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 px-8 rounded-full transition shadow-lg transform hover:scale-105 hover:shadow-blue-500/40">
                         <span>Get a Quote</span>
-                        <i class="fas fa-arrow-right ml-2"></i>
+                        <i class="fas fa-arrow-right ml-2 text-sm"></i>
                     </a>
                     
-                    <a href="tel:9864551558" class="inline-flex items-center bg-white text-blue-600 border-2 border-blue-600 hover:bg-blue-50 font-bold py-3 px-8 rounded-full transition shadow-md transform hover:scale-105">
-                        <i class="fas fa-phone-alt mr-2"></i>
+                    <a href="tel:9864551558" class="w-full sm:w-auto inline-flex items-center justify-center bg-white text-blue-600 border-2 border-blue-600 hover:bg-blue-50 font-bold py-3.5 px-8 rounded-full transition shadow-md transform hover:scale-105">
+                        <i class="fas fa-phone-alt mr-2 text-sm"></i>
                         <span>Call Us Now</span>
                     </a>
                 </div>
@@ -303,27 +893,27 @@
         </div>
     </section>
 
-    <section class="mb-12">
+    <!-- Hiring CTA Banner -->
+    <section class="mb-14 reveal">
         <div class="container mx-auto max-w-5xl px-4">
-            <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-2xl p-8 shadow-2xl border border-gray-700 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 group">
-                
-                <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-500 rounded-full filter blur-[80px] opacity-20 group-hover:opacity-30 transition duration-700"></div>
+            <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-3xl p-7 sm:p-10 shadow-2xl border border-gray-700 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 group">
+                <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-500 rounded-full filter blur-[80px] opacity-25 group-hover:opacity-40 transition duration-700"></div>
 
                 <div class="relative z-10 text-center md:text-left">
-                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-2">
+                    <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2">
                         Don't see your role?
                     </h3>
-                    <p class="text-blue-200 text-sm md:text-base">
-                        Drop your CV for a <span class="text-white font-semibold underline decoration-blue-500">General Application</span>. We are always hiring talent!
+                    <p class="text-blue-200 text-sm sm:text-base">
+                        Drop your CV for a <span class="text-white font-semibold underline decoration-blue-400">General Application</span>. We are always hiring talent!
                     </p>
                 </div>
 
-                <div class="relative z-10 flex flex-col sm:flex-row gap-4 w-full md:w-auto">
-                    <div class="flex items-center justify-center bg-gray-700 bg-opacity-50 text-gray-300 px-6 py-3 rounded-xl border border-gray-600 backdrop-blur-sm">
-                        <i class="fas fa-user-tag mr-2 text-blue-400"></i> Any Role
+                <div class="relative z-10 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                    <div class="flex items-center justify-center bg-white/10 text-gray-200 px-6 py-3 rounded-xl border border-white/15 backdrop-blur-sm text-sm font-medium">
+                        <i class="fas fa-user-tag mr-2 text-blue-300"></i> Any Role
                     </div>
-                    <a href="https://wa.me/919864551558?text=Hello%20Future%20Top%20India%2C%20I%20want%20to%20apply%20for%20a%20job." target="_blank"
-                       class="flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all transform hover:-translate-y-1">
+                    <a href="https://wa.me/919864551558?text=Hello%20Future%20Top%20India%2C%20I%20want%20to%20apply%20for%20a%20job." target="_blank" rel="noopener noreferrer"
+                       class="flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all transform hover:-translate-y-0.5 text-sm sm:text-base">
                        Apply Now <i class="fas fa-paper-plane ml-2"></i>
                     </a>
                 </div>
@@ -331,86 +921,101 @@
         </div>
     </section>
 
-    <footer class="bg-gray-900 text-white py-8 px-4">
-        <div class="container mx-auto">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <div class="flex items-center mb-4">
-                        <a href="https://futuretopindia.com/"><img src="image/sublogo.png" alt="Future Top India Favicon logo" class="h-10 mr-3"></a>
-                        <a href="https://futuretopindia.com/"><i class="not-italic"><span class="font-bold text-xl">FTI • Pvt Ltd</span></i></a>
-                    </div>
-                    <i class="not-italic"><p class="text-gray-400">One-stop solution for Websites, mobile apps and digital marketing for your brand.</p></i>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="https://www.facebook.com/share/198qDFavKp/" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f text-xl"></i></a>
-                    <a href="https://x.com/futuretopindia?t=4NUCIRuch4mBFslfDozGeQ&s=09" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter text-xl"></i></a>
-                    <a href="https://www.instagram.com/future_top_india?igsh=eHIwOHJhNW9nZGNh" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
-                    <a href="https://www.linkedin.com/in/futuretopindia?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in text-xl"></i></a>
-                </div>
-            </div>
-            <br>
-            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
-                <span class="font-bold text-xl">Quick Links:</span>
-                <div class="container mx-auto space-y-2 mt-4 mb-3">
-                    <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Home</a>
-                    <a href="https://futuretopindia.com/about" class="text-blue-500 hover:underline hover:text-blue-300 block">About</a>
-                    <a href="https://futuretopindia.com/contact" class="text-blue-500 hover:underline hover:text-blue-300 block">Contact Us</a>
-                    <a href="https://blogs.futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Blogs</a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
-                <span class="font-bold text-xl">Important Links:</span>
-                <div class="container mx-auto space-y-2 mt-4">
-                    <a href="https://futuretopindia.com/FAQ" class="text-blue-500 hover:underline hover:text-blue-300 block">FAQs</a>
-                    <a href="https://futuretopindia.com/helps" class="text-blue-500 hover:underline hover:text-blue-300 block">Helps</a>
-                    <a href="https://futuretopindia.com/technologies" class="text-blue-500 hover:underline hover:text-blue-300 block">Technologies</a>
-                    <a href="https://futuretopindia.com/portfolio" class="text-blue-500 hover:underline hover:text-blue-300 block">Our Portfolio</a>
-                    <a href="https://futuretopindia.com/privacy" class="text-blue-500 hover:underline hover:text-blue-300 block">Privacy Policy</a>
-                    <a href="https://futuretopindia.com/termsandconditions" class="text-blue-500 hover:underline hover:text-blue-300 block">Terms and Conditions</a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-                <p>©2022-27 by <a href="http://futuretopindia.com/" class="text-blue-500 hover:underline">Future Top India</a> | All Rights Reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <!-- Footer -->
+    <iframe
+        id="fti-footer-frame"
+        src="/footer.html"
+        title="Future Top India Footer"
+        scrolling="no"
+        class="w-full block border-0 overflow-hidden bg-slate-950"
+        style="height: 460px;">
+    </iframe>
+    <script>
+        window.addEventListener('message', function (event) {
+            const frame = document.getElementById('fti-footer-frame');
+            if (frame && event.data && event.data.type === 'FTI_FOOTER_HEIGHT' && event.data.height) {
+                frame.style.height = event.data.height + 'px';
+            }
+        });
+    </script>
 
-    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40 shadow-[0_-2px_10px_rgba(0,0,0,0.08)]">
+    <!-- Mobile Bottom Navigation Bar -->
+    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md z-40 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] border-t border-slate-100">
         <div class="flex justify-around items-center h-16">
-            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 flex-1">
-                <i class="fa-solid fa-house text-xl"></i>
-                <span class="text-xs mt-1">Home</span>
+            <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-slate-800 flex-1">
+                <i class="fa-solid fa-house text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Home</span>
             </a>
-            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-                <i class="fa-solid fa-briefcase text-xl"></i>
-                <span class="text-xs mt-1">Service</span>
+            <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-slate-800 flex-1">
+                <i class="fa-solid fa-briefcase text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Service</span>
             </a>
             <div class="flex-1 flex justify-center relative -top-4">
-                <a href="https://futuretopindia.com/contact" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg">
+                <a href="https://futuretopindia.com/contact" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg ring-4 ring-white">
                     <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
                 </a>
             </div>
-            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 flex-1">
-                <i class="fa-solid fa-phone-volume text-xl"></i>
-                <span class="text-xs mt-1">Call</span>
+            <a href="tel:9864551558" class="flex flex-col items-center justify-center text-slate-800 flex-1">
+                <i class="fa-solid fa-phone-volume text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">Call</span>
             </a>
-            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-gray-900 flex-1">
-                <i class="fa-solid fa-ellipsis text-xl"></i>
-                <span class="text-xs mt-1">More</span>
+            <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-slate-800 flex-1">
+                <i class="fa-solid fa-ellipsis text-lg"></i>
+                <span class="text-[11px] font-medium mt-1">More</span>
             </a>
         </div>
     </div>
 
     <script>
+        // Navbar scroll shadow
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+
+        // Scroll Reveal Animation using IntersectionObserver
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // Interactive Tech Stack Filter
+        const filterBtns = document.querySelectorAll('#techFilters .filter-pill');
+        const techGroups = document.querySelectorAll('.tech-group');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                techGroups.forEach(group => {
+                    const groupName = group.getAttribute('data-group');
+                    if (filter === 'all' || groupName === filter) {
+                        group.style.display = 'block';
+                        group.classList.remove('visible');
+                        requestAnimationFrame(() => group.classList.add('visible'));
+                    } else {
+                        group.style.display = 'none';
+                    }
+                });
+            });
+        });
+
         // Smooth scrolling for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
-                if(target){
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                    });
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
                 }
             });
         });
