@@ -81,7 +81,7 @@
             font-family: 'Inter', sans-serif;
             background-color: #f8fafc;
             overflow-x: hidden;
-            padding-bottom: 70px; /* Space for Mobile Bottom Nav */
+            padding-bottom: 64px; 
         }
         @media (min-width: 1024px) { body { padding-bottom: 0; } }
 
@@ -191,8 +191,26 @@
 
         .mobile-nav-item:hover { transform: translateY(-4px); color: #2563eb; }
         
-        .floating-button { z-index: 40; position: fixed; bottom: 90px; right: 20px; }
-        @media (min-width: 1024px) { .floating-button { bottom: 40px; } }
+         /* Floating WhatsApp Button */
+        .floating-button {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 50;
+            animation: pulse 2.2s infinite;
+        }
+        @media (max-width: 1023px) {
+            .floating-button {
+                bottom: 74px;
+                right: 16px;
+                padding: 13px;
+            }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.07); }
+        }
+
 
         /* ==== Video Section Animation ==== */
         .video-animate {
@@ -253,10 +271,9 @@
     <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
         <div class="container mx-auto px-5 py-3">
             <div class="flex items-center justify-between">
-                <a href="https://futuretopindia.com/" aria-label="Future Top India Home">
+                <a href="https://futuretopindia.com/">
                     <div class="flex items-center">
-                        <img src="image/logo.png" alt="Future Top India Company Logo" class="h-12 mr-10" onerror="this.style.display='none'"> 
-                        
+                        <img src="image/logo.png" alt="Future Top India Company logo" class="h-12 mr-10">
                     </div>
                 </a>
 
@@ -266,26 +283,28 @@
                     <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
                     <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
                     <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
- 
+
                     <div class="relative group">
-                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2">
+                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2 font-medium">
                             About ▾
                         </button>
-                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-40">
+                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-44">
                             <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
+                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
+                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
                             <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
-                            <a href="https://blogs.futuretopindia.com" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
-						    <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                            <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
+                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
                             <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
                             <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
+                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
+                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
                         </div>
                     </div>
                     <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
                         📞 Call Now
                     </a>
                 </div>
-
-               
             </div>
         </div>
     </nav>
@@ -776,49 +795,22 @@
 
 
 
-    <footer class="bg-gray-900 text-white py-8 px-4">
-        <div class="container mx-auto">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <div class="flex items-center mb-4">
-                        <a href="https://futuretopindia.com/"><img src="image/sublogo.png" alt="Future Top India Favicon logo" class="h-10 mr-3"></a>
-                        <a href="https://futuretopindia.com/"><i class="not-italic"><span class="font-bold text-xl">FTI • Pvt Ltd</span></i></a>
-                    </div>
-                    <i class="not-italic"><p class="text-gray-400">One-stop solution for Websites, mobile apps and digital marketing for your brand.</p></i>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="https://www.facebook.com/share/198qDFavKp/" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f text-xl"></i></a>
-                    <a href="https://x.com/futuretopindia?t=4NUCIRuch4mBFslfDozGeQ&s=09" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter text-xl"></i></a>
-                    <a href="https://www.instagram.com/future_top_india?igsh=eHIwOHJhNW9nZGNh" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
-                    <a href="https://www.linkedin.com/in/futuretopindia?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in text-xl"></i></a>
-                </div>
-            </div>
-            <br>
-            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
-                <span class="font-bold text-xl">Quick Links:</span>
-                <div class="container mx-auto space-y-2 mt-4 mb-3">
-                    <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Home</a>
-                    <a href="https://futuretopindia.com/about" class="text-blue-500 hover:underline hover:text-blue-300 block">About</a>
-                    <a href="https://futuretopindia.com/contact" class="text-blue-500 hover:underline hover:text-blue-300 block">Contact Us</a>
-                    <a href="https://blogs.futuretopindia.com/" class="text-blue-500 hover:underline hover:text-blue-300 block">Blogs</a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-2 text-white-500">
-                <span class="font-bold text-xl">Important Links:</span>
-                <div class="container mx-auto space-y-2 mt-4">
-                    <a href="https://futuretopindia.com/FAQ" class="text-blue-500 hover:underline hover:text-blue-300 block">FAQs</a>
-                    <a href="https://futuretopindia.com/helps" class="text-blue-500 hover:underline hover:text-blue-300 block">Helps</a>
-                    <a href="https://futuretopindia.com/technologies" class="text-blue-500 hover:underline hover:text-blue-300 block">Technologies</a>
-                    <a href="https://futuretopindia.com/portfolio" class="text-blue-500 hover:underline hover:text-blue-300 block">Our Portfolio</a>
-                    <a href="https://futuretopindia.com/privacy" class="text-blue-500 hover:underline hover:text-blue-300 block">Privacy Policy</a>
-                    <a href="https://futuretopindia.com/termsandconditions" class="text-blue-500 hover:underline hover:text-blue-300 block">Terms and Conditions</a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-                <p>©2022-27 by <a href="https://futuretopindia.com/" class="text-blue-500 hover:underline">Future Top India</a> | All Rights Reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <iframe
+        id="fti-footer-frame"
+        src="/footer.html"
+        title="Future Top India Footer"
+        scrolling="no"
+        class="w-full block border-0 overflow-hidden bg-slate-950"
+        style="height: 460px;">
+    </iframe>
+    <script>
+        window.addEventListener('message', function (event) {
+            const frame = document.getElementById('fti-footer-frame');
+            if (frame && event.data && event.data.type === 'FTI_FOOTER_HEIGHT' && event.data.height) {
+                frame.style.height = event.data.height + 'px';
+            }
+        });
+    </script>
 	
     <script>
         // --- Mobile Menu Logic ---
