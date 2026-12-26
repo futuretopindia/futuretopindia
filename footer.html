@@ -1,121 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <style>
         html, body {
             margin: 0;
             padding: 0;
             background: transparent;
-            overflow: hidden;
+            overflow-x: hidden;
+        }
+
+        /* Animated gradient top border (Blue theme only) */
+        .fti-top-glow {
+            height: 3px;
+            background: linear-gradient(90deg, #1d4ed8, #38bdf8, #2563eb, #60a5fa, #1d4ed8);
+            background-size: 300% 100%;
+            animation: ftiShimmer 6s linear infinite;
+        }
+        @keyframes ftiShimmer {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+
+        /* Subtle floating background orbs (Blue/Sky only) */
+        @keyframes ftiFloat {
+            0%, 100% { transform: translateY(0px) scale(1); opacity: 0.16; }
+            50% { transform: translateY(-14px) scale(1.06); opacity: 0.24; }
+        }
+        .fti-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(70px);
+            pointer-events: none;
+            animation: ftiFloat 8s ease-in-out infinite;
+        }
+        .fti-orb-delay {
+            animation-delay: 3.5s;
+        }
+
+        /* Smooth fade-up entrance */
+        .fti-reveal {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .fti-reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Animated footer links */
+        .fti-link {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            transition: color 0.22s ease, transform 0.22s ease;
+        }
+        .fti-link::before {
+            content: "";
+            width: 0;
+            height: 2px;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #3b82f6, #38bdf8);
+            transition: width 0.22s ease;
+        }
+        .fti-link:hover {
+            color: #ffffff;
+            transform: translateX(4px);
+        }
+        .fti-link:hover::before {
+            width: 10px;
+        }
+
+        /* Social buttons hover glow */
+        .fti-social {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .fti-social:hover {
+            transform: translateY(-4px) scale(1.06);
+            border-color: rgba(96, 165, 250, 0.65);
+            box-shadow: 0 10px 22px -6px rgba(37, 99, 235, 0.55);
+        }
+
+        /* Reduced motion accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .fti-top-glow, .fti-orb, .fti-reveal, .fti-link, .fti-social {
+                animation: none !important;
+                transition: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
         }
     </style>
 </head>
 <body>
 
-<footer id="fti-footer-root" class="bg-slate-950 text-gray-300 border-t border-blue-900/60 font-sans">
-    <div class="container mx-auto max-w-6xl px-4 sm:px-6 pt-14 pb-10">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-gray-800">
-            <!-- Brand -->
-            <div class="lg:col-span-4 space-y-4">
-                <a href="https://futuretopindia.com/" target="_top" class="inline-flex items-center gap-3 group">
-                    <img src="https://futuretopindia.com/image/sublogo.png" alt="Future Top India logo" class="h-11 w-11 rounded-xl bg-white/10 p-1.5 object-contain">
+<footer id="fti-footer-root" class="relative overflow-hidden bg-slate-950 text-slate-300 font-sans">
+    <!-- Animated Gradient Top Bar -->
+    <div class="fti-top-glow"></div>
+
+    <!-- Ambient Animated Background Glows -->
+    <div class="fti-orb w-72 h-72 bg-blue-600 -top-24 -left-16"></div>
+    <div class="fti-orb fti-orb-delay w-64 h-64 bg-sky-500 -bottom-24 right-0"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 pt-12 sm:pt-16 pb-8">
+        <!-- Main Grid: Mobile 1 col | Tablet 2 col | Desktop 12 col -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-10 sm:pb-12 border-b border-slate-800/90">
+
+            <!-- Brand Column -->
+            <div class="sm:col-span-2 lg:col-span-4 space-y-5 fti-reveal">
+                <a href="https://futuretopindia.com/" target="_top" class="inline-flex items-center gap-3.5 group">
+                    <div class="h-12 w-12 rounded-2xl bg-gradient-to-br from-blue-500/20 to-sky-500/15 border border-white/15 p-1.5 flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
+                        <img src="https://futuretopindia.com/image/sublogo.png" alt="Future Top India logo" class="h-full w-full object-contain" />
+                    </div>
                     <div>
-                        <span class="block font-extrabold text-xl text-white tracking-tight">FTI • Pvt Ltd</span>
-                        
+                        <span class="block font-extrabold text-xl text-white tracking-tight leading-tight">
+                            Future Top <span class="text-blue-400">India</span>
+                        </span>
+                        <span class="block text-[11px] uppercase tracking-[0.18em] text-slate-400 font-semibold mt-0.5">
+                            IT &amp; Digital Solutions
+                        </span>
                     </div>
                 </a>
-                <p class="text-sm text-gray-400 leading-relaxed max-w-sm">
+
+                <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
                     One-stop solution for websites, mobile apps, custom software, and digital marketing — built in Guwahati, Assam for global growth.
                 </p>
-                <div class="flex items-center gap-3 pt-1">
-                    <a href="https://www.facebook.com/share/198qDFavKp/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full bg-white/5 hover:bg-blue-600 text-gray-300 hover:text-white flex items-center justify-center border border-white/10 transition"><i class="fab fa-facebook-f text-sm"></i></a>
-                    <a href="https://x.com/futuretopindia?t=4NUCIRuch4mBFslfDozGeQ&s=09" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="w-10 h-10 rounded-full bg-white/5 hover:bg-blue-600 text-gray-300 hover:text-white flex items-center justify-center border border-white/10 transition"><i class="fab fa-twitter text-sm"></i></a>
-                    <a href="https://www.instagram.com/future_top_india?igsh=eHIwOHJhNW9nZGNh" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white/5 hover:bg-blue-600 text-gray-300 hover:text-white flex items-center justify-center border border-white/10 transition"><i class="fab fa-instagram text-sm"></i></a>
-                    <a href="https://www.linkedin.com/in/futuretopindia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-full bg-white/5 hover:bg-blue-600 text-gray-300 hover:text-white flex items-center justify-center border border-white/10 transition"><i class="fab fa-linkedin-in text-sm"></i></a>
+
+                <!-- Social Icons -->
+                <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                    <a href="https://www.facebook.com/share/198qDFavKp/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                       class="fti-social w-10 h-10 rounded-xl bg-white/5 hover:bg-blue-600 text-slate-300 hover:text-white flex items-center justify-center border border-white/10">
+                        <i class="fab fa-facebook-f text-sm"></i>
+                    </a>
+                    <a href="https://x.com/futuretopindia?t=4NUCIRuch4mBFslfDozGeQ&s=09" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter"
+                       class="fti-social w-10 h-10 rounded-xl bg-white/5 hover:bg-sky-500 text-slate-300 hover:text-white flex items-center justify-center border border-white/10">
+                        <i class="fab fa-x-twitter text-sm"></i>
+                    </a>
+                    <a href="https://www.instagram.com/future_top_india?igsh=eHIwOHJhNW9nZGNh" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                       class="fti-social w-10 h-10 rounded-xl bg-white/5 hover:bg-pink-600 text-slate-300 hover:text-white flex items-center justify-center border border-white/10">
+                        <i class="fab fa-instagram text-sm"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/futuretopindia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                       class="fti-social w-10 h-10 rounded-xl bg-white/5 hover:bg-blue-700 text-slate-300 hover:text-white flex items-center justify-center border border-white/10">
+                        <i class="fab fa-linkedin-in text-sm"></i>
+                    </a>
                 </div>
             </div>
 
             <!-- Quick Links -->
-            <div class="lg:col-span-3">
-                <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h3>
-                <ul class="space-y-2.5 text-sm">
-                    <li><a href="https://futuretopindia.com/" target="_top" class="hover:text-blue-400 transition">Home</a></li>
-                    <li><a href="https://futuretopindia.com/about" target="_top" class="hover:text-blue-400 transition">About Us</a></li>
-                    <li><a href="https://futuretopindia.com/service" target="_top" class="hover:text-blue-400 transition">Our Services</a></li>
-                    <li><a href="https://futuretopindia.com/team" target="_top" class="hover:text-blue-400 transition">Our Team</a></li>
-                    <li><a href="https://futuretopindia.com/careers" target="_top" class="hover:text-blue-400 transition">Careers</a></li>
-                    <li><a href="https://futuretopindia.com/contact" target="_top" class="hover:text-blue-400 transition">Contact Us</a></li>
-                    <li><a href="https://blogs.futuretopindia.com/" target="_top" class="hover:text-blue-400 transition">Blogs</a></li>
+            <div class="lg:col-span-2 fti-reveal" style="transition-delay: 80ms;">
+                <h3 class="text-white font-bold text-xs uppercase tracking-[0.16em] mb-4 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Quick Links
+                </h3>
+                <ul class="space-y-2.5 text-sm text-slate-400">
+                    <li><a href="https://futuretopindia.com/" target="_top" class="fti-link">Home</a></li>
+                    <li><a href="https://futuretopindia.com/about" target="_top" class="fti-link">About Us</a></li>
+                    <li><a href="https://futuretopindia.com/service" target="_top" class="fti-link">Our Services</a></li>
+                    <li><a href="https://futuretopindia.com/portfolio" target="_top" class="fti-link">Our Portfolio</a></li>
+                    <li><a href="https://futuretopindia.com/team" target="_top" class="fti-link">Our Team</a></li>
+                    <li><a href="https://futuretopindia.com/careers" target="_top" class="fti-link">Careers</a></li>
+                    <li><a href="https://blogs.futuretopindia.com/" target="_top" class="fti-link">Blogs</a></li>
                 </ul>
             </div>
 
             <!-- Resources & Legal -->
-            <div class="lg:col-span-3">
-                <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Resources &amp; Legal</h3>
-                <ul class="space-y-2.5 text-sm">
-                    <li><a href="https://futuretopindia.com/portfolio" target="_top" class="hover:text-blue-400 transition">Our Portfolio</a></li>
-                    <li><a href="https://futuretopindia.com/technologies" target="_top" class="hover:text-blue-400 transition">Technologies</a></li>
-                    <li><a href="https://futuretopindia.com/helps" target="_top" class="hover:text-blue-400 transition">Helps</a></li>
-                    <li><a href="https://futuretopindia.com/FAQ" target="_top" class="hover:text-blue-400 transition">FAQs</a></li>
-                    <li><a href="https://futuretopindia.com/rakiburislam" target="_top" class="hover:text-blue-400 transition">Founder &amp; CEO</a></li>
-                    <li><a href="https://futuretopindia.com/habiburrahman" target="_top" class="hover:text-blue-400 transition">Director</a></li>
-                    <li><a href="https://futuretopindia.com/privacy" target="_top" class="hover:text-blue-400 transition">Privacy Policy</a></li>
-                    <li><a href="https://futuretopindia.com/termsandconditions" target="_top" class="hover:text-blue-400 transition">Terms &amp; Conditions</a></li>
+            <div class="lg:col-span-3 fti-reveal" style="transition-delay: 140ms;">
+                <h3 class="text-white font-bold text-xs uppercase tracking-[0.16em] mb-4 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span> Resources &amp; Legal
+                </h3>
+                <ul class="space-y-2.5 text-sm text-slate-400">
+                    <li><a href="https://futuretopindia.com/technologies" target="_top" class="fti-link">Technologies</a></li>
+                    <li><a href="https://futuretopindia.com/helps" target="_top" class="fti-link">Help Centre</a></li>
+                    <li><a href="https://futuretopindia.com/FAQ" target="_top" class="fti-link">FAQs</a></li>
+                    <li><a href="https://futuretopindia.com/rakiburislam" target="_top" class="fti-link">Founder &amp; CEO</a></li>
+                    <li><a href="https://futuretopindia.com/habiburrahman" target="_top" class="fti-link">Director</a></li>
+                    <li><a href="https://futuretopindia.com/legal.html" target="_top" class="fti-link ">Legal &amp; Compliance</a></li>
+                    <li><a href="https://futuretopindia.com/legal/grievance-redressal.html" target="_top" class="fti-link">Grievance Redressal</a></li>
                 </ul>
             </div>
 
             <!-- Contact -->
-            <div class="lg:col-span-2">
-                <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact</h3>
-                <ul class="space-y-3 text-sm text-gray-400">
-                    <li class="flex items-start gap-2.5">
-                        <i class="fas fa-phone-alt text-blue-400 mt-1 shrink-0"></i>
-                        <a href="tel:+919864551558" target="_top" class="hover:text-white transition">+91 98645 51558</a>
+            <div class="sm:col-span-2 lg:col-span-3 fti-reveal" style="transition-delay: 200ms;">
+                <h3 class="text-white font-bold text-xs uppercase tracking-[0.16em] mb-4 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span> Contact Us
+                </h3>
+                <ul class="space-y-3 text-sm text-slate-400">
+                    <li>
+                        <a href="tel:+919864551558" target="_top" class="group flex items-center gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-blue-500/40 hover:bg-white/[0.06] transition">
+                            <span class="w-9 h-9 rounded-lg bg-blue-500/15 text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-phone-alt text-xs"></i>
+                            </span>
+                            <span class="group-hover:text-white transition">+91 98645 51558</span>
+                        </a>
                     </li>
-                    <li class="flex items-start gap-2.5">
-                        <i class="fas fa-envelope text-blue-400 mt-1 shrink-0"></i>
-                        <a href="mailto:futuretopindia@gmail.com" target="_top" class="hover:text-white transition break-all">futuretopindia@gmail.com</a>
+                    <li>
+                        <a href="mailto:futuretopindia@gmail.com" target="_top" class="group flex items-center gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-blue-500/40 hover:bg-white/[0.06] transition">
+                            <span class="w-9 h-9 rounded-lg bg-blue-500/15 text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-envelope text-xs"></i>
+                            </span>
+                            <span class="group-hover:text-white transition break-all text-xs sm:text-sm">futuretopindia@gmail.com</span>
+                        </a>
                     </li>
-                    <li class="flex items-start gap-2.5">
-                        <i class="fas fa-map-marker-alt text-blue-400 mt-1 shrink-0"></i>
-                        <span>Royal Path, Ahom Gaon, Guwahati, Assam – 781035</span>
+                    <li class="flex items-start gap-3 px-2.5 pt-1">
+                        <span class="w-9 h-9 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fas fa-map-marker-alt text-xs"></i>
+                        </span>
+                        <span class="leading-relaxed text-xs sm:text-sm">Royal Path, Opp. Balaji Temple, Ahom Gaon, Guwahati, Assam – 781035</span>
                     </li>
                 </ul>
             </div>
         </div>
 
-        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-gray-500">
-            <p>©2022-27 by <a href="https://futuretopindia.com/" target="_top" class="text-blue-400 hover:underline">Future Top India</a> | All Rights Reserved.</p>
-            <div class="flex items-center gap-4">
-                <a href="https://futuretopindia.com/privacy" target="_top" class="hover:text-gray-300 transition">Privacy</a>
-                <span>•</span>
-                <a href="https://futuretopindia.com/termsandconditions" target="_top" class="hover:text-gray-300 transition">Terms & Conditions</a>
-                <span>•</span>
-                <a href="https://futuretopindia.com/team" target="_top" class="hover:text-gray-300 transition">Team</a>
+        <!-- Bottom Legal Bar -->
+        <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500 fti-reveal" style="transition-delay: 240ms;">
+            <p class="text-center md:text-left">
+                © 2022–2027 <a href="https://futuretopindia.com/" target="_top" class="text-blue-400 hover:text-blue-300 font-semibold transition">Future Top India</a>. All Rights Reserved.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs">
+                <a href="https://futuretopindia.com/legal/privacy.html" target="_top" class="hover:text-white transition">Privacy</a>
+                <span class="text-slate-700">•</span>
+                <a href="https://futuretopindia.com/legal/termsandconditions.html" target="_top" class="hover:text-white transition">Terms</a>
+                <span class="text-slate-700">•</span>
+                <a href="https://futuretopindia.com/legal/cookie-policy.html" target="_top" class="hover:text-white transition">Cookies</a>
+                <span class="text-slate-700">•</span>
+                <a href="https://futuretopindia.com/legal/refund-policy.html" target="_top" class="hover:text-white transition">Refunds</a>
+                <span class="text-slate-700">•</span>
+                <a href="https://futuretopindia.com/legal/disclaimer.html" target="_top" class="hover:text-white transition">Disclaimer</a>
             </div>
         </div>
     </div>
 </footer>
 
 <script>
+    function revealFooterItems() {
+        document.querySelectorAll('.fti-reveal').forEach((el) => {
+            el.classList.add('is-visible');
+        });
+    }
+
     function sendFooterHeight() {
         const root = document.getElementById('fti-footer-root');
-        const height = root ? root.scrollHeight : document.body.scrollHeight;
+        const height = root ? Math.ceil(root.getBoundingClientRect().height) : document.body.scrollHeight;
         window.parent.postMessage({ type: 'FTI_FOOTER_HEIGHT', height: height }, '*');
     }
 
     window.addEventListener('load', () => {
+        revealFooterItems();
         sendFooterHeight();
         setTimeout(sendFooterHeight, 250);
-        setTimeout(sendFooterHeight, 800);
+        setTimeout(sendFooterHeight, 750);
     });
+
     window.addEventListener('resize', sendFooterHeight);
+
     if ('ResizeObserver' in window) {
-        new ResizeObserver(sendFooterHeight).observe(document.body);
+        const root = document.getElementById('fti-footer-root');
+        if (root) new ResizeObserver(sendFooterHeight).observe(root);
     }
 </script>
 </body>
