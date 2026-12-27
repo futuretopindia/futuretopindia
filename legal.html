@@ -1,137 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Legal &amp; Compliance Centre — Future Top India</title>
-    <meta name="description" content="Official Legal & Compliance Centre for Future Top India. Connected hub for Privacy Policy, Terms & Conditions, Cookie Policy, Refund Policy, Disclaimer, and Grievance Redressal." />
-    <link rel="canonical" href="https://futuretopindia.com/legal" />
-    <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <style>
-        body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.7; }
-        .fti-nav { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%); }
-        .fti-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%); color: #fff; padding: 3.25rem 0; }
-        .hub-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1.4rem; height: 100%; transition: all 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 10px rgba(15,23,42,0.03); }
-        .hub-card:hover { transform: translateY(-4px); border-color: #3b82f6; box-shadow: 0 12px 24px -8px rgba(30,58,138,0.16); color: inherit; }
-        .hub-icon { width: 44px; height: 44px; border-radius: 12px; background: #eff6ff; color: #2563eb; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; margin-bottom: 0.9rem; }
-        .placeholder { background: #fef3c7; color: #92400e; border: 1px dashed #f59e0b; padding: 0.08rem 0.35rem; border-radius: 0.25rem; font-size: 0.85rem; }
-        footer { background: #0f172a; color: #cbd5e1; }
-        footer a { color: #94a3b8; text-decoration: none; font-size: 0.88rem; }
-        footer a:hover { color: #fff; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal Information &amp; Policies</title>
+  <link rel="canonical" href="https://futuretopindia.com/legal.html" />
+  <link rel="icon" href="https://futuretopindia.com/image/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/legal/styles.css" />
 </head>
 <body>
-   
+  <div id="progressBar"></div>
 
-    <header class="fti-hero">
-        <div class="container">
-            <span class="badge bg-light text-primary mb-2 px-3 py-2 rounded-pill">Official Hub</span>
-            <h1 class="h2 fw-bold mb-2">Legal &amp; Compliance Centre</h1>
-            <p class="text-white-50 mb-0">Future Top India • Last Updated: December 27, 2026</p>
+  <nav class="fti-nav">
+    <div class="fti-nav-inner">
+      <a class="fti-brand" href="https://futuretopindia.com/">Future Top <span>India</span></a>
+      <div class="fti-nav-links">
+        <a href="https://futuretopindia.com/">Home</a>
+        <a href="/legal.html" class="active">Legal &amp; Policies</a>
+        <a href="mailto:futuretopindia@gmail.com">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="fti-hero">
+    <div class="fti-hero-inner">
+      <span class="fti-badge"><i class="fa-solid fa-shield-halved"></i> Official Hub</span>
+      <h1>Legal &amp; Policies Center</h1>
+      <p>Welcome to the Legal &amp; Policies Center of Future Top India. This section provides access to the legal documents, policies, terms, and guidelines governing the use of our website, digital platforms, products, and services. Future Top India believes in transparency, responsible business practices, data protection, and fair dealings with clients, users, employees, freelancers, and business partners.</p>
+      <div class="hero-meta">
+        <span><i class="fa-regular fa-calendar"></i> Last Updated: 27 December 2026</span>
+        <span><i class="fa-solid fa-location-dot"></i> Guwahati, Assam, India</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="fti-container">
+    <div class="search-wrap">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="policySearch" placeholder="Search legal policies (e.g. Privacy, Refund, Cookies)..." />
+    </div>
+
+    <div class="hub-grid">
+      <a href="/legal/privacy.html" class="hub-card">
+        <div>
+          <div class="hub-icon"><i class="fa-solid fa-user-shield"></i></div>
+          <h2>1. Privacy Policy</h2>
+          <p>How we collect, use, store, and protect personal information.</p>
         </div>
-    </header>
+        <span class="hub-link">Read Policy <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
-    <main class="container py-5">
-        <div class="row g-4 mb-5">
-            <div class="col-md-6 col-lg-4">
-                <a href="https://futuretopindia.com/legal/privacy.html" class="hub-card">
-                    <div>
-                        <div class="hub-icon"><i class="fa-solid fa-user-shield"></i></div>
-                        <h2 class="h5 fw-bold text-dark">Privacy Policy</h2>
-                        <p class="small text-muted mb-3">How we collect, store, protect, and delete personal data in India.</p>
-                    </div>
-                    <span class="small fw-semibold text-primary">Open Document <i class="fa-solid fa-arrow-right ms-1"></i></span>
-                </a>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <a href="https://futuretopindia.com/legal/termsandconditions.html" class="hub-card">
-                    <div>
-                        <div class="hub-icon"><i class="fa-solid fa-file-contract"></i></div>
-                        <h2 class="h5 fw-bold text-dark">Terms &amp; Conditions</h2>
-                        <p class="small text-muted mb-3">Website usage rules, eligibility, IT service terms, and governing law.</p>
-                    </div>
-                    <span class="small fw-semibold text-primary">Open Document <i class="fa-solid fa-arrow-right ms-1"></i></span>
-                </a>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <a href="https://futuretopindia.com/legal/cookie-policy.html" class="hub-card">
-                    <div>
-                        <div class="hub-icon"><i class="fa-solid fa-cookie-bite"></i></div>
-                        <h2 class="h5 fw-bold text-dark">Cookie Policy</h2>
-                        <p class="small text-muted mb-3">Essential, functional, and analytics cookies used on futuretopindia.com.</p>
-                    </div>
-                    <span class="small fw-semibold text-primary">Open Document <i class="fa-solid fa-arrow-right ms-1"></i></span>
-                </a>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <a href="https://futuretopindia.com/legal/refund-policy.html" class="hub-card">
-                    <div>
-                        <div class="hub-icon"><i class="fa-solid fa-rotate-left"></i></div>
-                        <h2 class="h5 fw-bold text-dark">Refund &amp; Cancellation</h2>
-                        <p class="small text-muted mb-3">Fair cancellation terms, milestones, third-party costs, and refund timelines.</p>
-                    </div>
-                    <span class="small fw-semibold text-primary">Open Document <i class="fa-solid fa-arrow-right ms-1"></i></span>
-                </a>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <a href="https://futuretopindia.com/legal/disclaimer.html" class="hub-card">
-                    <div>
-                        <div class="hub-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-                        <h2 class="h5 fw-bold text-dark">Website Disclaimer</h2>
-                        <p class="small text-muted mb-3">General info, uptime, external links, and AI-assisted output disclaimers.</p>
-                    </div>
-                    <span class="small fw-semibold text-primary">Open Document <i class="fa-solid fa-arrow-right ms-1"></i></span>
-                </a>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <a href="https://futuretopindia.com/legal/grievance-redressal.html" class="hub-card">
-                    <div>
-                        <div class="hub-icon"><i class="fa-solid fa-headset"></i></div>
-                        <h2 class="h5 fw-bold text-dark">Grievance Redressal</h2>
-                        <p class="small text-muted mb-3">Designated complaint contact, resolution process, and official email desk.</p>
-                    </div>
-                    <span class="small fw-semibold text-primary">Open Document <i class="fa-solid fa-arrow-right ms-1"></i></span>
-                </a>
-            </div>
+      <a href="/legal/termsandconditions.html" class="hub-card">
+        <div>
+          <div class="hub-icon"><i class="fa-solid fa-file-contract"></i></div>
+          <h2>2. Terms &amp; Conditions</h2>
+          <p>Rules governing the use of our website and services.</p>
         </div>
+        <span class="hub-link">Read Policy <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
-        <div class="bg-white border rounded-4 p-4 shadow-sm">
-            <h2 class="h5 fw-bold text-primary mb-3"><i class="fa-solid fa-building-shield me-2"></i>Company Information &amp; Legal Transparency</h2>
-            <div class="table-responsive">
-                <table class="table table-sm table-bordered small mb-0">
-                    <tbody>
-                        <tr><th class="bg-light" style="width:32%;">Brand Name</th><td>Future Top India</td></tr>
-                        <tr><th class="bg-light">Website</th><td><a href="https://futuretopindia.com">https://futuretopindia.com</a></td></tr>
-                        <tr><th class="bg-light">Official Email</th><td><a href="mailto:futuretopindia@gmail.com">futuretopindia@gmail.com</a></td></tr>
-                        <tr><th class="bg-light">Phone</th><td><a href="tel:+919864551558">+91 98645 51558</a></td></tr>
-                        <tr><th class="bg-light">Address</th><td>Royal Path, Opp. Balaji Temple, Ahom Gaon, Guwahati, Assam – 781035, India</td></tr>
-                        <tr><th class="bg-light">Legal Entity / Constitution</th><td><span class="placeholder">[VERIFY AND INSERT]</span></td></tr>
-                        <tr><th class="bg-light">CIN / LLPIN / GSTIN</th><td><span class="placeholder">[ONLY IF APPLICABLE AND VERIFIED]</span></td></tr>
-                    </tbody>
-                </table>
-            </div>
+      <a href="/legal/cookie-policy.html" class="hub-card">
+        <div>
+          <div class="hub-icon"><i class="fa-solid fa-cookie-bite"></i></div>
+          <h2>3. Cookie Policy</h2>
+          <p>Information about cookies and tracking technologies.</p>
         </div>
-    </main>
+        <span class="hub-link">Read Policy <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
-    <footer class="py-4 mt-4">
-        <div class="container text-center small">
-            <p class="mb-2">
-                <a href="https://futuretopindia.com/legal.html">Legal Centre</a> ·
-                <a href="https://futuretopindia.com/legal/privacy.html">Privacy</a> ·
-                <a href="https://futuretopindia.com/legal/termsandconditions.html">Terms</a> ·
-                <a href="https://futuretopindia.com/legal/cookie-policy.html">Cookies</a> ·
-                <a href="https://futuretopindia.com/legal/refund-policy.html">Refunds</a> ·
-                <a href="https://futuretopindia.com/legal/disclaimer.html">Disclaimer</a> ·
-                <a href="https://futuretopindia.com/legal/grievance-redressal.html">Grievance</a>
-            </p>
+      <a href="/legal/refund-policy.html" class="hub-card">
+        <div>
+          <div class="hub-icon"><i class="fa-solid fa-rotate-left"></i></div>
+          <h2>4. Refund &amp; Cancellation Policy</h2>
+          <p>Payment, cancellation, refund, and service-related conditions.</p>
         </div>
-    </footer>
+        <span class="hub-link">Read Policy <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+
+      <a href="/legal/disclaimer.html" class="hub-card">
+        <div>
+          <div class="hub-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+          <h2>5. Disclaimer</h2>
+          <p>Important limitations and responsibilities concerning our website and services.</p>
+        </div>
+        <span class="hub-link">Read Policy <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+
+      <a href="/legal/grievance-redressal.html" class="hub-card">
+        <div>
+          <div class="hub-icon"><i class="fa-solid fa-headset"></i></div>
+          <h2>6. Grievance Redressal Policy</h2>
+          <p>How users and clients can submit complaints and receive assistance.</p>
+        </div>
+        <span class="hub-link">Read Policy <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </div>
+
+    <div class="info-card">
+      <h2 style="margin-top:0; font-size:1.25rem; color:#13243a;">Company Information</h2>
+      <table class="info-table">
+        <tbody>
+          <tr><th>Company/Brand Name</th><td>Future Top India</td></tr>
+          <tr><th>Founder &amp; CEO</th><td>Mr. Rakibur Islam</td></tr>
+          <tr><th>Founded</th><td>5 April 2022</td></tr>
+          <tr><th>Business Location</th><td>Guwahati, Assam, India</td></tr>
+          <tr><th>Email</th><td><a href="mailto:futuretopindia@gmail.com">futuretopindia@gmail.com</a></td></tr>
+          <tr><th>Website</th><td><a href="https://futuretopindia.com">https://futuretopindia.com</a></td></tr>
+        </tbody>
+      </table>
+      <p style="margin:1.25rem 0 0; color:#475569; font-size:0.93rem;">We encourage all visitors, clients, and users to read the applicable policies carefully before accessing our services or entering into any business transaction.</p>
+    </div>
+  </main>
+
+  <footer class="fti-footer">
+    <div class="fti-footer-inner">
+      <div>
+        <h3>Legal &amp; Policies</h3>
+        <ul>
+          <li><a href="/legal.html">Legal Information</a></li>
+          <li><a href="/legal/privacy.html">Privacy Policy</a></li>
+          <li><a href="/legal/termsandconditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="/legal/cookie-policy.html">Cookie Policy</a></li>
+          <li><a href="/legal/refund-policy.html">Refund &amp; Cancellation Policy</a></li>
+          <li><a href="/legal/disclaimer.html">Disclaimer</a></li>
+          <li><a href="/legal/grievance-redressal.html">Grievance Redressal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company Information</h3>
+        <ul>
+          <li>Future Top India</li>
+          <li>Guwahati, Assam, India</li>
+          <li>Email: <a href="mailto:futuretopindia@gmail.com">futuretopindia@gmail.com</a></li>
+          <li>Website: <a href="https://futuretopindia.com">https://futuretopindia.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026–2027 Future Top India. All Rights Reserved. All trademarks, logos, website content and original materials are the property of their respective owners.</span>
+      <span>Last Updated: 27 December 2026</span>
+    </div>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="/legal/script.js"></script>
 </body>
 </html>
