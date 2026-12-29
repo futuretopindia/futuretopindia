@@ -1,0 +1,24 @@
+{
+  "name": "Future Top India - Software Development",
+  "short_name": "FutureTopIndia",
+  "description": "One-stop IT solutions: mobile apps, websites, software, SaaS, SEO and digital marketing by Future Top India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://futuretopindia.com/image/sublogo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://futuretopindia.com/image/sublogo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
