@@ -299,13 +299,18 @@
                 bottom: 20px;
             }
         }
+
+
+		.no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
 
 <body>
 
     
- <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
+  <!-- Header / Navigation -->
+    <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
         <div class="container mx-auto px-5 py-3">
             <div class="flex items-center justify-between">
                 <a href="https://futuretopindia.com/">
@@ -320,26 +325,28 @@
                     <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
                     <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
                     <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
- 
+
                     <div class="relative group">
-                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2">
+                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2 font-medium">
                             About ▾
                         </button>
-                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-40">
+                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-44">
                             <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
-							<a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
+                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
+                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
                             <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
                             <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
-						    <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
                             <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
                             <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
+                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
+                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
                         </div>
                     </div>
                     <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
                         📞 Call Now
                     </a>
                 </div>
-                
             </div>
         </div>
     </nav>
@@ -361,45 +368,43 @@
                         Discuss your project with <b>Future Top India</b>. Whether you need a Website, Mobile App, or Custom Software, we provide end-to-end solutions tailored to your business needs.
                     </p>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
-                            <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-mobile-alt"></i></div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">Mobile Apps</h4>
-                                <p class="text-sm text-gray-500">Android, iOS & Hybrid solutions.</p>
-                            </div>
-                        </div>
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
-                            <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-globe"></i></div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">Web Development</h4>
-                                <p class="text-sm text-gray-500">E-commerce & Custom Portals.</p>
-                            </div>
-                        </div>
-
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
-                            <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-paint-brush"></i></div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">Design Services</h4>
-                                <p class="text-sm text-gray-500">UI/UX design, Graphics, Marketing Materials.</p>
-                            </div>
-                        </div>
-
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
-                            <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-clock"></i></div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">Fast Delivery</h4>
-                                <p class="text-sm text-gray-500">3-10 Days Delivery Time.</p>
-                            </div>
-                        </div>
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
-                            <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-headset"></i></div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">24/7 Support</h4>
-                                <p class="text-sm text-gray-500">Dedicated team available anytime.</p>
-                            </div>
-                        </div>
-                    </div>
+                    <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-2 md:grid md:grid-cols-2 md:gap-6 md:overflow-visible md:pb-0">
+    <div class="min-w-[260px] shrink-0 snap-start md:min-w-0 md:shrink bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
+        <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-mobile-alt"></i></div>
+        <div>
+            <h4 class="font-bold text-gray-800">Mobile Apps</h4>
+            <p class="text-sm text-gray-500">Android, iOS & Hybrid solutions.</p>
+        </div>
+    </div>
+    <div class="min-w-[260px] shrink-0 snap-start md:min-w-0 md:shrink bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
+        <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-globe"></i></div>
+        <div>
+            <h4 class="font-bold text-gray-800">Web Development</h4>
+            <p class="text-sm text-gray-500">E-commerce & Custom Portals.</p>
+        </div>
+    </div>
+    <div class="min-w-[260px] shrink-0 snap-start md:min-w-0 md:shrink bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
+        <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-paint-brush"></i></div>
+        <div>
+            <h4 class="font-bold text-gray-800">Design Services</h4>
+            <p class="text-sm text-gray-500">UI/UX design, Graphics, Marketing Materials.</p>
+        </div>
+    </div>
+    <div class="min-w-[260px] shrink-0 snap-start md:min-w-0 md:shrink bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
+        <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-clock"></i></div>
+        <div>
+            <h4 class="font-bold text-gray-800">Fast Delivery</h4>
+            <p class="text-sm text-gray-500">3-10 Days Delivery Time.</p>
+        </div>
+    </div>
+    <div class="min-w-[260px] shrink-0 snap-start md:min-w-0 md:shrink bg-white p-4 rounded-xl shadow-sm border border-blue-50 flex items-start hover:shadow-md transition">
+        <div class="text-blue-600 text-2xl mr-4"><i class="fas fa-headset"></i></div>
+        <div>
+            <h4 class="font-bold text-gray-800">24/7 Support</h4>
+            <p class="text-sm text-gray-500">Dedicated team available anytime.</p>
+        </div>
+    </div>
+</div>
                 </div>
 
                 <div class="glass-card p-6 md:p-8 slide-up" style="animation-delay: 0.2s;">
