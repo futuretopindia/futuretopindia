@@ -8,6 +8,7 @@ const URLS_TO_CACHE = [
   '/image/favicon.png'
 ];
 
+
 // Install event
 self.addEventListener('install', (event) => {
   event.waitUntil(
