@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline - Future Top India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #1e3a8a, #2563EB);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(12px);
+      padding: 32px;
+      border-radius: 20px;
+      max-width: 360px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    button {
+      margin-top: 16px;
+      background: #fff;
+      color: #1e3a8a;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>You're Offline</h2>
+    <p>Internet connection nahi hai. Kripya connection check karein aur dobara koshish karein.</p>
+    <button onclick="window.location.reload()">Retry</button>
+  </div>
+</body>
+</html>
