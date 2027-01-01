@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
 
     <!-- Primary SEO Meta Tags -->
     <title>XEYRO AI | Future Top India – Software & IT Solutions</title>
@@ -24,7 +24,7 @@
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://futuretopindia.com/" />
-    <meta property="og:title" content="XEYRO AI| Future Top India" />
+    <meta property="og:title" content="XEYRO AI | Future Top India" />
     <meta property="og:description" content="Chat with XEYRO, the official AI assistant of Future Top India. Explore web, mobile app, desktop software, SaaS, and digital marketing solutions." />
     <meta property="og:image" content="https://futuretopindia.com/image/favicon.png" />
     <meta property="og:site_name" content="Future Top India" />
@@ -81,12 +81,25 @@
         html, body {
             margin: 0;
             padding: 0;
+            width: 100%;
             height: 100%;
-            height: 100dvh;
             overflow: hidden;
+            position: fixed;
+            inset: 0;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background: #060b19;
             color: #f1f5f9;
+        }
+
+        #app-shell {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
         }
 
         .app-bg {
@@ -153,7 +166,7 @@
         }
 
         .send-btn {
-            background: linear-gradient(135deg, #2563EB 100%, #38bdf8 100%);
+            background: linear-gradient(135deg, #2563EB 100%, #38bdf8 0%);
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
         .send-btn:hover {
@@ -208,23 +221,22 @@
 </head>
 <body class="app-bg antialiased">
 
-    <div class="flex flex-col h-full w-full">
+    <div id="app-shell" class="flex flex-col w-full">
 
         <!-- TOP HEADER -->
         <header class="shrink-0 w-full bg-slate-900/90 backdrop-blur-xl border-b border-slate-700/60 z-20">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-                <div class="flex items-center gap-3">
-                    <div class="ai-core-ring shrink-0 p-1.5 overflow-hidden">
-                        <img src="image/sublogo.png" alt="XEYRO Logo" class="w-full h-full object-contain rounded-lg" />
-                    </div>
-                    <div>
-                        <h1 class="text-sm sm:text-base font-bold text-white flex items-center gap-1.5 leading-tight">
-                            XEYRO
-                            <i class="fa-solid fa-circle-check text-sky-400 text-xs" title="Official Future Top India AI"></i>
-                        </h1>
-                        <p class="text-[11px] sm:text-xs text-slate-400">Future Top India AI</p>
-                    </div>
-                </div>
+                <a href="https://futuretopindia.com/fti.ai" class="flex items-center gap-3 hover:opacity-90 transition cursor-pointer">
+    <div class="ai-core-ring shrink-0 p-1.5 overflow-hidden">
+        <img src="image/sublogo.png" alt="XEYRO Logo" class="w-full h-full object-contain rounded-lg" />
+    </div>
+    <div>
+        <h1 class="text-sm sm:text-base font-bold text-white flex items-center gap-1.5 leading-tight">
+            XEYRO AI
+        </h1>
+        <p class="text-[11px] sm:text-xs text-slate-400">Future Top India</p>
+    </div>
+</a>
 
                 <div class="flex items-center gap-2">
                     <!-- New Chat / Clear Chat Button -->
@@ -329,6 +341,7 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+            const appShell = document.getElementById('app-shell');
             const chatMessages = document.getElementById('chat-messages');
             const chatInner = document.getElementById('chat-inner');
             const chatForm = document.getElementById('chat-form');
@@ -347,6 +360,23 @@
             function scrollToBottom() {
                 chatMessages.scrollTo({ top: chatMessages.scrollHeight, behavior: 'smooth' });
             }
+
+            // Keep header, chips & input visible when mobile keyboard opens
+            function updateViewportHeight() {
+                if (window.visualViewport && appShell) {
+                    appShell.style.height = `${window.visualViewport.height}px`;
+                    appShell.style.top = `${window.visualViewport.offsetTop}px`;
+                    scrollToBottom();
+                }
+            }
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener('resize', updateViewportHeight);
+                window.visualViewport.addEventListener('scroll', updateViewportHeight);
+                updateViewportHeight();
+            }
+            userInput.addEventListener('focus', () => {
+                setTimeout(updateViewportHeight, 150);
+            });
 
             function escapeHtml(str) {
                 return str.replace(/[&<>"']/g, (m) => ({
