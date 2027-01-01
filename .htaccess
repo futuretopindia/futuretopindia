@@ -1,0 +1,17 @@
+# Custom Error Pages
+ErrorDocument 400 /error.html
+ErrorDocument 401 /error.html
+ErrorDocument 403 /error.html
+ErrorDocument 404 /error.html
+ErrorDocument 500 /error.html
+
+# Force HTTPS (HTTP se HTTPS par redirect)
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Security: Directory browsing band karne ke liye
+Options -Indexes
+
+# UTF-8 Default Charset
+AddDefaultCharset UTF-8
