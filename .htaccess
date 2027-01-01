@@ -5,12 +5,12 @@ ErrorDocument 403 /error.html
 ErrorDocument 404 /error.html
 ErrorDocument 500 /error.html
 
-# Force HTTPS (HTTP se HTTPS par redirect)
+# Force HTTPS (Redirect HTTP to HTTPS)
 RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# Security: Directory browsing band karne ke liye
+# Security: Disable directory browsing
 Options -Indexes
 
 # UTF-8 Default Charset
