@@ -27,70 +27,64 @@
     <meta name="twitter:image" content="https://futuretopindia.com/image/og-home-banner.jpg">
     <meta name="twitter:site" content="@futuretopindia">
 
+    <!-- PWA Manifest & Theme -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#2563EB">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="FutureTopIndia">
+    <link rel="apple-touch-icon" href="https://futuretopindia.com/image/sublogo.png">
 
-
-
-
-	<!-- PWA Manifest & Theme -->
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#2563EB">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="FutureTopIndia">
-<link rel="apple-touch-icon" href="https://futuretopindia.com/image/sublogo.png">
-
-
-	
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://futuretopindia.com/#organization",
-  "name": "Future Top India",
-  "url": "https://futuretopindia.com",
-  "logo": "https://futuretopindia.com/image/favicon.png",
-  "foundingDate": "2022-04-05",
-  "founder": {
-    "@type": "Person",
-    "@id": "https://futuretopindia.com/founder#person",
-    "name": "Rakibur Islam",
-    "jobTitle": "Founder & CEO",
-    "url": "https://futuretopindia.com/rakiburislam",
-    "sameAs": [
-      "https://www.linkedin.com/in/futuretopindia"
-    ]
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Guwahati",
-    "addressRegion": "Assam",
-    "addressCountry": "IN"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+91 9864551558",
-    "contactType": "Customer Support"
-  },
-  "sameAs": [
-    "https://www.instagram.com/future_top_india/",
-    "https://www.linkedin.com/in/futuretopindia",
-    "https://x.com/futuretopindia"
-  ]
-}
-</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://futuretopindia.com/#organization",
+      "name": "Future Top India",
+      "url": "https://futuretopindia.com",
+      "logo": "https://futuretopindia.com/image/favicon.png",
+      "foundingDate": "2022-04-05",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://futuretopindia.com/founder#person",
+        "name": "Rakibur Islam",
+        "jobTitle": "Founder & CEO",
+        "url": "https://futuretopindia.com/rakiburislam",
+        "sameAs": [
+          "https://www.linkedin.com/in/futuretopindia"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Guwahati",
+        "addressRegion": "Assam",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 9864551558",
+        "contactType": "Customer Support"
+      },
+      "sameAs": [
+        "https://www.instagram.com/future_top_india/",
+        "https://www.linkedin.com/in/futuretopindia",
+        "https://x.com/futuretopindia"
+      ]
+    }
+    </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CT8VGCPZDH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CT8VGCPZDH"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-  gtag('config', 'G-CT8VGCPZDH');
-</script>
+      gtag('config', 'G-CT8VGCPZDH');
+    </script>
     
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8504669589149742" crossorigin="anonymous"></script>
 
@@ -98,15 +92,10 @@
         body {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
             margin: 0;
-            
-            
-           
             padding-bottom: 64px; 
-            
         }
         @media (min-width: 1024px) { 
             body {
-              
                 padding-bottom: 0; 
             }
         }
@@ -114,7 +103,6 @@
             overflow: hidden;
         }
 
-        
         .gradient-bg {
             background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
         }
@@ -148,70 +136,49 @@
             border-color: #0056b3;
             transform: translateY(1px);
         }
-        
 
+        .play-btn {
+            width: 50px;
+            height: 50px;
+            background: radial-gradient(#ef4444 50%, #b91c1c 52%);
+            border-radius: 50%;
+            position: relative;
+            box-shadow: 0px 0px 25px 3px rgba(239, 68, 68, 0.8);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            outline: none;
+            animation: pulse-red 2s infinite;
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: #dc2626;
+        }
+        .play-btn i {
+            color: white;
+            font-size: 18px;
+            margin-left: 3px;
+        }
+        @keyframes pulse-red {
+            0% {
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+            }
+        }
 
+        #video-modal {
+            backdrop-filter: blur(8px);
+        }
 
-
-
-		.play-btn {
-    width: 50px;
-    height: 50px;
-    background: radial-gradient(#ef4444 50%, #b91c1c 52%); /* Red Color */
-    border-radius: 50%;
-    position: relative;
-    box-shadow: 0px 0px 25px 3px rgba(239, 68, 68, 0.8);
-    transition: all 0.3s ease;
-    cursor: pointer;
-    border: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    outline: none;
-    animation: pulse-red 2s infinite;
-}
-
-.play-btn:hover {
-    transform: scale(1.1);
-    background: #dc2626;
-}
-
-.play-btn i {
-    color: white;
-    font-size: 18px;
-    margin-left: 3px; /* Icon adjustment */
-}
-
-/* Pulse Animation Keyframes */
-@keyframes pulse-red {
-    0% {
-        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
-    }
-    70% {
-        box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
-    }
-    100% {
-        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
-    }
-}
-
-/* Video Modal Styling */
-#video-modal {
-    backdrop-filter: blur(8px); /* Background blur effect */
-}
-
-		
-		
-		
-
-
-
-
-
-
-		
-        
-       /* Floating WhatsApp Button */
+        /* Floating WhatsApp Button */
         .floating-button {
             position: fixed;
             bottom: 28px;
@@ -231,15 +198,12 @@
             50% { transform: scale(1.07); }
         }
 
-
-
-		
         .contact-input:focus {
             border-color: #2563eb;
             box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
         }
 
-      /* ==== SERVICE CARD STYLES ==== */
+        /* ==== SERVICE CARD STYLES ==== */
         .service-card-modern {
             position: relative;
             background: #fff;
@@ -252,22 +216,18 @@
             flex-direction: column;
             justify-content: space-between;
         }
-
-        /* Lift Effect */
         .service-card-modern:hover {
             transform: translateY(-10px);
             box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
             border-color: #bfdbfe;
         }
-
-        /* Top Right Corner Animation (The "Uncommon" Part) */
         .card-corner-link {
             position: absolute;
             top: 0;
             right: 0;
             width: 70px;
             height: 70px;
-            background: #eff6ff; /* Light Blue */
+            background: #eff6ff;
             border-bottom-left-radius: 100%;
             transition: all 0.4s ease;
             display: flex;
@@ -276,28 +236,23 @@
             padding: 15px;
             cursor: pointer;
         }
-        
         .card-arrow {
             font-size: 1.2rem;
             color: #2563eb;
             transition: all 0.4s ease;
-            transform: rotate(-45deg); /* Pointing to corner */
+            transform: rotate(-45deg);
             margin-right: 5px;
             margin-top: 5px;
         }
-
-        /* Hover State for Corner */
         .service-card-modern:hover .card-corner-link {
-            background: #2563eb; /* Dark Blue */
+            background: #2563eb;
             width: 80px; 
             height: 80px;
         }
         .service-card-modern:hover .card-arrow {
             color: #fff;
-            transform: rotate(0deg) translate(2px, -2px); /* Arrow straightens out */
+            transform: rotate(0deg) translate(2px, -2px);
         }
-
-        /* Icon Styling */
         .modern-icon-box {
             width: 70px;
             height: 70px;
@@ -318,163 +273,7 @@
             color: white;
             transform: rotate(5deg);
         }
-
-/* ==== END: Amazing Service Card Styles ==== */
-
-      /* AI Card */
-        .gemini-ai-card {
-            max-width: 500px;
-            width: 100%;
-            position: relative;
-            overflow: hidden;
-            background-color: rgba(29, 38, 54, 0.6);
-            backdrop-filter: blur(15px);
-            border-radius: 20px;
-            padding: 2rem;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: #e2e8f0;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-            font-family: sans-serif;
-        }
-        .gemini-ai-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background-image:
-                radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.2), transparent 40%),
-                radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.2), transparent 40%);
-            animation: gemini-aurora 10s linear infinite;
-            z-index: -1;
-        }
-        @keyframes gemini-aurora {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-        .gemini-ai-card .card-content { display: flex; flex-direction: column; gap: 1.5rem; }
-        .gemini-ai-card .card-title { font-size: 1.75rem; font-weight: 700; text-align: center; color: #ffffff; }
-        .gemini-ai-card .card-description { text-align: center; color: #94a3b8; margin-top: -1rem; margin-bottom: 0.5rem; }
-        .gemini-ai-card .input-group { position: relative; }
-        .gemini-ai-card #user-input {
-            width: 100%;
-            background-color: rgba(0, 0, 0, 0.3);
-            color: #e2e8f0;
-            border: 1px solid #334155;
-            border-radius: 12px;
-            padding: 14px 16px;
-            font-size: 1rem;
-            outline: none;
-            transition: border-color 0.3s;
-            box-sizing: border-box;
-        }
-        .gemini-ai-card .input-group label {
-            position: absolute;
-            left: 16px;
-            top: 14px;
-            color: #64748b;
-            pointer-events: none;
-            transition: all 0.2s ease;
-        }
-        .gemini-ai-card #user-input:focus + label,
-        .gemini-ai-card #user-input:not(:placeholder-shown) + label {
-            top: -10px;
-            left: 12px;
-            font-size: 0.75rem;
-            background-color: #232e42;
-            padding: 0 4px;
-            color: #38bdf8;
-        }
-        .gemini-ai-card #user-input:focus { border-color: #38bdf8; }
-        .gemini-ai-card #gemini-button {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            background: linear-gradient(90deg, #38bdf8, #818cf8);
-            color: #ffffff;
-            font-weight: 600;
-            border: none;
-            border-radius: 12px;
-            padding: 12px 16px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        .gemini-ai-card #gemini-button svg {
-            width: 20px; height: 20px;
-            transition: transform 0.3s ease;
-        }
-        .gemini-ai-card #gemini-button:hover {
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
-            transform: translateY(-2px);
-        }
-        .gemini-ai-card #gemini-button:hover svg { transform: translateX(3px); }
-        .gemini-ai-card .loader-container { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 1rem 0; color: #94a3b8;}
-        .gemini-ai-card .typing-indicator { display: flex; gap: 0.5rem; }
-        .gemini-ai-card .typing-indicator span {
-            width: 10px; height: 10px;
-            background-color: #38bdf8;
-            border-radius: 50%;
-            animation: gemini-typing 1.4s infinite both;
-        }
-        .gemini-ai-card .typing-indicator span:nth-child(1) { animation-delay: 0.2s; }
-        .gemini-ai-card .typing-indicator span:nth-child(2) { animation-delay: 0.4s; }
-        .gemini-ai-card .typing-indicator span:nth-child(3) { animation-delay: 0.6s; }
-        @keyframes gemini-typing {
-            0% { opacity: 0.2; transform: translateY(0); }
-            50% { opacity: 1; transform: translateY(-5px); }
-            100% { opacity: 0.2; transform: translateY(0); }
-        }
-        .gemini-ai-card .results-container {
-            margin-top: 1rem;
-            background-color: rgba(0, 0, 0, 0.2);
-            padding: 1rem;
-            padding-top: 50px;
-            border-radius: 12px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            min-height: 50px;
-            position: relative;
-        }
-        .gemini-ai-card #results-text p { margin-bottom: 1rem; line-height: 1.6; }
-        .gemini-ai-card #results-text strong { color: #7dd3fc; }
-        .gemini-ai-card #results-text::after {
-            content: '▋';
-            animation: gemini-blink 1s step-end infinite;
-        }
-        @keyframes gemini-blink { 50% { opacity: 0; } }
-        .gemini-ai-card .button-container {
-            position: absolute;
-            top: 10px;
-            right: 10px;
-            display: flex;
-            gap: 8px;
-        }
-        .gemini-ai-card .icon-btn {
-            background-color: rgba(255, 255, 255, 0.1);
-            border: none;
-            border-radius: 50%;
-            width: 36px;
-            height: 36px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            cursor: pointer;
-            color: #94a3b8;
-            transition: background-color 0.3s, color 0.3s;
-        }
-        .gemini-ai-card .icon-btn:hover {
-            background-color: rgba(56, 189, 248, 0.2);
-            color: #38bdf8;
-        }
-        .gemini-ai-card .icon-btn.speaking {
-            color: #38bdf8;
-            animation: gemini-pulse 1.5s infinite;
-        }
-        @keyframes gemini-pulse {
-            0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.4); }
-            70% { box-shadow: 0 0 0 10px rgba(56, 189, 248, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
-        }
-        .gemini-ai-card .hidden { display: none !important; }
+        /* ==== END: Service Card Styles ==== */
 
         /* Security Carousel */
         .security-container {
@@ -611,33 +410,29 @@
             visibility: visible;
         }
         
-    
-        /* ==== START: New CSS for Animated/Stylish Mobile Bar ==== */
+        /* ==== Mobile Bar ==== */
         .mobile-nav-item:hover {
-            transform: translateY(-4px); /* Hover par icon upar bounce hoga */
-            color: #2563eb; /* Tailwind text-blue-600 */
+            transform: translateY(-4px);
+            color: #2563eb;
         }
-        
         .mobile-nav-middle-btn {
-            transform: translateY(-1rem); /* Button ko upar uthata hai (Tailwind -translate-y-4) */
+            transform: translateY(-1rem);
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
         .mobile-nav-middle-btn:hover {
-            transform: translateY(-1.25rem) scale(1.1); /* Hover par aur upar uthega aur bada hoga */
-            background-color: #1d4ed8; /* Tailwind bg-blue-700 */
+            transform: translateY(-1.25rem) scale(1.1);
+            background-color: #1d4ed8;
         }
-        /* ==== END: New CSS for Animated/Stylish Mobile Bar ==== */
-    
     </style>
-<style>
-	.dynamic-login-btn{
-    background: linear-gradient(135deg, #16a34a, #15803d);
-    color:#fff;
-}
-.dynamic-login-btn:hover{
-    background: linear-gradient(135deg, #15803d, #16a34a);
-}
-</style>
+    <style>
+        .dynamic-login-btn{
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color:#fff;
+        }
+        .dynamic-login-btn:hover{
+            background: linear-gradient(135deg, #15803d, #16a34a);
+        }
+    </style>
 </head>
 
 <body class="font-sans bg-gray-50">
@@ -668,52 +463,43 @@
                         </button>
                         <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-40">
                             <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
-							<a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
-                            <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
+                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
+                            <a href="https://xeyro.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Xeyro AI</a>
                             <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
-						    <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
                             <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
                             <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
-							<a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO </a>
-							<a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
-							<a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
-
-							
+                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO </a>
+                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
+                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
                         </div>
                     </div>
                     <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
                         📞 Call Now
                     </a>
                 </div>
-                
             </div>
         </div>
     </nav>
 
-
-	
-  
     <section id="home" class="gradient-bg text-white px-4 pt-28 pb-20 md:pt-32">
         <div class="container mx-auto flex flex-col md:flex-row items-center">
             <div class="md:w-1/2 mb-10 md:mb-0">
-			     <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-800 text-sm font-bold mb-4 border border-blue-200">
-                        <i class="fa-solid fa-code mr-2"></i> Build Your Digital Future
-                    </span>
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-800 text-sm font-bold mb-4 border border-blue-200">
+                    <i class="fa-solid fa-code mr-2"></i> Build Your Digital Future
+                </span>
                 <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">One-Stop Solution <br>Future Top India</h1>
                 <p class="text-xl mb-10">Transform your ideas into reality with our one-stop solution for websites, mobile apps, and digital marketing — everything your brand needs to grow.</p>
-				
-                 <div class="flex items-center space-x-4 mb-16">
-                  <a href="https://futuretopindia.com/Book-a-Demo" class="custom-button">Book Demo</a>
+                
+                <div class="flex items-center space-x-4 mb-16">
+                    <a href="https://futuretopindia.com/Book-a-Demo" class="custom-button">Book Demo</a>
 
-					 <button onclick="openVideoModal()" class="play-btn ml-6" aria-label="Watch Video">
-                     <i class="fas fa-play"></i>
-                     </button>
-					 
-                  <a href="https://futuretopindia.com/service" class="border border-white text-white px-6 py-3 rounded-full font-bold hover:bg-white hover:text-blue-700 transition duration-300 ease-in-out">Our Services</a>
-    
-               
-               </div>
-				
+                    <button onclick="openVideoModal()" class="play-btn ml-6" aria-label="Watch Video">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    
+                    <a href="https://futuretopindia.com/service" class="border border-white text-white px-6 py-3 rounded-full font-bold hover:bg-white hover:text-blue-700 transition duration-300 ease-in-out">Our Services</a>
+                </div>
             </div>
      
             <div class="md:w-1/2 mb-16">
@@ -721,77 +507,73 @@
             </div>
         </div>
 
-		
         <!-- XEYRO AI Interactive Card (Mobile Compact + Desktop Full Width) -->
-<div class="w-full flex justify-center mt-6">
-    <div class="relative w-full max-w-md md:max-w-none rounded-3xl p-[1px] bg-gradient-to-br from-sky-400/50 via-blue-600/30 to-slate-800/80 shadow-2xl shadow-blue-950/50">
-        
-        <!-- Inner Glass Card -->
-        <div class="rounded-3xl bg-[#060b19]/95 backdrop-blur-xl p-5 sm:p-6 flex flex-col gap-5 border border-white/5">
-            
-            <!-- Top Header -->
-            <div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-600 to-sky-400 p-[2px]">
-                        <img src="https://xeyro.futuretopindia.com/images/welcome_sms_logo.png" alt="XEYRO" class="w-full h-full object-cover rounded-[14px] bg-slate-900" />
+        <div class="w-full flex justify-center mt-6">
+            <div class="relative w-full max-w-md md:max-w-none rounded-3xl p-[1px] bg-gradient-to-br from-sky-400/50 via-blue-600/30 to-slate-800/80 shadow-2xl shadow-blue-950/50">
+                
+                <!-- Inner Glass Card -->
+                <div class="rounded-3xl bg-[#060b19]/95 backdrop-blur-xl p-5 sm:p-6 flex flex-col gap-5 border border-white/5">
+                    
+                    <!-- Top Header -->
+                    <div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-600 to-sky-400 p-[2px]">
+                                <img src="https://xeyro.futuretopindia.com/images/welcome_sms_logo.png" alt="XEYRO" class="w-full h-full object-cover rounded-[14px] bg-slate-900" />
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold text-base flex items-center gap-2">
+                                    XEYRO
+                                    <span class="flex h-2 w-2 relative">
+                                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                                    </span>
+                                </h3>
+                                <p class="text-[11px] text-slate-400">Future Top India</p>
+                            </div>
+                        </div>
+                        <a href="https://xeyro.futuretopindia.com/" target="_blank" class="text-[11px] text-sky-400 hover:text-sky-300 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/20 px-3 py-1.5 rounded-full transition flex items-center gap-1.5">
+                            Full App <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                        </a>
                     </div>
-                    <div>
-                        <h3 class="text-white font-bold text-base flex items-center gap-2">
-                            XEYRO
-                            <span class="flex h-2 w-2 relative">
-                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                            </span>
-                        </h3>
-                        <p class="text-[11px] text-slate-400">Future Top India</p>
+
+                    <!-- Quick Prompt Chips -->
+                    <div class="flex flex-wrap gap-2 pt-1">
+                        <a href="https://xeyro.futuretopindia.com/?q=What+services+does+Future+Top+India+offer%3F" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
+                            <i class="fa-solid fa-layer-group text-blue-400 mr-1"></i> Our Services
+                        </a>
+                        <a href="https://xeyro.futuretopindia.com/?q=Tell+me+about+Future+Top+India" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
+                            <i class="fa-solid fa-building text-sky-400 mr-1"></i> About Company
+                        </a>
+                        <a href="https://xeyro.futuretopindia.com/?q=What+are+the+contact+details%3F" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
+                            <i class="fa-solid fa-phone text-emerald-400 mr-1"></i> Contact Info
+                        </a>
+                    </div>
+
+                    <!-- Interactive Input Bar -->
+                    <form action="https://xeyro.futuretopindia.com/" method="GET" target="_blank" class="relative mt-1">
+                        <input 
+                            type="text" 
+                            name="q" 
+                            required
+                            placeholder="Ask XEYRO" 
+                            class="w-full bg-slate-950/90 text-white placeholder-slate-400 border border-slate-700/90 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 rounded-2xl pl-4 pr-16 py-3.5 text-sm outline-none transition"
+                        />
+                        <button 
+                            type="submit" 
+                            class="absolute right-2 top-1/2 -translate-y-1/2 bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-500 hover:to-sky-400 text-white text-xs font-semibold px-4 py-2 rounded-xl shadow-lg shadow-blue-600/30 transition flex items-center gap-1.5"
+                        >
+                            <i class="fa-solid fa-paper-plane text-[11px]"></i>
+                        </button>
+                    </form>
+
+                    <!-- Subtle Footer Note -->
+                    <div class="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-500 px-1">
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-microphone text-sky-400/70"></i> Voice & PDF Chat Ready</span>
+                        <span>Powered by Future Top India</span>
                     </div>
                 </div>
-                <a href="https://xeyro.futuretopindia.com/" target="_blank" class="text-[11px] text-sky-400 hover:text-sky-300 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/20 px-3 py-1.5 rounded-full transition flex items-center gap-1.5">
-                    Full App <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
-                </a>
-            </div>
-
-            <!-- Quick Prompt Chips -->
-            <div class="flex flex-wrap gap-2 pt-1">
-                <a href="https://xeyro.futuretopindia.com/?q=What+services+does+Future+Top+India+offer%3F" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
-                    <i class="fa-solid fa-layer-group text-blue-400 mr-1"></i> Our Services
-                </a>
-                <a href="https://xeyro.futuretopindia.com/?q=Tell+me+about+Future+Top+India" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
-                    <i class="fa-solid fa-building text-sky-400 mr-1"></i> About Company
-                </a>
-                <a href="https://xeyro.futuretopindia.com/?q=What+are+the+contact+details%3F" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
-                    <i class="fa-solid fa-phone text-emerald-400 mr-1"></i> Contact Info
-                </a>
-            </div>
-
-            <!-- Interactive Input Bar -->
-            <form action="https://xeyro.futuretopindia.com/" method="GET" target="_blank" class="relative mt-1">
-                <input 
-                    type="text" 
-                    name="q" 
-                    required
-                    placeholder="Ask XEYRO" 
-                    class="w-full bg-slate-950/90 text-white placeholder-slate-400 border border-slate-700/90 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 rounded-2xl pl-4 pr-16 py-3.5 text-sm outline-none transition"
-                />
-                <button 
-                    type="submit" 
-                    class="absolute right-2 top-1/2 -translate-y-1/2 bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-500 hover:to-sky-400 text-white text-xs font-semibold px-4 py-2 rounded-xl shadow-lg shadow-blue-600/30 transition flex items-center gap-1.5"
-                >
-                    <i class="fa-solid fa-paper-plane text-[11px]"></i>
-                </button>
-            </form>
-
-            <!-- Subtle Footer Note -->
-            <div class="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-500 px-1">
-                <span class="flex items-center gap-1"><i class="fa-solid fa-microphone text-sky-400/70"></i> Voice & PDF Chat Ready</span>
-                <span>Powered by Future Top India</span>
             </div>
         </div>
-    </div>
-</div>
-
-
-		
     </section>
     
     <hr style="height: 2px; background-color: #ACABB0; border: none; width: 100%;">
@@ -846,16 +628,13 @@
         </div>
     </section>
 
-   
-	
-	
     <!-- Services Section -->
-     <section id="services" class="py-20 px-4 bg-gray-50">
+    <section id="services" class="py-20 px-4 bg-gray-50">
         <div class="container mx-auto">
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Our Premium Services</h2>
                 <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full mb-2"></div>
-				<marquee><p class="text-center text-gray-900 mb-12 max-w-2xl mx-auto">We provide end-to-end software development services tailored to your business needs</p></marquee>
+                <marquee><p class="text-center text-gray-900 mb-12 max-w-2xl mx-auto">We provide end-to-end software development services tailored to your business needs</p></marquee>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -865,7 +644,6 @@
                         <div class="card-corner-link">
                             <i class="fas fa-arrow-right card-arrow"></i>
                         </div>
-                        
                         <div class="relative z-10">
                             <div class="modern-icon-box">
                                 <i class="fas fa-globe"></i>
@@ -983,64 +761,41 @@
             </div>
         </div>
     </section>
-   
 
-
-
-
-
-
-
-
-
-<section>
- <div class="container mx-auto max-w-5xl mt-16 pb-10 mb-12 px-4">
-    <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-2xl p-8 shadow-2xl border border-gray-700 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 group">
-        
-        <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-500 rounded-full filter blur-[80px] opacity-20 group-hover:opacity-30 transition duration-700"></div>
-
-        <div class="relative z-10 text-center md:text-left">
-            <h3 class="text-2xl md:text-3xl font-bold text-white mb-2">
-                Advertisement for Job Vacancy 
-            </h3>
-            <p class="text-blue-200 text-sm md:text-base">
-                Drop your CV for a <span class="text-white font-semibold underline decoration-blue-500">General Application</span>. We are always hiring talent!
-            </p>
-        </div>
-
-        <div class="relative z-10 flex flex-col sm:flex-row gap-4 w-full md:w-auto">
-            
-            <div class="flex items-center justify-center bg-gray-700 bg-opacity-50 text-gray-300 px-6 py-3 rounded-xl border border-gray-600 backdrop-blur-sm">
-                <i class="fas fa-user-tag mr-2 text-blue-400"></i> Any Role
+    <section>
+        <div class="container mx-auto max-w-5xl mt-16 pb-10 mb-12 px-4">
+            <div class="bg-gradient-to-r from-gray-800 to-blue-900 rounded-2xl p-8 shadow-2xl border border-gray-700 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 group">
+                <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-500 rounded-full filter blur-[80px] opacity-20 group-hover:opacity-30 transition duration-700"></div>
+                <div class="relative z-10 text-center md:text-left">
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-2">
+                        Advertisement for Job Vacancy 
+                    </h3>
+                    <p class="text-blue-200 text-sm md:text-base">
+                        Drop your CV for a <span class="text-white font-semibold underline decoration-blue-500">General Application</span>. We are always hiring talent!
+                    </p>
+                </div>
+                <div class="relative z-10 flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+                    <div class="flex items-center justify-center bg-gray-700 bg-opacity-50 text-gray-300 px-6 py-3 rounded-xl border border-gray-600 backdrop-blur-sm">
+                        <i class="fas fa-user-tag mr-2 text-blue-400"></i> Any Role
+                    </div>
+                    <button onclick="window.location.href='https://wa.me/919864551558?text=Hello%20Future%20Top%20India%2C%20I%20want%20to%20apply%20for%20a%20job.';" 
+                        class="flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all transform hover:-translate-y-1">
+                        Apply Now <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </div>
             </div>
-
-            <button onclick="window.location.href='https://wa.me/919864551558?text=Hello%20Future%20Top%20India%2C%20I%20want%20to%20apply%20for%20a%20job.';" 
-              class="flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all transform hover:-translate-y-1">
-               Apply Now <i class="fas fa-paper-plane ml-2"></i>
-             </button>
         </div>
-    </div>
-</div>
-</section>
+    </section>
 
-
-
-
-
-
-	
-
-   <section id="technologies" class="py-10 px-4">
+    <section id="technologies" class="py-10 px-4">
         <div class="container mx-auto">
             <h2 class="text-3xl font-bold text-center mb-2">Technologies We Work With</h2>
-			
             <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full mb-2"></div>
-				<p class="text-center text-gray-900 mb-12 max-w-2xl mx-auto">Smart Code. <i class="fas fa-code text-xl"></i> Powerful Solutions.</p>
+            <p class="text-center text-gray-900 mb-12 max-w-2xl mx-auto">Smart Code. <i class="fas fa-code text-xl"></i> Powerful Solutions.</p>
             <div class="mb-12">
                 <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-3">
-                <i class="fas fa-code text-xl"></i>
-                 Frontend Technologies</h3>
-
+                    <i class="fas fa-code text-xl"></i> Frontend Technologies
+                </h3>
                 <div class="flex flex-wrap gap-4">
                     <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
                         <img src="image/html5.png" alt="HTML5" class="w-10 h-10 mr-3" loading="lazy"><span>HTML5</span>
@@ -1074,8 +829,8 @@
 
             <div class="mb-12">
                 <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-3">
-				<i class="fas fa-server text-xl"></i>
-				Backend Technologies</h3>
+                    <i class="fas fa-server text-xl"></i> Backend Technologies
+                </h3>
                 <div class="flex flex-wrap gap-4">
                     <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
                         <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c2edc2f1-c254-44f1-a3ed-cd145bad949d.png" alt="Node.js" class="w-10 h-10 mr-3" loading="lazy"><span>Node.js</span>
@@ -1105,9 +860,9 @@
             </div>
 
             <div class="mb-12">
-                <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-2 flex items-center gap-3">
-				<i class="fas fa-mobile-alt text-xl"></i>
-				Mobile Development</h3>
+                <h3 class="text-2xl font-semibold mb-6 text-blue-800 border-b-2 border-blue-200 pb-2 flex items-center gap-3">
+                    <i class="fas fa-mobile-alt text-xl"></i> Mobile Development
+                </h3>
                 <div class="flex flex-wrap gap-4">
                     <div class="tech-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center">
                         <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/adf6c39f-6305-4982-8816-e2d27e331af9.png" alt="Flutter" class="w-10 h-10 mr-3" loading="lazy"><span>Flutter</span>
@@ -1125,8 +880,6 @@
             </div>
         </div>
     </section>
-
-    
 
     <section class="py-16 px-4 bg-gray-50">
         <div class="container mx-auto">
@@ -1315,118 +1068,80 @@
         </div>
     </section>
 
-
-
-	
-	
-	
-	
-	
-	
-	
-	
-<div id="jobPopup" class="fixed inset-0 z-50 flex items-center justify-center hidden bg-black bg-opacity-60 px-4">
-    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden transform transition-all relative">
-        
-        <div class="absolute top-0 left-0 bg-red-500 text-white text-[15px] font-bold px-3 py-1 rounded-br-lg shadow-sm">
-            AD
-        </div>
-
-        <button onclick="closePopup()" class="absolute top-3 right-3 text-gray-900 hover:text-red-500 transition-colors">
-            <i class="fa-solid fa-circle-xmark text-2xl"></i>
-        </button>
-        
-        <div class="p-8 text-center">
-            <div class="bg-blue-50 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 border-4 border-white shadow-md">
-                <i class="fa-solid fa-briefcase text-3xl text-blue-600"></i>
+    <div id="jobPopup" class="fixed inset-0 z-50 flex items-center justify-center hidden bg-black bg-opacity-60 px-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden transform transition-all relative">
+            <div class="absolute top-0 left-0 bg-red-500 text-white text-[15px] font-bold px-3 py-1 rounded-br-lg shadow-sm">
+                AD
             </div>
-            
-            <h2 class="text-2xl font-bold text-gray-800 mb-2">We Are Hiring! 🚀</h2>
-            <p class="text-gray-900 mb-6 leading-relaxed">
-                Hamari team join karein. Nayi job vacancies ab open hain <strong>Future Top India</strong> mein.
-            </p>
-            
-            <a href="https://futuretopindia.com/careers" class="dynamic-login-btn w-full text-center py-3 rounded-xl font-bold block shadow-lg">
-                Check Vacancies
-            </a>
-            
-            <button onclick="closePopup()" class="mt-5 text-sm text-gray-400 hover:text-gray-600 transition">
-                No thanks
+            <button onclick="closePopup()" class="absolute top-3 right-3 text-gray-900 hover:text-red-500 transition-colors">
+                <i class="fa-solid fa-circle-xmark text-2xl"></i>
             </button>
+            <div class="p-8 text-center">
+                <div class="bg-blue-50 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 border-4 border-white shadow-md">
+                    <i class="fa-solid fa-briefcase text-3xl text-blue-600"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-2">We Are Hiring! 🚀</h2>
+                <p class="text-gray-900 mb-6 leading-relaxed">
+                    Hamari team join karein. Nayi job vacancies ab open hain <strong>Future Top India</strong> mein.
+                </p>
+                <a href="https://futuretopindia.com/careers" class="dynamic-login-btn w-full text-center py-3 rounded-xl font-bold block shadow-lg">
+                    Check Vacancies
+                </a>
+                <button onclick="closePopup()" class="mt-5 text-sm text-gray-400 hover:text-gray-600 transition">
+                    No thanks
+                </button>
+            </div>
         </div>
     </div>
-</div>
-	
-	
-	
-	
-	
-	
-	
-	
-    
+
     <hr style="height: 2px; background-color: #4B5563; border: none; width: 100%;">
 
-          <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40" style="box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);">
-             <div class="flex justify-around items-center h-16">
-            
+    <div class="lg:hidden fixed bottom-0 left-0 w-full bg-white z-40" style="box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);">
+        <div class="flex justify-around items-center h-16">
             <a href="https://futuretopindia.com/" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
-              <i class="fa-solid fa-house text-xl"></i>
+                <i class="fa-solid fa-house text-xl"></i>
                 <span class="text-xs mt-1">Home</span>
             </a>
-            
             <a href="https://futuretopindia.com/service" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
                 <i class="fa-solid fa-briefcase text-xl"></i>
                 <span class="text-xs mt-1">Service</span>
             </a>
-            
-            <div style="flex: 1;" class="flex justify-center"> <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn">
+            <div style="flex: 1;" class="flex justify-center">
+                <a href="https://futuretopindia.com/contact" target="_blank" class="flex items-center justify-center h-14 w-14 bg-blue-600 text-white rounded-full shadow-lg mobile-nav-middle-btn">
                     <i class="fa-solid fa-heart-circle-plus text-2xl"></i>
                 </a>
             </div>
-            
             <a href="tel:9864551558" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
                 <i class="fa-solid fa-phone-volume text-xl"></i>
                 <span class="text-xs mt-1">Call</span>
             </a>
-            
             <a href="https://futuretopindia.com/more" class="flex flex-col items-center justify-center text-gray-900 transition-all duration-300 mobile-nav-item" style="flex: 1;">
                 <i class="fa-solid fa-ellipsis text-xl"></i>
                 <span class="text-xs mt-1">More</span>
             </a>
-            
         </div>
     </div>
 
-
-
-
-	
-	
-	
-	<div id="video-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-black bg-opacity-90 transition-opacity duration-300 p-4">
-    <div class="relative w-full max-w-4xl">
-        <button onclick="closeVideoModal()" class="absolute -top-10 right-0 text-white hover:text-red-500 text-3xl font-bold focus:outline-none z-50">
-            <i class="fas fa-times"></i> Close
-        </button>
-        
-        <div class="relative pt-[56.25%] bg-black rounded-xl overflow-hidden shadow-2xl border border-gray-800">
-            <iframe 
-                id="youtube-frame"
-                class="absolute top-0 left-0 w-full h-full"
-                src="" 
-                title="Future Top India Introduction" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                allowfullscreen>
-            </iframe>
+    <div id="video-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-black bg-opacity-90 transition-opacity duration-300 p-4">
+        <div class="relative w-full max-w-4xl">
+            <button onclick="closeVideoModal()" class="absolute -top-10 right-0 text-white hover:text-red-500 text-3xl font-bold focus:outline-none z-50">
+                <i class="fas fa-times"></i> Close
+            </button>
+            <div class="relative pt-[56.25%] bg-black rounded-xl overflow-hidden shadow-2xl border border-gray-800">
+                <iframe 
+                    id="youtube-frame"
+                    class="absolute top-0 left-0 w-full h-full"
+                    src="" 
+                    title="Future Top India Introduction" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
         </div>
     </div>
-</div>
 
-
-
-  <iframe
+    <iframe
         id="fti-footer-frame"
         src="/footer.html"
         title="Future Top India Footer"
@@ -1442,173 +1157,87 @@
             }
         });
     </script>
-	
 
-    	<script>
-document.addEventListener('DOMContentLoaded', () => {
-    // === 1. NAVIGATION & UI LOGIC ===
-    const nav = document.getElementById('main-nav');
-    const menuBtn = document.getElementById('menu-btn');
-    const closeMenuBtn = document.getElementById('close-menu-btn');
-    const menuOverlay = document.getElementById('menu-overlay');
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // === NAVIGATION & UI LOGIC ===
+            const nav = document.getElementById('main-nav');
+            const menuBtn = document.getElementById('menu-btn');
+            const closeMenuBtn = document.getElementById('close-menu-btn');
+            const menuOverlay = document.getElementById('menu-overlay');
 
-    // Navbar scroll effect
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-    });
-
-    // Mobile Menu Toggle
-    function toggleMenu() {
-        document.body.classList.toggle('menu-active');
-    }
-    if (menuBtn) menuBtn.addEventListener('click', toggleMenu);
-    if (closeMenuBtn) closeMenuBtn.addEventListener('click', toggleMenu);
-    if (menuOverlay) menuOverlay.addEventListener('click', toggleMenu);
-
-    // FAQ Accordion
-    const faqToggleButtons = document.querySelectorAll('.toggle-btn');
-    faqToggleButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            const answer = button.nextElementSibling;
-            const icon = button.querySelector('.icon');
-            answer.classList.toggle('hidden');
-            icon.textContent = icon.textContent === '+' ? '−' : '+';
-        });
-    });
-
-    // Security Carousel
-    const carousel = document.querySelector('.cards-carousel');
-    const prevBtn = document.getElementById('prevBtn');
-    const nextBtn = document.getElementById('nextBtn');
-    if (carousel && prevBtn && nextBtn) {
-        const card = document.querySelector('.security-card-item');
-        nextBtn.addEventListener('click', () => carousel.scrollBy({ left: card.offsetWidth + 30, behavior: 'smooth' }));
-        prevBtn.addEventListener('click', () => carousel.scrollBy({ left: -(card.offsetWidth + 30), behavior: 'smooth' }));
-    }
-
-    // === 2. CHATBOT (GEMINI AI) LOGIC ===
-    const geminiButton = document.getElementById('gemini-button');
-    const userInput = document.getElementById('user-input');
-    const resultsDiv = document.getElementById('gemini-results');
-    const loader = document.getElementById('gemini-loader');
-    const speakerButton = document.getElementById('speaker-button');
-    const copyButton = document.getElementById('copy-button');
-    const resultsText = document.getElementById('results-text');
-
-    const apiKey = "AI-API-USE"; 
-    const synth = window.speechSynthesis;
-
-    async function callGeminiAPI(prompt) {
-        const apiUrl = `https://forapikey`;
-        try {
-            const response = await fetch(apiUrl, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+            // Navbar scroll effect
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) nav.classList.add('scrolled');
+                else nav.classList.remove('scrolled');
             });
-            if (!response.ok) throw new Error(`API Error: ${response.status}`);
-            const result = await response.json();
-            return result.candidates[0].content.parts[0].text;
-        } catch (error) {
-            return "Future Top India is currently working on its in-house AI development, with an official launch coming soon. Please try again later.";
-        }
-    }
 
-    function typeWriter(element, text, speed) {
-        let i = 0;
-        element.innerHTML = "";
-        speakerButton.classList.add('hidden');
-        copyButton.classList.add('hidden');
-        const interval = setInterval(() => {
-            if (i < text.length) {
-                element.innerHTML += text.charAt(i);
-                i++;
-            } else {
-                clearInterval(interval);
-                speakerButton.classList.remove('hidden');
-                copyButton.classList.remove('hidden');
+            // Mobile Menu Toggle
+            function toggleMenu() {
+                document.body.classList.toggle('menu-active');
             }
-        }, speed);
-    }
+            if (menuBtn) menuBtn.addEventListener('click', toggleMenu);
+            if (closeMenuBtn) closeMenuBtn.addEventListener('click', toggleMenu);
+            if (menuOverlay) menuOverlay.addEventListener('click', toggleMenu);
 
-    geminiButton.addEventListener('click', async () => {
-        const text = userInput.value.trim();
-        if (!text) return;
+            // FAQ Accordion
+            const faqToggleButtons = document.querySelectorAll('.toggle-btn');
+            faqToggleButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const answer = button.nextElementSibling;
+                    const icon = button.querySelector('.icon');
+                    answer.classList.toggle('hidden');
+                    icon.textContent = icon.textContent === '+' ? '−' : '+';
+                });
+            });
 
-        loader.classList.remove('hidden');
-        resultsDiv.classList.add('hidden');
-        
-        // Custom Prompt for Future Top India
-        const finalPrompt = `You are Future Top India AI. Respond in the user's language. User asks: ${text}`;
-        const response = await callGeminiAPI(finalPrompt);
+            // Security Carousel
+            const carousel = document.querySelector('.cards-carousel');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            if (carousel && prevBtn && nextBtn) {
+                const card = document.querySelector('.security-card-item');
+                nextBtn.addEventListener('click', () => carousel.scrollBy({ left: card.offsetWidth + 30, behavior: 'smooth' }));
+                prevBtn.addEventListener('click', () => carousel.scrollBy({ left: -(card.offsetWidth + 30), behavior: 'smooth' }));
+            }
+        });
 
-        loader.classList.add('hidden');
-        resultsDiv.classList.remove('hidden');
-        typeWriter(resultsText, response, 20);
-    });
+        // === GLOBAL FUNCTIONS (MODALS & POPUPS) ===
+        function openVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const frame = document.getElementById('youtube-frame');
+            modal.classList.remove('hidden');
+            frame.src = "https://www.youtube.com/embed/EAKd_geXxbY?autoplay=1";
+        }
 
-    // Copy to clipboard
-    copyButton.addEventListener('click', () => {
-        navigator.clipboard.writeText(resultsText.innerText);
-        alert("Copied!");
-    });
-});
+        function closeVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const frame = document.getElementById('youtube-frame');
+            modal.classList.add('hidden');
+            frame.src = "";
+        }
 
-// === 3. GLOBAL FUNCTIONS (MODALS & POPUPS) ===
-function openVideoModal() {
-    const modal = document.getElementById('video-modal');
-    const frame = document.getElementById('youtube-frame');
-    modal.classList.remove('hidden');
-    frame.src = "https://www.youtube.com/embed/EAKd_geXxbY?autoplay=1";
-}
+        function closePopup() {
+            document.getElementById('jobPopup').classList.add('hidden');
+        }
 
-function closeVideoModal() {
-    const modal = document.getElementById('video-modal');
-    const frame = document.getElementById('youtube-frame');
-    modal.classList.add('hidden');
-    frame.src = "";
-}
+        // Show job popup after 4 seconds
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const popup = document.getElementById('jobPopup');
+                if (popup) popup.classList.remove('hidden');
+            }, 4000);
+        });
+    </script>
 
-function closePopup() {
-    document.getElementById('jobPopup').classList.add('hidden');
-}
-
-// Show job popup after 4 seconds
-window.addEventListener('load', () => {
-    setTimeout(() => {
-        const popup = document.getElementById('jobPopup');
-        if (popup) popup.classList.remove('hidden');
-    }, 4000);
-});
-</script>
-
-
-
-
-	<script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('/sw.js')
-        .then((reg) => console.log('PWA Service Worker registered:', reg.scope))
-        .catch((err) => console.error('PWA Registration failed:', err));
-    });
-  }
-</script>
-	
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then((reg) => console.log('PWA Service Worker registered:', reg.scope))
+                    .catch((err) => console.error('PWA Registration failed:', err));
+            });
+        }
+    </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
