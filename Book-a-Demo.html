@@ -73,36 +73,7 @@
             to { transform: translateY(-30px) rotate(10deg); }
         }
 
-        /* ==== Navigation Styles ==== */
-        #main-nav {
-            background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-        }
-        #main-nav.scrolled {
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        .desktop-nav-link {
-            position: relative;
-            text-decoration: none;
-            padding-bottom: 8px;
-        }
-        .desktop-nav-link::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background-color: #ffffff;
-            transform: scaleX(0);
-            transform-origin: bottom right;
-            transition: transform 0.3s ease-out;
-        }
-        .desktop-nav-link:hover::after {
-            transform: scaleX(1);
-            transform-origin: bottom left;
-        }
-
+       
         /* Dropdown Logic */
         .group .group-hover\:block {
             transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
@@ -310,46 +281,41 @@
 
     
   <!-- Header / Navigation -->
-    <nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
-        <div class="container mx-auto px-5 py-3">
-            <div class="flex items-center justify-between">
-                <a href="https://futuretopindia.com/">
-                    <div class="flex items-center">
-                        <img src="image/logo.png" alt="Future Top India Company logo" class="h-12 mr-10">
-                    </div>
-                </a>
+    <div id="header-placeholder" style="height: 72px; background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%); position: fixed; top: 0; left: 0; width: 100%; z-index: 30;"></div>
 
-                <div class="hidden lg:flex items-center space-x-8">
-                    <a href="https://futuretopindia.com/" class="desktop-nav-link">Home</a>
-                    <a href="https://futuretopindia.com/portfolio" class="desktop-nav-link">Portfolio</a>
-                    <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
-                    <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
-                    <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
+<script>
+    (function () {
+        const placeholder = document.getElementById('header-placeholder');
+        const cacheKey = 'fti_header_v1';
 
-                    <div class="relative group">
-                        <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2 font-medium">
-                            About ▾
-                        </button>
-                        <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-44">
-                            <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
-                            <a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
-                            <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
-                            <a href="https://futuretopindia.com/fti.ai" class="block px-4 py-2 hover:bg-teal-100">FTI-ai</a>
-                            <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
-                            <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
-                            <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
-                            <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
-                            <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
-                            <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
-                        </div>
-                    </div>
-                    <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
-                        📞 Call Now
-                    </a>
-                </div>
-            </div>
-        </div>
-    </nav>
+        function initNavScroll() {
+            const nav = document.getElementById('main-nav');
+            if (!nav) return;
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) nav.classList.add('scrolled');
+                else nav.classList.remove('scrolled');
+            });
+        }
+
+        
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+            placeholder.innerHTML = cached;
+            initNavScroll();
+            return; 
+        }
+
+        
+        fetch('/header.html')
+            .then(res => res.text())
+            .then(html => {
+                localStorage.setItem(cacheKey, html);
+                placeholder.innerHTML = html;
+                initNavScroll();
+            })
+            .catch(err => console.error('Header load error:', err));
+    })();
+</script>
 
 
    
@@ -583,24 +549,7 @@
             easing: 'ease-in-out'
         });
 
-        // --- Mobile Menu ---
-        const menuBtn = document.getElementById('menu-btn');
-        const closeMenuBtn = document.getElementById('close-menu-btn');
-        const overlay = document.getElementById('menu-overlay');
         
-        const toggleMenu = () => document.body.classList.toggle('menu-active');
-
-        if (menuBtn) menuBtn.addEventListener('click', toggleMenu);
-        if (closeMenuBtn) closeMenuBtn.addEventListener('click', toggleMenu);
-        if (overlay) overlay.addEventListener('click', toggleMenu);
-
-        // --- Navbar Scroll ---
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('main-nav');
-            if (window.scrollY > 50) nav.classList.add('scrolled');
-            else nav.classList.remove('scrolled');
-        });
-
         // --- CALENDAR & BOOKING LOGIC ---
         const calendarGrid = document.getElementById('calendar-grid');
         const monthDisplay = document.getElementById('current-month-display');
@@ -629,7 +578,7 @@
             const firstDay = new Date(year, month, 1).getDay();
             const daysInMonth = new Date(year, month + 1, 0).getDate();
             
-            // Fix: Create a fresh "today" object set to midnight to avoid mutation errors
+            // Create a fresh "today" object set to midnight to avoid mutation errors
             const today = new Date();
             today.setHours(0, 0, 0, 0);
 
