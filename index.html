@@ -441,25 +441,44 @@
         <i class="fab fa-whatsapp text-2xl"></i>
     </a>
 
-    <div id="header-placeholder"></div>
-    <script>
-    fetch('/header.html')
-        .then(res => res.text())
-        .then(data => {
-            document.getElementById('header-placeholder').innerHTML = data;
+    <!-- Header Code -->
+    <div id="header-placeholder" style="height: 72px; background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%); position: fixed; top: 0; left: 0; width: 100%; z-index: 30;"></div>
 
-            // Scroll shadow effect header load hone ke baad lagayein
+<script>
+    (function () {
+        const placeholder = document.getElementById('header-placeholder');
+        const cacheKey = 'fti_header_v1';
+
+        function initNavScroll() {
             const nav = document.getElementById('main-nav');
-            if (nav) {
-                window.addEventListener('scroll', () => {
-                    if (window.scrollY > 50) nav.classList.add('scrolled');
-                    else nav.classList.remove('scrolled');
-                });
-            }
-        })
-        .catch(err => console.error('Header load error:', err));
+            if (!nav) return;
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) nav.classList.add('scrolled');
+                else nav.classList.remove('scrolled');
+            });
+        }
+
+        
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+            placeholder.innerHTML = cached;
+            initNavScroll();
+            return; 
+        }
+
+        
+        fetch('/header.html')
+            .then(res => res.text())
+            .then(html => {
+                localStorage.setItem(cacheKey, html);
+                placeholder.innerHTML = html;
+                initNavScroll();
+            })
+            .catch(err => console.error('Header load error:', err));
+    })();
 </script>
 
+    
     
     <section id="home" class="gradient-bg text-white px-4 pt-28 pb-20 md:pt-32">
         <div class="container mx-auto flex flex-col md:flex-row items-center">
@@ -1139,26 +1158,8 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // === NAVIGATION & UI LOGIC ===
-            const nav = document.getElementById('main-nav');
-            const menuBtn = document.getElementById('menu-btn');
-            const closeMenuBtn = document.getElementById('close-menu-btn');
-            const menuOverlay = document.getElementById('menu-overlay');
-
-            // Navbar scroll effect
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 50) nav.classList.add('scrolled');
-                else nav.classList.remove('scrolled');
-            });
-
-            // Mobile Menu Toggle
-            function toggleMenu() {
-                document.body.classList.toggle('menu-active');
-            }
-            if (menuBtn) menuBtn.addEventListener('click', toggleMenu);
-            if (closeMenuBtn) closeMenuBtn.addEventListener('click', toggleMenu);
-            if (menuOverlay) menuOverlay.addEventListener('click', toggleMenu);
-
+           
+            
             // FAQ Accordion
             const faqToggleButtons = document.querySelectorAll('.toggle-btn');
             faqToggleButtons.forEach(button => {
