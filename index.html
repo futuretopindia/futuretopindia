@@ -178,7 +178,7 @@
             backdrop-filter: blur(8px);
         }
 
-        /* Floating Buttons Vertical Stack */
+      /* Floating Buttons Vertical Stack */
 .floating-actions {
     position: fixed;
     bottom: 24px;
@@ -196,7 +196,24 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    animation: pulse 2.2s infinite;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    animation: ftiPulse 2.2s infinite;
+}
+
+.floating-btn-item:hover {
+    animation: none;
+    transform: scale(1.08);
+}
+
+.fa-xeyro {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    background-image: url('https://xeyro.futuretopindia.com/images/welcome_sms_logo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    vertical-align: middle;
 }
 
 @media (max-width: 1023px) {
@@ -211,10 +228,13 @@
     }
 }
 
-@keyframes pulse {
+@keyframes ftiPulse {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.06); }
 }
+
+        
+
         
 
         .contact-input:focus {
@@ -456,19 +476,18 @@
 
 <body class="font-sans bg-gray-50">
     
-    <!-- Floating Buttons (XEYRO AI + WhatsApp Vertical Stack) -->
-<div class="floating-actions">
+    <div class="floating-actions">
     <!-- XEYRO AI Button -->
     <a href="https://xeyro.futuretopindia.com/" target="_blank" rel="noopener noreferrer"
        title="Ask XEYRO AI" aria-label="Ask XEYRO AI"
-       class="floating-btn-item bg-[#060B19] border border-sky-400/50 shadow-lg hover:scale-105 transition overflow-hidden">
-        <img src="https://xeyro.futuretopindia.com/images/welcome_sms_logo.png" alt="XEYRO AI" class="w-full h-full object-cover" />
+       class="floating-btn-item bg-[#060B19] border border-sky-400/50 shadow-lg overflow-hidden">
+        <i class="fa-xeyro text-2xl"></i>
     </a>
 
     <!-- WhatsApp Button -->
     <a href="https://wa.me/919864551558" target="_blank" rel="noopener noreferrer"
        title="Chat on WhatsApp" aria-label="Chat on WhatsApp"
-       class="floating-btn-item bg-green-500 hover:bg-green-600 text-white shadow-lg hover:scale-105 transition">
+       class="floating-btn-item bg-green-500 hover:bg-green-600 text-white shadow-lg">
         <i class="fab fa-whatsapp text-xl"></i>
     </a>
 </div>
