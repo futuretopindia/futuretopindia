@@ -178,25 +178,44 @@
             backdrop-filter: blur(8px);
         }
 
-        /* Floating WhatsApp Button */
-        .floating-button {
-            position: fixed;
-            bottom: 28px;
-            right: 28px;
-            z-index: 50;
-            animation: pulse 2.2s infinite;
-        }
-        @media (max-width: 1023px) {
-            .floating-button {
-                bottom: 74px;
-                right: 16px;
-                padding: 13px;
-            }
-        }
-        @keyframes pulse {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.07); }
-        }
+        /* Floating Buttons Vertical Stack */
+.floating-actions {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.floating-btn-item {
+    width: 46px;
+    height: 46px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulse 2.2s infinite;
+}
+
+@media (max-width: 1023px) {
+    .floating-actions {
+        bottom: 76px;
+        right: 16px;
+        gap: 8px;
+    }
+    .floating-btn-item {
+        width: 42px;
+        height: 42px;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+}
+        
 
         .contact-input:focus {
             border-color: #2563eb;
@@ -437,9 +456,23 @@
 
 <body class="font-sans bg-gray-50">
     
-    <a href="https://wa.me/919864551558" target="_blank" class="floating-button bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition">
-        <i class="fab fa-whatsapp text-2xl"></i>
+    <!-- Floating Buttons (XEYRO AI + WhatsApp Vertical Stack) -->
+<div class="floating-actions">
+    <!-- XEYRO AI Button -->
+    <a href="https://xeyro.futuretopindia.com/" target="_blank" rel="noopener noreferrer"
+       title="Ask XEYRO AI" aria-label="Ask XEYRO AI"
+       class="floating-btn-item bg-[#060B19] border border-sky-400/50 shadow-lg hover:scale-105 transition overflow-hidden">
+        <img src="https://xeyro.futuretopindia.com/images/welcome_sms_logo.png" alt="XEYRO AI" class="w-full h-full object-cover" />
     </a>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/919864551558" target="_blank" rel="noopener noreferrer"
+       title="Chat on WhatsApp" aria-label="Chat on WhatsApp"
+       class="floating-btn-item bg-green-500 hover:bg-green-600 text-white shadow-lg hover:scale-105 transition">
+        <i class="fab fa-whatsapp text-xl"></i>
+    </a>
+</div>
+    
 
     <!-- Header Code -->
     <div id="header-placeholder" style="height: 72px; background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%); position: fixed; top: 0; left: 0; width: 100%; z-index: 30;"></div>
