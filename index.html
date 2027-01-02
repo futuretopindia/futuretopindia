@@ -720,41 +720,78 @@
                 <img src="image/rakib.jpg" alt="Rakibur Islam, founder and CEO of Future Top India" loading="lazy" width="1200" height="800" fetchpriority="high" class="border border-blue-100 rounded-lg shadow-xl">
             </div>
         </div>
-        <div class="md:w-1/2 flex justify-center md:justify-end">
-            <div class="gemini-ai-card">
-                <div class="card-content">
-                    <h2 class="card-title">🤖 Hey! I’m Future Top India AI. <br> How can I assist you today?✨</h2>
-                    <p class="card-description">Ask anything - Future Top India AI is ready for you.</p>
-                    <div class="input-group">
-                        <input type="text" id="user-input" placeholder=" " required>
-                        <label for="user-input">Ask anything...</label>
+
+		
+        <!-- XEYRO AI Interactive Card (Mobile Compact + Desktop Full Width) -->
+<div class="w-full flex justify-center mt-6">
+    <div class="relative w-full max-w-md md:max-w-none rounded-3xl p-[1px] bg-gradient-to-br from-sky-400/50 via-blue-600/30 to-slate-800/80 shadow-2xl shadow-blue-950/50">
+        
+        <!-- Inner Glass Card -->
+        <div class="rounded-3xl bg-[#060b19]/95 backdrop-blur-xl p-5 sm:p-6 flex flex-col gap-5 border border-white/5">
+            
+            <!-- Top Header -->
+            <div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-600 to-sky-400 p-[2px]">
+                        <img src="https://xeyro.futuretopindia.com/images/welcome_sms_logo.png" alt="XEYRO" class="w-full h-full object-cover rounded-[14px] bg-slate-900" />
                     </div>
-                    <button id="gemini-button">
-                        <span>Submit</span>
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12H21M21 12L15 6M21 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                    </button>
-                    <div id="gemini-loader" class="loader-container hidden">
-                        <div class="typing-indicator">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-                        <p>AI is thinking...</p>
-                    </div>
-                    <div id="gemini-results" class="results-container hidden">
-                        <div class="button-container">
-                            <button id="speaker-button" class="icon-btn hidden" title="Listen to response">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20px" height="20px"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg>
-                            </button>
-                            <button id="copy-button" class="icon-btn hidden" title="Copy response">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20px" height="20px"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"></path></svg>
-                            </button>
-                        </div>
-                        <div id="results-text"></div>
+                    <div>
+                        <h3 class="text-white font-bold text-base flex items-center gap-2">
+                            XEYRO
+                            <span class="flex h-2 w-2 relative">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                            </span>
+                        </h3>
+                        <p class="text-[11px] text-slate-400">Future Top India</p>
                     </div>
                 </div>
+                <a href="https://xeyro.futuretopindia.com/" target="_blank" class="text-[11px] text-sky-400 hover:text-sky-300 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/20 px-3 py-1.5 rounded-full transition flex items-center gap-1.5">
+                    Full App <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                </a>
+            </div>
+
+            <!-- Quick Prompt Chips -->
+            <div class="flex flex-wrap gap-2 pt-1">
+                <a href="https://xeyro.futuretopindia.com/?q=What+services+does+Future+Top+India+offer%3F" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
+                    <i class="fa-solid fa-layer-group text-blue-400 mr-1"></i> Our Services
+                </a>
+                <a href="https://xeyro.futuretopindia.com/?q=Tell+me+about+Future+Top+India" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
+                    <i class="fa-solid fa-building text-sky-400 mr-1"></i> About Company
+                </a>
+                <a href="https://xeyro.futuretopindia.com/?q=What+are+the+contact+details%3F" target="_blank" class="text-[11px] sm:text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-blue-600/30 border border-slate-700/80 hover:border-sky-400/50 px-3.5 py-1.5 rounded-full transition">
+                    <i class="fa-solid fa-phone text-emerald-400 mr-1"></i> Contact Info
+                </a>
+            </div>
+
+            <!-- Interactive Input Bar -->
+            <form action="https://xeyro.futuretopindia.com/" method="GET" target="_blank" class="relative mt-1">
+                <input 
+                    type="text" 
+                    name="q" 
+                    required
+                    placeholder="Ask XEYRO" 
+                    class="w-full bg-slate-950/90 text-white placeholder-slate-400 border border-slate-700/90 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 rounded-2xl pl-4 pr-16 py-3.5 text-sm outline-none transition"
+                />
+                <button 
+                    type="submit" 
+                    class="absolute right-2 top-1/2 -translate-y-1/2 bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-500 hover:to-sky-400 text-white text-xs font-semibold px-4 py-2 rounded-xl shadow-lg shadow-blue-600/30 transition flex items-center gap-1.5"
+                >
+                    <i class="fa-solid fa-paper-plane text-[11px]"></i>
+                </button>
+            </form>
+
+            <!-- Subtle Footer Note -->
+            <div class="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-500 px-1">
+                <span class="flex items-center gap-1"><i class="fa-solid fa-microphone text-sky-400/70"></i> Voice & PDF Chat Ready</span>
+                <span>Powered by Future Top India</span>
             </div>
         </div>
+    </div>
+</div>
+
+
+		
     </section>
     
     <hr style="height: 2px; background-color: #ACABB0; border: none; width: 100%;">
