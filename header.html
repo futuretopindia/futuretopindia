@@ -1,0 +1,82 @@
+<style>
+    #main-nav {
+        background: linear-gradient(135deg, #182c6e 0%, #1e4ed8 100%);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    #main-nav.scrolled {
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    .desktop-nav-link {
+        position: relative;
+        text-decoration: none;
+        padding-bottom: 8px;
+    }
+    .desktop-nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: #ffffff;
+        transform: scaleX(0);
+        transform-origin: bottom right;
+        transition: transform 0.3s ease-out;
+    }
+    .desktop-nav-link:hover::after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+    }
+    .group .group-hover\:block {
+        transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+        opacity: 0;
+        transform: scale(0.95);
+        pointer-events: none;
+    }
+    .group:hover .group-hover\:block {
+        opacity: 1;
+        transform: scale(1);
+        pointer-events: auto;
+    }
+</style>
+
+<nav id="main-nav" class="text-white fixed top-0 w-full z-30 transition-all duration-300 ease-in-out">
+    <div class="container mx-auto px-5 py-3">
+        <div class="flex items-center justify-between">
+            <a href="https://futuretopindia.com/">
+                <div class="flex items-center">
+                    <img src="https://futuretopindia.com/image/logo.png" alt="Future Top India Company logo" class="h-12 mr-10">
+                </div>
+            </a>
+
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="https://futuretopindia.com/" class="desktop-nav-link">Home</a>
+                <a href="https://futuretopindia.com/portfolio" class="desktop-nav-link">Portfolio</a>
+                <a href="https://futuretopindia.com/service" class="desktop-nav-link">Services</a>
+                <a href="https://futuretopindia.com/technologies" class="desktop-nav-link">Technologies</a>
+                <a href="https://futuretopindia.com/helps" class="desktop-nav-link">Helps</a>
+
+                <div class="relative group">
+                    <button id="aboutDropdownBtn" class="hover:bg-blue-800 focus:outline-none py-2 rounded px-2">
+                        About ▾
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white text-black py-2 rounded shadow-lg z-50 w-40">
+                        <a href="https://futuretopindia.com/about" class="block px-4 py-2 hover:bg-teal-100">About Us</a>
+                        <a href="https://futuretopindia.com/careers" class="block px-4 py-2 hover:bg-teal-100">Careers</a>
+                        <a href="https://xeyro.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Xeyro AI</a>
+                        <a href="https://blogs.futuretopindia.com/" class="block px-4 py-2 hover:bg-teal-100">Blogs</a>
+                        <a href="https://futuretopindia.com/contact" class="block px-4 py-2 hover:bg-teal-100">Contact Us</a>
+                        <a href="https://futuretopindia.com/FAQ" class="block px-4 py-2 hover:bg-teal-100">FAQs</a>
+                        <a href="https://futuretopindia.com/privacy" class="block px-4 py-2 hover:bg-teal-100">Privacy Policy</a>
+                        <a href="https://futuretopindia.com/rakiburislam" class="block px-4 py-2 hover:bg-teal-100">Founder & CEO</a>
+                        <a href="https://futuretopindia.com/habiburrahman" class="block px-4 py-2 hover:bg-teal-100">Director</a>
+                        <a href="https://futuretopindia.com/team" class="block px-4 py-2 hover:bg-teal-100">Our Team</a>
+                    </div>
+                </div>
+                <a href="tel:9864551558" class="ml-4 bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded-full shadow-lg transition duration-300">
+                    📞 Call Now
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
